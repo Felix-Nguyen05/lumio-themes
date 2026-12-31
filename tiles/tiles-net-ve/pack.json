@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-net-ve",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Nét vẽ",
+    "en": "Line drawing"
+  },
+  "desc": {
+    "vi": "Đồ vật vẽ bằng nét, chỗ đang chạy mới lên màu.",
+    "en": "Things drawn in lines; colour only where something is on."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

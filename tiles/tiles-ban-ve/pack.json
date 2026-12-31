@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-ban-ve",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Bản vẽ",
+    "en": "Blueprint"
+  },
+  "desc": {
+    "vi": "Như bản vẽ kỹ thuật: góc cắt, dấu góc, lưới ô, nét mảnh.",
+    "en": "Like a technical drawing: cut corners, corner marks, a grid and fine lines."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}
