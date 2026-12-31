@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-tro-choi",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123112,
+ "name": {
+  "vi": "Trò chơi",
+  "en": "Arcade"
+ },
+ "desc": {
+  "vi": "Vui, kiểu máy chơi game cũ.",
+  "en": "Playful, like an old game console."
+ },
+ "author": "Romain Simon (UISFX)",
+ "license": "CC0-1.0",
+ "files": {}
+}

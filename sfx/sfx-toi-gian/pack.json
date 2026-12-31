@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-toi-gian",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123112,
+ "name": {
+  "vi": "Tối giản",
+  "en": "Minimal"
+ },
+ "desc": {
+  "vi": "Âm điện tử gọn, trung tính.",
+  "en": "Short, neutral electronic tones."
+ },
+ "author": "Romain Simon (UISFX)",
+ "license": "CC0-1.0",
+ "files": {}
+}

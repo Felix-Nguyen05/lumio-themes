@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-dien-tu",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123112,
+ "name": {
+  "vi": "Điện tử",
+  "en": "Digital"
+ },
+ "desc": {
+  "vi": "Tiếng giao diện máy tính, mỗi tiếng một kiểu.",
+  "en": "Computer interface sounds, each with its own character."
+ },
+ "author": "Kenney",
+ "license": "CC0-1.0",
+ "files": {}
+}

@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-tre-viet",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123112,
+ "name": {
+  "vi": "Tre Việt",
+  "en": "Vietnamese bamboo"
+ },
+ "desc": {
+  "vi": "Phỏng theo đàn t’rưng, đàn tranh và cồng, thang âm năm cung.",
+  "en": "Modelled on the t’rưng, đàn tranh and gong, in a five-note scale."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}

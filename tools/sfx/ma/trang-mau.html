@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Nghe thử bộ tiếng Lumio</title>
+<meta name="claude:search" content="Trang nghe thử các bộ tiếng giao diện (SFX) cho màn điều khiển nhà Lumio. Chọn một bộ, bấm 28 ô để nghe chạm, bật, tắt, rèm, khóa, cảnh, chuông cửa, trợ lý; so cùng một tiếng giữa các bộ; bật giả loa nhỏ. Có bảng nguồn và giấy phép CC0. Giao diện là bàn phím ô tiếng đổi màu theo từng bộ, giống sound board.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1014);--ink:light-dark(#14161a,#eceef1);--dim:light-dark(#5a606a,#a2a9b4);--line:light-dark(#dfe2e6,#2a2f38);--band:#c98a4b;--on:#1d1006}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,3.4vw,48px) max(5vw,16px)}.band>*{max-width:1240px;margin-inline:auto}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.08;font-weight:700;margin:0 auto 18px;letter-spacing:-.02em}
+h2{font-size:clamp(23px,2.6vw,31px);line-height:1.15;font-weight:700;margin:0 auto 8px;letter-spacing:-.01em}
+p{margin:0 0 14px;max-width:68ch}.band>p{margin-inline:auto;max-width:1240px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;min-height:44px}
+:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+#hero{background:var(--band);color:var(--on);transition:background .25s,color .25s}
+#sets,#cues{display:flex;flex-wrap:wrap;gap:8px}
+#sets button,#cues button{padding:0 16px;border-radius:22px;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,currentColor 38%,transparent);font-weight:500}
+#sets button[aria-pressed=true]{background:var(--on);color:var(--band);box-shadow:none}
+#cues button[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
+#about{margin:18px auto 12px}
+#pads h3{grid-column:1/-1;font-size:16px;font-weight:600;margin:14px 0 0}#pads h3:first-child{margin-top:0}#pads{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#pads button{position:relative;text-align:left;padding:14px 16px 12px;border-radius:14px;background:color-mix(in srgb,var(--on) 9%,transparent);overflow:hidden;font-weight:600;font-size:17px;line-height:1.25}
+#pads button:hover{background:color-mix(in srgb,var(--on) 15%,transparent)}
+#pads small,.row small{display:block;font-weight:400;font-size:13.5px;opacity:.82}
+svg.w{display:block;width:100%;height:58px;margin-bottom:8px}svg.w path{fill:currentColor}
+.on::after{content:"";position:absolute;inset:0;background:currentColor;opacity:.2;transform-origin:left;animation:run var(--d) linear both}
+@keyframes run{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+#bar{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-bottom:22px}
+.go{background:var(--on);color:var(--band);padding:0 22px;border-radius:24px;min-height:48px;font-weight:600}
+label{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:500;cursor:pointer}
+input[type=checkbox]{width:24px;height:24px;accent-color:var(--on)}input[type=range]{width:130px;height:32px;accent-color:var(--on)}
+#msg{font-size:14.5px;margin:10px auto 0;min-height:1.5em}
+#rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;margin:16px auto}
+.row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:16px;align-items:center;text-align:left;padding:10px 12px 10px 0;border-top:1px solid var(--line);font-weight:600}
+.row svg.w{height:44px;margin:0}.row i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:9px;box-shadow:0 0 0 1px var(--line)}
+.dark{background:var(--ink);color:var(--bg);padding:0 22px;border-radius:24px;min-height:48px;font-weight:600}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15.5px}th{font-weight:600;text-align:left;white-space:nowrap}td,th{padding:11px 18px 11px 0;border-top:1px solid var(--line);vertical-align:top}thead th{border:0;color:var(--dim)}
+a{color:inherit;text-underline-offset:3px}
+#two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}#two ul{margin:8px 0 0;padding-left:20px}#two li{margin-bottom:8px}
+#last{border-top:1px solid var(--line)}
+@media(max-width:760px){#pads button{padding:12px;font-size:15.5px}#rows,#two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){#pads{grid-template-columns:repeat(2,minmax(0,1fr))}#pads button{padding:12px}svg.w{height:44px}#sets button,#cues button{padding:0 13px}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td,.stack th{border:0;padding:2px 0}}
+@media(prefers-reduced-motion:reduce){.on::after{animation:none}#hero{transition:none}}
+</style></head><body>
+<section class="band" id="hero">
+<h1>Nghe thử bộ tiếng Lumio</h1>
+<div id="sets" role="group" aria-label="Chọn bộ tiếng"></div>
+<p id="about"></p>
+<div id="bar"><button class="go" id="all">Nghe cả bộ</button>
+<label for="small"><input type="checkbox" id="small">Giả loa nhỏ của máy</label>
+<label for="vol">Âm lượng <input type="range" id="vol" min="0" max="100" value="60"></label></div>
+<div id="pads"></div>
+<p id="msg" role="status">Độ to giữa các tiếng đúng tỷ lệ như khi máy phát. iPhone không ra tiếng thì tắt chế độ im lặng.</p>
+</section>
+<section class="band">
+<h2>So cùng một tiếng giữa các bộ</h2>
+<p>Chọn một việc, rồi nghe từng bộ hoặc nghe lần lượt.</p>
+<div id="cues" role="group" aria-label="Chọn tiếng để so"></div>
+<div id="rows"></div>
+<div><button class="dark" id="allrows">Nghe lần lượt các bộ</button></div>
+</section>
+<section class="band" id="last">
+<h2>Tiếng lấy từ đâu</h2>
+<p>Mọi tệp đều theo giấy phép CC0 hoặc do Claude tự dựng bằng mã: được dùng trong máy bán ra, được phát lại trong kho tải về, không bắt buộc ghi tên tác giả.</p>
+<table class="stack"><thead><tr><th>Bộ</th><th>Cách làm</th><th>Nguồn</th></tr></thead><tbody id="src"></tbody></table>
+<p style="margin-top:18px">Không dùng tiếng của Pixabay, Mixkit và ZapSplat. Theo điều khoản tra được ngày 31/12/2026, họ cho dùng miễn phí nhưng cấm phát lại tệp tiếng rời, mà gói tải về từ kho GitHub chính là tệp rời.</p>
+</section>
+<section class="band" id="end"><div id="two">
+<div><h2>Đổi bộ trên máy sẽ thế nào</h2><p>Đây là thiết kế cho bản sau 1.1.0, chưa có trong máy.</p><ul>
+<li>Gỗ ấm nằm sẵn trong máy. Tám bộ kia nằm chung kho với theme, tải về khi chọn.</li>
+<li>Có nút nghe thử 60 giây trước khi giữ, giống theme.</li>
+<li>Bộ tải về thiếu tiếng nào thì máy dùng tiếng Gỗ ấm cho tiếng đó.</li>
+<li>Tiếng báo động luôn là tiếng có sẵn trong máy, không bộ nào đổi được.</li></ul></div>
+<div><h2>Chưa kiểm</h2><ul>
+<li>Chưa phát trên loa V1s thật. Nút giả loa nhỏ là ước lượng, không phải số đo loa.</li>
+<li>Chưa ai nghe bằng tai: độ to và âm vực mới chỉ được đo trên máy tính.</li>
+<li>Chưa kiểm các tiếng mới trong app: mã đổi bộ tiếng chưa có.</li></ul></div></div>
+</section>
+<script>{
+const SETS=/*SETS*/;
+const CUES=/*CUES*/;
+const $=i=>document.getElementById(i);
+let cur=SETS.find(s=>s.id=='sfx-go-am'),cue='doorbell',ctx,out,sim,run=0;const buf={};
+const wave=p=>{const n=p.length;return `<svg class="w" viewBox="0 0 ${n} 100" preserveAspectRatio="none" aria-hidden="true"><path d="${p.map((v,i)=>`M${i+.12} ${50-Math.max(v,1.5)/2}h.76v${Math.max(v,1.5)}h-.76z`).join('')}"/></svg>`};
+function audio(){if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();out=ctx.createGain();sim=[];
+  const f=(t,q,h,g)=>{const b=ctx.createBiquadFilter();b.type=t;b.frequency.value=h;b.Q.value=q;if(g)b.gain.value=g;return b};
+  sim=[f('highpass',.54,350),f('highpass',1.31,350),f('lowpass',.54,11000),f('lowpass',1.31,11000),f('peaking',1.2,900,3),f('peaking',1,3200,2)];
+  sim.forEach((b,i)=>i&&sim[i-1].connect(b));route();vol()}if(ctx.state!='running')ctx.resume()}
+function route(){if(!ctx)return;out.disconnect();sim.at(-1).disconnect();if($('small').checked){out.connect(sim[0]);sim.at(-1).connect(ctx.destination)}else out.connect(ctx.destination)}
+function vol(){if(out)out.gain.value=(($('vol').value/100)**2)*5}
+const get=s=>buf[s]??=fetch(`audio/${s}.mp3`).then(r=>{if(!r.ok)throw Error(r.status);return r.arrayBuffer()}).then(a=>new Promise((ok,no)=>ctx.decodeAudioData(a,ok,no))).catch(e=>{delete buf[s];throw e});
+async function play(s,c,el){audio();try{const b=await get(s),[at,len]=SETS.find(x=>x.id==s).moc[c],n=ctx.createBufferSource();n.buffer=b;n.connect(out);n.start(0,at,len+.06);
+  el.classList.remove('on');void el.offsetWidth;el.style.setProperty('--d',len+'s');el.classList.add('on');setTimeout(()=>el.classList.remove('on'),len*1000+60);return len}
+  catch(e){$('msg').textContent='Chưa tải được tiếng này. Kiểm tra mạng rồi bấm lại.';return 0}}
+const wait=t=>new Promise(r=>setTimeout(r,t*1000));
+async function chain(btn,list,label){if(btn.dataset.r){run++;return}const me=++run;btn.dataset.r=1;btn.textContent='Dừng';
+  for(const [s,c,el] of list()){if(me!=run)break;const d=await play(s,c,el);await wait(Math.max(.55,d+.3))}
+  delete btn.dataset.r;btn.textContent=label}
+function hero(){const r=document.documentElement.style;r.setProperty('--band',cur.mau);r.setProperty('--on',cur.chu);
+  $('sets').innerHTML=SETS.map(s=>`<button aria-pressed="${s==cur}" data-s="${s.id}">${s.ten}</button>`).join('');$('about').textContent=cur.ta;
+  $('pads').innerHTML=CUES.map((c,i)=>`${c.nhom!=CUES[i-1]?.nhom?`<h3>${c.nhom}</h3>`:''}<button data-c="${c.id}">${wave(cur.song[c.id])}${c.ten}<small>${c.khi}</small></button>`).join('')}
+function rows(){$('cues').innerHTML=CUES.map(c=>`<button aria-pressed="${c.id==cue}" data-c="${c.id}">${c.ten}</button>`).join('');
+  $('rows').innerHTML=SETS.map(s=>`<button class="row" data-s="${s.id}"><span><i style="background:${s.mau}"></i>${s.ten}</span>${wave(s.song[cue])}</button>`).join('')}
+$('sets').onclick=e=>{const b=e.target.closest('button');if(!b)return;run++;cur=SETS.find(s=>s.id==b.dataset.s);hero();$('sets').querySelector('[aria-pressed=true]').focus({preventScroll:true});play(cur.id,'scene',$('pads').querySelector('[data-c=scene]'))};
+$('pads').onclick=e=>{const b=e.target.closest('button');if(b)play(cur.id,b.dataset.c,b)};
+$('cues').onclick=e=>{const b=e.target.closest('button');if(!b)return;run++;cue=b.dataset.c;rows();$('cues').querySelector('[aria-pressed=true]').focus({preventScroll:true})};
+$('rows').onclick=e=>{const b=e.target.closest('button');if(b)play(b.dataset.s,cue,b)};
+$('all').onclick=()=>chain($('all'),()=>[...$('pads').querySelectorAll('button')].map(b=>[cur.id,b.dataset.c,b]),'Nghe cả bộ');
+$('allrows').onclick=()=>chain($('allrows'),()=>[...$('rows').children].map(b=>[b.dataset.s,cue,b]),'Nghe lần lượt các bộ');
+$('small').onchange=route;$('vol').oninput=vol;
+$('src').innerHTML=SETS.filter(s=>s.nguon).map(s=>`<tr><th>${s.ten}</th><td>${s.cach}</td><td>${s.nguon}</td></tr>`).join('');
+hero();rows();
+}</script></body></html>
