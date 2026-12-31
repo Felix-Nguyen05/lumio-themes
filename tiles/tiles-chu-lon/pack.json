@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-chu-lon",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Chữ lớn",
+    "en": "Large type"
+  },
+  "desc": {
+    "vi": "Không hình, số và chữ to, vạch màu bên trái cho biết máy đang bật.",
+    "en": "No pictures: large numbers and words, and a bar on the left that shows what is on."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

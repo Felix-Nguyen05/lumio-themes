@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-kinh-mo",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Kính mờ",
+    "en": "Frosted glass"
+  },
+  "desc": {
+    "vi": "Thẻ trong như kính, nhìn thấy ảnh nền, đồ vật cũng bằng kính.",
+    "en": "Clear cards that let the wallpaper through, and things made of glass."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

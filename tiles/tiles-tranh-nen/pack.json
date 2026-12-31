@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-tranh-nen",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Tranh nền",
+    "en": "Backdrop"
+  },
+  "desc": {
+    "vi": "Hình lớn nằm sau chữ, tràn ra mép thẻ.",
+    "en": "A large picture behind the words, running off the edge of the card."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}
