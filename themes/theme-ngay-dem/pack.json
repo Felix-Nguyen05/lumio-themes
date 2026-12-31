@@ -10,8 +10,8 @@
   "en": "Day and night"
  },
  "desc": {
-  "vi": "Nắng qua cửa sổ ban ngày, than ấm ban đêm. Tự đổi theo mặt trời.",
-  "en": "Window light by day, warm charcoal by night. Follows the sun."
+  "vi": "Than ấm khi tối, nắng qua cửa sổ khi sáng. Mặc định nền tối, bật Tự động để đổi theo mặt trời.",
+  "en": "Warm charcoal when dark, window light when light. Starts dark; choose Automatic to follow the sun."
  },
  "author": "Lumio",
  "license": "Lumio",
