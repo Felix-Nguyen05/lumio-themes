@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-quoc-khanh",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Quốc khánh",
+    "en": "National Day"
+  },
+  "desc": {
+    "vi": "Tia nắng và hoa sen ở góc, đồ vật đỏ viền vàng.",
+    "en": "Sun rays and a lotus in the corner, things in red with a gold edge."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

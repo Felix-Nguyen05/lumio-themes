@@ -68,6 +68,10 @@ Bộ thẻ đang có, bộ nào cũng dùng được với mọi theme, nền s�
 | ![](tiles/tiles-trung-thu/thumb.jpg) | [Trung thu](tiles/tiles-trung-thu) | Vân mây, đèn ông sao |
 | ![](tiles/tiles-giang-sinh/thumb.jpg) | [Giáng sinh](tiles/tiles-giang-sinh) | Cành thông, quả đỏ |
 | ![](tiles/tiles-nam-moi/thumb.jpg) | [Năm mới](tiles/tiles-nam-moi) | Vàng champagne, pháo hoa |
+| ![](tiles/tiles-gio-to/thumb.jpg) | [Giỗ Tổ](tiles/tiles-gio-to) | Mặt trống đồng, chim lạc |
+| ![](tiles/tiles-quoc-khanh/thumb.jpg) | [Quốc khánh](tiles/tiles-quoc-khanh) | Tia nắng, hoa sen |
+| ![](tiles/tiles-hoa/thumb.jpg) | [Ngày hoa](tiles/tiles-hoa) | Mẫu đơn giấy, hồng phấn |
+| ![](tiles/tiles-sinh-nhat/thumb.jpg) | [Sinh nhật](tiles/tiles-sinh-nhat) | Viền như đường khâu, dây cờ, bóng bay |
 
 Thẻ khóa cửa, báo động, báo khói, gas và rò nước luôn là của app, gói không thay được. Hình trong bộ thẻ do Lumio vẽ bằng mã. Dựng lại: `python tools/ve-the/goi.py [mã gói]`; ảnh xem trước cắt từ ảnh chụp app bằng `tools/ve-the/anh.py`.
 

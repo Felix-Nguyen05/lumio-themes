@@ -96,3 +96,85 @@ def gach():
 def tuyet_roi(so=9, hat=3):
     r = Random(hat)
     return "".join(tron(r.uniform(-46, 46), r.uniform(-46, 46), r.choice((1, 1.5, 2.2))) for _ in range(so))
+
+
+def cho(net, x, y, goc=0, k=1, lat=1):
+    """Đặt một hình vẽ quanh 0, 0 vào chỗ khác: phóng k, lật dọc, quay goc độ, rồi dời. net: [(lệnh, x, y, ...)]."""
+    c, s = cos(goc * pi / 180) * k, sin(goc * pi / 180) * k
+    out = ""
+    for lenh, *so in net:
+        out += lenh + " ".join(f"{n(x + u * c - v * lat * s)} {n(y + u * s + v * lat * c)}" for u, v in zip(so[::2], so[1::2]))
+    return out
+
+
+# Chim lạc bay về bên phải: mỏ dài, mào, hai cánh, đuôi xòe.
+CHIM_LAC = [("M", 11, .4), ("L", 5, -1.3), ("L", .6, -4.4), ("L", 2, -1.5), ("L", -.6, -1.6), ("L", -5.6, -7.6), ("L", -4.2, -1.5), ("L", -11.5, -2.8), ("L", -9.8, 0), ("L", -11.5, 2.4),
+            ("L", -4.2, 1.4), ("L", -6, 7), ("L", -.2, 1.5), ("L", 4.6, 1.2), ("Z",)]
+
+
+def trong_dong():
+    """Một phần tư mặt trống đồng, tâm ở góc dưới bên phải: vành và tia, vành răng cưa, rồi chim lạc bay ngược chiều kim đồng hồ."""
+    o = lambda r, g: (50 + r * cos(g * pi / 180), 50 + r * sin(g * pi / 180))
+    p = lambda r, g: " ".join(n(v) for v in o(r, g))
+    vanh = "".join(cung(50, 50, r, 180, 270) for r in (24, 27, 41, 44, 60, 63, 84, 88, 92))
+    cham = "".join(tron(*o(52, 185 + 10 * i), 2.6) for i in range(9)) + "".join(tron(*o(52, 185 + 10 * i), .9) for i in range(9))
+    tia = "".join(f"M{p(9, 180 + 22.5 * i)}L{p(21, 191.25 + 22.5 * i)}L{p(9, 202.5 + 22.5 * i)}Z" for i in range(4))
+    rang = "".join(f"M{p(29, 180 + 9 * i)}L{p(39, 184.5 + 9 * i)}L{p(29, 189 + 9 * i)}Z" for i in range(10))
+    chim = "".join(cho(CHIM_LAC, *o(73.5, g), g - 90, .98) for g in (190.5, 213.5, 236.5, 259.5))
+    return vanh, cham, tia + rang, chim
+
+
+def tia_nang(so=9, r=104):
+    """Tia nắng quanh góc dưới bên phải, đầu ngoài nhọn, một tia dài rồi một tia ngắn."""
+    p = lambda k, g: f"{n(50 + k * cos(g * pi / 180))} {n(50 + k * sin(g * pi / 180))}"
+    out, buoc = "", 90 / so
+    for i in range(so):
+        g = 180 + buoc * (i + .5)
+        out += f"M{p(40, g - buoc * .36)}L{p(r * (.74 if i % 2 else 1), g)}L{p(40, g + buoc * .36)}Z"
+    return out
+
+
+def canh_sen(x, y, dai, rong, goc):
+    """Một cánh sen nhọn, gốc ở x, y, chỉ về góc goc."""
+    return cho([("M", 0, 0), ("C", dai * .22, -rong * 1.15, dai * .7, -rong * .95, dai, 0), ("C", dai * .7, rong * .95, dai * .22, rong * 1.15, 0, 0), ("Z",)], x, y, goc)
+
+
+def hoa_sen(x, y, k):
+    """Bông sen nhìn ngang: cánh sau, rồi cánh trước."""
+    sau = "".join(canh_sen(x, y, k * d, k * .2, g) for g, d in ((-164, .98), (-16, .98), (-140, 1.04), (-40, 1.04), (-113, 1.08), (-67, 1.08)))
+    truoc = "".join(canh_sen(x, y, k * d, k * .21, g) for g, d in ((-152, .8), (-28, .8), (-126, .86), (-54, .86), (-90, .92)))
+    return sau, truoc
+
+
+def mau_don(x, y, r, lech=0):
+    """Mẫu đơn giấy: các lớp cánh lồng nhau, lớp trong xoay nửa cánh; trả về từng lớp, ngoài vào trong."""
+    return [hoa(x, y, r * k, so, lech + i * 19, .84) for i, (k, so) in enumerate(((1, 8), (.77, 7), (.55, 6), (.34, 5)))]
+
+
+def la(x, y, dai, goc, rong=.3):
+    """Một chiếc lá nhọn và gân giữa."""
+    return cho([("M", 0, 0), ("C", dai * .25, -dai * rong, dai * .65, -dai * rong * .9, dai, 0), ("C", dai * .65, dai * rong * .9, dai * .25, dai * rong, 0, 0), ("Z",)], x, y, goc), \
+        cho([("M", dai * .08, 0), ("L", dai * .86, 0)], x, y, goc)
+
+
+def bong_bay(x, y, r, goc=0):
+    """Bóng bay: quả bóng, nút buộc, dây và vệt sáng."""
+    bong = cho([("M", 0, r * 1.18), ("C", -r * .62, r * .98, -r, r * .5, -r, -r * .08), ("C", -r, -r * .72, -r * .56, -r * 1.1, 0, -r * 1.1), ("C", r * .56, -r * 1.1, r, -r * .72, r, -r * .08),
+                ("C", r, r * .5, r * .62, r * .98, 0, r * 1.18), ("Z",), ("M", 0, r * 1.14), ("L", -r * .16, r * 1.36), ("L", r * .16, r * 1.36), ("Z",)], x, y, goc)
+    sang = cho([("M", -r * .56, -r * .3), ("C", -r * .5, -r * .62, -r * .34, -r * .78, -r * .12, -r * .84)], x, y, goc)
+    return bong, sang
+
+
+def day_co(dau, cuoi, vong, so, k):
+    """Dây cờ võng từ dau tới cuoi: dây, rồi cờ lẻ, cờ chẵn."""
+    (x0, y0), (x1, y1) = dau, cuoi
+    giua = (x0 + x1) / 2, (y0 + y1) / 2 + vong * 2
+    o = lambda t: tuple((1 - t) ** 2 * a + 2 * t * (1 - t) * b + t * t * c for a, b, c in zip(dau, giua, cuoi))
+    day = "M" + "L".join(f"{n(x)} {n(y)}" for x, y in (o(i / 14) for i in range(15)))
+    co = ["", ""]
+    for i in range(so):
+        a, b = o((i + .14) / so), o((i + .86) / so)
+        dx, dy = b[0] - a[0], b[1] - a[1]
+        dinh = (a[0] + b[0]) / 2 - dy * .25, (a[1] + b[1]) / 2 + k + dx * .1
+        co[i % 2] += f"M{n(a[0])} {n(a[1])}L{n(b[0])} {n(b[1])}L{n(dinh[0])} {n(dinh[1])}Z"
+    return (day, *co)
