@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-bieu-tuong",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Biểu tượng lớn",
+    "en": "Big icons"
+  },
+  "desc": {
+    "vi": "Mỗi thẻ một biểu tượng trong vòng tròn, đang bật thì sáng lên.",
+    "en": "One icon in a circle on each card; it lights up when the device is on."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-gach-bong",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Gạch bông",
+    "en": "Cement tile"
+  },
+  "desc": {
+    "vi": "Nền hoa văn gạch bông, viền đôi, màu ngọc và vàng đất.",
+    "en": "Cement tile pattern, a double edge, teal and ochre."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

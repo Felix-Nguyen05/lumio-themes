@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-tet",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Tết",
+    "en": "Lunar New Year"
+  },
+  "desc": {
+    "vi": "Viền chỉ vàng, nhành mai ở góc, đồ vật đỏ và vàng.",
+    "en": "A thin gold edge, a branch of apricot blossom, things in red and gold."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

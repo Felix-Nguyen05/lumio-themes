@@ -1,0 +1,8 @@
+{
+  "frame": {"corner": 26, "shape": "round", "fill": "solid", "edge": "none", "width": 1.5, "c": "line", "bar": "none", "lit": "glow"},
+  "button": {"corner": 26, "fill": "soft"},
+  "text": {"number": 1, "face": "regular"},
+  "picture": {"kind": "icon", "place": "side", "size": 0.84, "badge": "round"},
+  "ornaments": [],
+  "things": {}
+}

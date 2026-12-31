@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-khoi-mau",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Khối màu",
+    "en": "Colour blocks"
+  },
+  "desc": {
+    "vi": "Mảng màu phẳng tươi, góc tròn lớn, thẻ đang bật nhuộm cả mặt.",
+    "en": "Flat, bright shapes on very round cards that take on the colour of what is on."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}
