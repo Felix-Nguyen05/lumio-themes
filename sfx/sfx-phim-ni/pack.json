@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-phim-ni",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123112,
+ "name": {
+  "vi": "Phím nỉ",
+  "en": "Felt keys"
+ },
+ "desc": {
+  "vi": "Đàn piano thu thật, làm mềm như có lớp nỉ. Êm, hợp phòng ngủ.",
+  "en": "A recorded piano, softened as if by felt. Quiet, good for a bedroom."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}

@@ -10,10 +10,14 @@ Themes, icon sets and sound sets for Lumio Panel. None is built into the app: a 
 |---|---|---|
 | `themes/<mã gói>/` | Màu, ảnh nền | `theme`, format 1 (một nền) hoặc 2 (nửa ngày và nửa đêm) |
 | `icons/<mã gói>/` | Biểu tượng | `icons`, format 1 |
-| `sfx/<mã gói>/` | Tiếng phản hồi | `sfx`, dành sẵn chỗ, app chưa đọc |
-| `tools/` | Mã vẽ ảnh nền | |
+| `sfx/<mã gói>/` | Tiếng phản hồi, mỗi bộ 28 tiếng | `sfx`, format 1; app chưa đọc |
+| `tools/` | Mã vẽ ảnh nền; `tools/sfx/` là mã dựng, tệp gốc và bài kiểm bộ tiếng | |
 
 Theme đang có: [Ngày và Đêm](themes/theme-ngay-dem), cần Lumio Panel sau bản 1.1.0.
+
+Bộ tiếng đang có: [Pha lê](sfx/sfx-pha-le), [Phím nỉ](sfx/sfx-phim-ni), [Tre Việt](sfx/sfx-tre-viet), [Đồ thật](sfx/sfx-do-that), [Tối giản](sfx/sfx-toi-gian), [Viễn tưởng](sfx/sfx-vien-tuong), [Trò chơi](sfx/sfx-tro-choi), [Điện tử](sfx/sfx-dien-tu). Bộ mặc định Gỗ ấm nằm sẵn trong app. Tiếng báo động không bao giờ nằm trong gói, máy luôn dùng tiếng trong app.
+
+Kiểm một bộ tiếng: `python -I tools/sfx/ma/sfx_pack.py sfx/<mã gói>` (12 tiếng bắt buộc, OGG Vorbis một kênh, tối đa 30 KB một tệp, độ to lệch không quá 2 dB; phần đo độ to cần numpy, scipy và ffmpeg).
 
 Mỗi gói là một thư mục có `pack.json`, tệp nội dung, `NGUON.md` (nguồn và giấy phép của từng tệp), `thumb.jpg` 320×180 và ảnh xem trước 960×540. Luật đầy đủ: mục C-036 trong tài liệu hợp đồng của Lumio Panel.
 

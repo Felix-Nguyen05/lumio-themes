@@ -2,3 +2,6 @@
 *.pem
 *.key
 __pycache__/
+tools/sfx/ra/
+tools/sfx/goi/
+tools/sfx/trang/

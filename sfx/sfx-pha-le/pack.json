@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-pha-le",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123112,
+ "name": {
+  "vi": "Pha lê",
+  "en": "Crystal"
+ },
+ "desc": {
+  "vi": "Ly thủy tinh gõ nhẹ. Trong, thanh, ngân dài.",
+  "en": "Glasses tapped lightly. Clear, bright, with a long ring."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}

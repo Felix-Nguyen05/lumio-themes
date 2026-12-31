@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-vien-tuong",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123112,
+ "name": {
+  "vi": "Viễn tưởng",
+  "en": "Sci-fi"
+ },
+ "desc": {
+  "vi": "Như bảng điều khiển trong phim khoa học viễn tưởng.",
+  "en": "Like a control panel in a science fiction film."
+ },
+ "author": "Romain Simon (UISFX)",
+ "license": "CC0-1.0",
+ "files": {}
+}

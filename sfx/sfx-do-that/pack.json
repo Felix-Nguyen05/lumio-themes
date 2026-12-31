@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-do-that",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123112,
+ "name": {
+  "vi": "Đồ thật",
+  "en": "Real things"
+ },
+ "desc": {
+  "vi": "Công tắc, chốt cửa, vải kéo thu âm thật, thêm nốt vibraphone.",
+  "en": "Recorded switches, door latches and cloth, with vibraphone notes."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}
