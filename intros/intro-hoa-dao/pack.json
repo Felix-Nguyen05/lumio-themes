@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-hoa-dao",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Hoa đào",
+  "en": "Peach blossom"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Hoa đào.",
+  "en": "The intro of the Peach blossom theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

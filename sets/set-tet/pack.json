@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "set-tet",
+ "type": "set",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Bộ Tết",
+  "en": "Lunar New Year set"
+ },
+ "desc": {
+  "vi": "Trọn bộ Tết: màu, hình nền, thẻ, tiếng, màn chờ và đoạn giới thiệu.",
+  "en": "The whole Lunar New Year set: colours, wallpaper, cards, sounds, standby screen and intro."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

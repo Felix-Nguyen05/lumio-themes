@@ -1,0 +1,17 @@
+{
+ "parts": {
+  "theme": "theme-nam-moi",
+  "scene": "scene-nam-moi",
+  "sfx": "sfx-nam-moi",
+  "tiles": "tiles-nam-moi"
+ },
+ "days": [
+  {
+   "calendar": "solar",
+   "month": 1,
+   "day": 1,
+   "before": 5,
+   "after": 3
+  }
+ ]
+}

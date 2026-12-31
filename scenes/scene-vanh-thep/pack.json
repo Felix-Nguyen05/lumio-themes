@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-vanh-thep",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Vành thép",
+  "en": "Steel orbits"
+ },
+ "desc": {
+  "vi": "Quả cầu đá đen vân trắng giữa ba vành thép nghiêng, một viên bi thép trôi bên ngoài.",
+  "en": "A black marble sphere inside three tilted steel rings, a steel ball drifting outside."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

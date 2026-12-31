@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-tet",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Tết",
+  "en": "Lunar New Year"
+ },
+ "desc": {
+  "vi": "Dê giấy đỏ trong vầng trăng vàng, mây cuộn. Nền tối đỏ son, nền sáng hồng phấn.",
+  "en": "A red paper goat in a golden moon, curling clouds. Vermilion when dark, soft pink when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

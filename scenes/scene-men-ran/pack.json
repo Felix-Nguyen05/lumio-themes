@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-men-ran",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Bát men rạn",
+  "en": "Crackle glaze"
+ },
+ "desc": {
+  "vi": "Bát men rạn miệng bịt đồng trước vành trăng mảnh, viên bi đồng lơ lửng, sáng trượt chậm trên men.",
+  "en": "A crackle-glazed bowl with a brass rim before a thin moon, a brass ball floating, light sliding over the glaze."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

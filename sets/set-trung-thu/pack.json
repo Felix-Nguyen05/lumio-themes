@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "set-trung-thu",
+ "type": "set",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Bộ Trung thu",
+  "en": "Mid-Autumn set"
+ },
+ "desc": {
+  "vi": "Trọn bộ Trung thu: màu, hình nền, thẻ, tiếng, màn chờ và đoạn giới thiệu.",
+  "en": "The whole Mid-Autumn set: colours, wallpaper, cards, sounds, standby screen and intro."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

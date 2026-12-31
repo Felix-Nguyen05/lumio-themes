@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-trung-thu",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Trung thu",
+  "en": "Mid-Autumn"
+ },
+ "desc": {
+  "vi": "Trăng rằm sau gốc đa và thỏ ngọc, đèn ông sao, đom đóm bay.",
+  "en": "The full moon behind the banyan and the jade rabbit, star lanterns, fireflies."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

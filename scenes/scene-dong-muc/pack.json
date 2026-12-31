@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-dong-muc",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Đồng mức",
+  "en": "Contour lines"
+ },
+ "desc": {
+  "vi": "Núi giấy xếp theo đường đồng mức, ánh sáng trượt chậm.",
+  "en": "Paper mountains along their contour lines, light passing slowly."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-trung-thu",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Trung thu",
+  "en": "Mid-Autumn"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Trung thu.",
+  "en": "The intro of the Mid-Autumn theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

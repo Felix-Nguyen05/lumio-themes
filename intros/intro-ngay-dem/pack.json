@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-ngay-dem",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Ngày và Đêm",
+  "en": "Day and Night"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Ngày và Đêm.",
+  "en": "The intro of the Day and Night theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

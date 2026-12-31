@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-ro-xa",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Rõ từ xa",
+  "en": "Clear from afar"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Rõ từ xa.",
+  "en": "The intro of the Clear from afar theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

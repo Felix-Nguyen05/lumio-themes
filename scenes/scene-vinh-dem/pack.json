@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-vinh-dem",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Vịnh đêm",
+  "en": "Bay at night"
+ },
+ "desc": {
+  "vi": "Trăng trên vịnh, thuyền gỗ trôi qua vệt sáng.",
+  "en": "The moon over the bay, a wooden boat crossing its light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

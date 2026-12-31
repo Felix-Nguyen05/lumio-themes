@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-doi-chieu",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Đồi chiều",
+  "en": "Evening hills"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Đồi chiều.",
+  "en": "The intro of the Evening hills theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

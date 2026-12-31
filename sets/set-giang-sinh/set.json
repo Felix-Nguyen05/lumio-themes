@@ -1,0 +1,17 @@
+{
+ "parts": {
+  "theme": "theme-giang-sinh",
+  "scene": "scene-giang-sinh",
+  "sfx": "sfx-giang-sinh",
+  "tiles": "tiles-giang-sinh"
+ },
+ "days": [
+  {
+   "calendar": "solar",
+   "month": 12,
+   "day": 25,
+   "before": 15,
+   "after": 1
+  }
+ ]
+}

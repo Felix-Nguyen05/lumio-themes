@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-gom-xanh",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Gốm xanh",
+  "en": "Blue porcelain"
+ },
+ "desc": {
+  "vi": "Hoa sen men lam bên hồ trăng, cánh sen trắng bay.",
+  "en": "Blue-glaze lotus by a moonlit lake, white petals drifting."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

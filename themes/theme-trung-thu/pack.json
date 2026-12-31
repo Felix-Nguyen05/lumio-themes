@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-trung-thu",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Trung thu",
+  "en": "Mid-Autumn"
+ },
+ "desc": {
+  "vi": "Trăng rằm, gốc đa và thỏ ngọc trên mây. Nền tối xanh đêm, nền sáng xanh sương.",
+  "en": "The full moon, the banyan and the jade rabbit over clouds. Night blue when dark, mist blue when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

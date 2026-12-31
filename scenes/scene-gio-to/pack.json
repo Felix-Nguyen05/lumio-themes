@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-gio-to",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Giỗ Tổ",
+  "en": "Hùng Kings Day"
+ },
+ "desc": {
+  "vi": "Trống đồng xoay chậm trước mặt trời, đàn chim Lạc bay qua núi.",
+  "en": "A bronze drum turning slowly before the sun, Lạc birds over the hills."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

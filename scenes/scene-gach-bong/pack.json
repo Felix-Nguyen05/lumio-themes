@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-gach-bong",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Gạch bông",
+  "en": "Cement tiles"
+ },
+ "desc": {
+  "vi": "Nắng xiên trên nền gạch bông nhà phố cũ.",
+  "en": "Slanting sun on old town cement tiles."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

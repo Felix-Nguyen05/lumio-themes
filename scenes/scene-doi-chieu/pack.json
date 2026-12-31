@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-doi-chieu",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Đồi chiều",
+  "en": "Evening hills"
+ },
+ "desc": {
+  "vi": "Mặt trời lặn sau đồi, đàn chim về tổ.",
+  "en": "The sun setting behind the hills, birds going home."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

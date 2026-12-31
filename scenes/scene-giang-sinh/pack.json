@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-giang-sinh",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Giáng sinh",
+  "en": "Christmas"
+ },
+ "desc": {
+  "vi": "Nhà gỗ sáng đèn dưới tán thông, tuyết rơi chậm.",
+  "en": "A lit cabin among the firs, snow falling slowly."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

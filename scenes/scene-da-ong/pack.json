@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-da-ong",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Vòm đá ong",
+  "en": "Laterite arches"
+ },
+ "desc": {
+  "vi": "Ba lớp vòm đá ong lùi dần, viên bi đồng nằm ở ngưỡng cửa, bóng nắng đổi hướng.",
+  "en": "Three laterite arches one behind the other, a brass ball on the sill, the shadows turning."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

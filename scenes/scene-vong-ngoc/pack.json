@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-vong-ngoc",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Vòng ngọc",
+  "en": "Jade ring"
+ },
+ "desc": {
+  "vi": "Vòng ngọc treo trên thanh đồng đỏ, vân ngọc sáng dần rồi dịu lại.",
+  "en": "A jade ring on a copper bar, its veins slowly brightening and fading."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

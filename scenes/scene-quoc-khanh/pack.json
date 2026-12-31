@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-quoc-khanh",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Quốc khánh",
+  "en": "National Day"
+ },
+ "desc": {
+  "vi": "Sao vàng trong vầng sáng, chim câu và sen hồng.",
+  "en": "A gold star in the rising light, doves and pink lotus."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-gom-xanh",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Gốm xanh",
+  "en": "Blue porcelain"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Gốm xanh.",
+  "en": "The intro of the Blue porcelain theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}
