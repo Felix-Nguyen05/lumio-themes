@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-gio-to",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Giỗ Tổ",
+  "en": "Hung Kings Day"
+ },
+ "desc": {
+  "vi": "Trống đồng và chim lạc trước vầng sáng. Nền tối nâu trầm, nền sáng màu giấy dó.",
+  "en": "A bronze drum and lac birds before the glow. Deep brown when dark, handmade paper when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

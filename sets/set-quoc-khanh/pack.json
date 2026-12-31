@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "set-quoc-khanh",
+ "type": "set",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Bộ Quốc khánh",
+  "en": "National Day set"
+ },
+ "desc": {
+  "vi": "Trọn bộ Quốc khánh: màu, hình nền, thẻ, tiếng, màn chờ và đoạn giới thiệu.",
+  "en": "The whole National Day set: colours, wallpaper, cards, sounds, standby screen and intro."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

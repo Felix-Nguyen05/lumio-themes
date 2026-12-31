@@ -1,0 +1,17 @@
+{
+ "parts": {
+  "theme": "theme-gio-to",
+  "scene": "scene-gio-to",
+  "sfx": "sfx-gio-to",
+  "tiles": "tiles-gio-to"
+ },
+ "days": [
+  {
+   "calendar": "lunar",
+   "month": 3,
+   "day": 10,
+   "before": 2,
+   "after": 0
+  }
+ ]
+}

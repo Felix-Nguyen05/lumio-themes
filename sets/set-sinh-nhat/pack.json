@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "set-sinh-nhat",
+ "type": "set",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Bộ Sinh nhật",
+  "en": "Birthday set"
+ },
+ "desc": {
+  "vi": "Trọn bộ Sinh nhật: màu, hình nền, thẻ, tiếng, màn chờ và đoạn giới thiệu.",
+  "en": "The whole Birthday set: colours, wallpaper, cards, sounds, standby screen and intro."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

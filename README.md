@@ -36,6 +36,10 @@ Theme đang có, theme nào cũng đủ nền sáng và nền tối:
 | ![](themes/theme-trung-thu/thumb.jpg) | [Trung thu](themes/theme-trung-thu) | Trăng rằm, gốc đa, thỏ ngọc |
 | ![](themes/theme-giang-sinh/thumb.jpg) | [Giáng sinh](themes/theme-giang-sinh) | Nhà gỗ dưới tán thông tuyết |
 | ![](themes/theme-nam-moi/thumb.jpg) | [Năm mới](themes/theme-nam-moi) | Thành phố giao thừa trong vòm giấy |
+| ![](themes/theme-gio-to/thumb.jpg) | [Giỗ Tổ](themes/theme-gio-to) | Trống đồng và chim lạc trước vầng sáng |
+| ![](themes/theme-quoc-khanh/thumb.jpg) | [Quốc khánh](themes/theme-quoc-khanh) | Sao vàng, bồ câu và hoa sen |
+| ![](themes/theme-hoa/thumb.jpg) | [Ngày hoa](themes/theme-hoa) | Mẫu đơn giấy cho ngày của phụ nữ |
+| ![](themes/theme-sinh-nhat/thumb.jpg) | [Sinh nhật](themes/theme-sinh-nhat) | Bánh ba tầng, bóng bay, dây cờ |
 
 Bộ theo dịp, chọn một lần là đổi màu, hình nền, thẻ, tiếng và màn chờ; tới dịp máy tự bật (tắt được trong Cài đặt), hết dịp tự về giao diện cũ:
 
@@ -45,8 +49,14 @@ Bộ theo dịp, chọn một lần là đổi màu, hình nền, thẻ, tiếng
 | ![](sets/set-trung-thu/thumb.jpg) | [Bộ Trung thu](sets/set-trung-thu) | Từ 10 ngày trước tới 1 ngày sau rằm tháng Tám |
 | ![](sets/set-giang-sinh/thumb.jpg) | [Bộ Giáng sinh](sets/set-giang-sinh) | Từ 10/12 tới 26/12 |
 | ![](sets/set-nam-moi/thumb.jpg) | [Bộ Năm mới](sets/set-nam-moi) | Từ 27/12 tới 4/1 |
+| ![](sets/set-gio-to/thumb.jpg) | [Bộ Giỗ Tổ](sets/set-gio-to) | Từ 2 ngày trước tới mùng 10 tháng Ba âm lịch |
+| ![](sets/set-quoc-khanh/thumb.jpg) | [Bộ Quốc khánh](sets/set-quoc-khanh) | Từ 28/4 tới 1/5 và từ 30/8 tới 3/9 |
+| ![](sets/set-hoa/thumb.jpg) | [Bộ Ngày hoa](sets/set-hoa) | Từ 6/3 tới 8/3 và từ 18/10 tới 20/10 |
+| ![](sets/set-sinh-nhat/thumb.jpg) | [Bộ Sinh nhật](sets/set-sinh-nhat) | Không tự bật, chọn khi nhà có sinh nhật |
 
-Màn chờ: 18 cảnh giấy cắt lớp (mười theme đang có, bốn dịp trên, Giỗ Tổ, Quốc khánh, ngày của phụ nữ, sinh nhật) và năm cảnh vật liệu: [Vòng ngọc](scenes/scene-vong-ngoc), [Bát men rạn](scenes/scene-men-ran), [Vòm đá ong](scenes/scene-da-ong), [Lam gỗ](scenes/scene-lam-go), [Vành thép](scenes/scene-vanh-thep).
+Hai dịp trùng ngày thì máy dùng bộ của dịp gần hơn.
+
+Màn chờ: 18 cảnh giấy cắt lớp (mười theme thường ngày và tám dịp trên) và năm cảnh vật liệu: [Vòng ngọc](scenes/scene-vong-ngoc), [Bát men rạn](scenes/scene-men-ran), [Vòm đá ong](scenes/scene-da-ong), [Lam gỗ](scenes/scene-lam-go), [Vành thép](scenes/scene-vanh-thep).
 
 Bộ biểu tượng đang có: [Nét mảnh](icons/icons-net-manh), [Nét đậm](icons/icons-net-dam), [Thanh đậm](icons/icons-thanh-dam) (mỗi bộ 154 hình), [Hai lớp](icons/icons-hai-lop), [Khối đặc](icons/icons-khoi) (mỗi bộ 56 hình). Biểu tượng khóa, báo động và cảnh báo luôn là của app, gói không thay được.
 
@@ -75,7 +85,7 @@ Bộ thẻ đang có, bộ nào cũng dùng được với mọi theme, nền s�
 
 Thẻ khóa cửa, báo động, báo khói, gas và rò nước luôn là của app, gói không thay được. Hình trong bộ thẻ do Lumio vẽ bằng mã. Dựng lại: `python tools/ve-the/goi.py [mã gói]`; ảnh xem trước cắt từ ảnh chụp app bằng `tools/ve-the/anh.py`.
 
-Bộ tiếng đang có: [Pha lê](sfx/sfx-pha-le), [Phím nỉ](sfx/sfx-phim-ni), [Tre Việt](sfx/sfx-tre-viet), [Đồ thật](sfx/sfx-do-that), [Tối giản](sfx/sfx-toi-gian), [Viễn tưởng](sfx/sfx-vien-tuong), [Trò chơi](sfx/sfx-tro-choi), [Điện tử](sfx/sfx-dien-tu). Theo dịp lễ, chưa phát: [Tết](sfx/sfx-tet), [Trung thu](sfx/sfx-trung-thu), [Giáng sinh](sfx/sfx-giang-sinh), [Năm mới](sfx/sfx-nam-moi), [Giỗ Tổ](sfx/sfx-gio-to), [Quốc khánh](sfx/sfx-quoc-khanh), [Ngày của hoa](sfx/sfx-hoa) (8/3 và 20/10), [Sinh nhật](sfx/sfx-sinh-nhat). Bộ mặc định Gỗ ấm nằm sẵn trong app. Tiếng báo động không bao giờ nằm trong gói, máy luôn dùng tiếng trong app.
+Bộ tiếng đang có: [Pha lê](sfx/sfx-pha-le), [Phím nỉ](sfx/sfx-phim-ni), [Tre Việt](sfx/sfx-tre-viet), [Đồ thật](sfx/sfx-do-that), [Tối giản](sfx/sfx-toi-gian), [Viễn tưởng](sfx/sfx-vien-tuong), [Trò chơi](sfx/sfx-tro-choi), [Điện tử](sfx/sfx-dien-tu). Theo dịp lễ, chưa phát: [Tết](sfx/sfx-tet), [Trung thu](sfx/sfx-trung-thu), [Giáng sinh](sfx/sfx-giang-sinh), [Năm mới](sfx/sfx-nam-moi), [Giỗ Tổ](sfx/sfx-gio-to), [Quốc khánh](sfx/sfx-quoc-khanh), [Ngày hoa](sfx/sfx-hoa) (8/3 và 20/10), [Sinh nhật](sfx/sfx-sinh-nhat). Bộ mặc định Gỗ ấm nằm sẵn trong app. Tiếng báo động không bao giờ nằm trong gói, máy luôn dùng tiếng trong app.
 
 Kiểm một bộ tiếng: `python -I tools/sfx/ma/sfx_pack.py sfx/<mã gói>` (12 tiếng bắt buộc, OGG Vorbis một kênh, tối đa 30 KB một tệp, độ to lệch không quá 2 dB; phần đo độ to cần numpy, scipy và ffmpeg).
 

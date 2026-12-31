@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-hoa",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Ngày hoa",
+  "en": "Flowers"
+ },
+ "desc": {
+  "vi": "Mẫu đơn giấy bên vầng sáng hồng, cho ngày của phụ nữ. Nền tối mận chín, nền sáng hồng phấn.",
+  "en": "Paper peonies by a rosy glow, for women's days. Plum when dark, powder pink when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

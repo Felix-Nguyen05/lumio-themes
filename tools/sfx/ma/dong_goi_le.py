@@ -19,7 +19,7 @@ BO = {  # tên, mô tả hai thứ tiếng, màu nền và màu nét của ảnh
  'sfx-nam-moi': ('Năm mới', 'New Year', 'Ly chạm nhau và những nốt sáng vút lên.', 'Clinking glasses and bright rising notes.', '#1a1a3d', '#c9e4ff'),
  'sfx-gio-to': ('Giỗ Tổ', 'Hùng Kings’ Day', 'Trống đồng, cồng nhỏ và đàn đá trầm.', 'Bronze drum, small gong and low stone chimes.', '#4a3218', '#e9c98a'),
  'sfx-quoc-khanh': ('Quốc khánh', 'National Day', 'Kèn cor, chuông ống và trống nhỏ, sáng và gọn.', 'French horn, tubular bells and a small drum, bright and short.', '#a81e1e', '#ffe27a'),
- 'sfx-hoa': ('Ngày của hoa', 'Flower day', 'Dương cầm nỉ và dàn dây gảy, mềm và nhẹ. Cho 8/3 và 20/10.', 'Felt piano and plucked strings, soft and light. For 8 March and 20 October.', '#f3c9d2', '#5e1f33'),
+ 'sfx-hoa': ('Ngày hoa', 'Flowers', 'Dương cầm nỉ và dàn dây gảy, mềm và nhẹ. Cho 8/3 và 20/10.', 'Felt piano and plucked strings, soft and light. For 8 March and 20 October.', '#f3c9d2', '#5e1f33'),
  'sfx-sinh-nhat': ('Sinh nhật', 'Birthday', 'Hộp nhạc, dây cót và nút chai bật, vui và ngắn.', 'Music box, clockwork and a popping cork, cheerful and short.', '#f2b632', '#3b2200'),
 }
 if __name__ == '__main__':

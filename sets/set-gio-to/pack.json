@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "set-gio-to",
+ "type": "set",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Bộ Giỗ Tổ",
+  "en": "Hung Kings Day set"
+ },
+ "desc": {
+  "vi": "Trọn bộ Giỗ Tổ: màu, hình nền, thẻ, tiếng, màn chờ và đoạn giới thiệu.",
+  "en": "The whole Hung Kings Day set: colours, wallpaper, cards, sounds, standby screen and intro."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

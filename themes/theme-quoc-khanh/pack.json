@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-quoc-khanh",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Quốc khánh",
+  "en": "National Day"
+ },
+ "desc": {
+  "vi": "Sao vàng, bồ câu và hoa sen dưới tia nắng. Nền tối đỏ son, nền sáng màu nắng đào.",
+  "en": "A gold star, doves and lotus under the sunbeams. Deep red when dark, warm peach when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}
