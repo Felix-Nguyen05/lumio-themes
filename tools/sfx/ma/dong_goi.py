@@ -20,6 +20,6 @@ for ma, (vi, en, tvi, ten) in T.items():
     D = G / 'goi' / ma; D.mkdir(parents=True, exist_ok=True)
     for k in MA: shutil.copy(G / 'ra' / 'ogg' / ma / f'{k}.ogg', D)
     (D / 'NGUON.md').write_text(viet(ma, vi) + '| `thumb.jpg`, `preview-1.jpg` | Claude vẽ từ dạng sóng của chính bộ này |\n')
-    (D / 'pack.json').write_text(json.dumps(dict(schema=1, id=ma, type='sfx', format=1, versionCode=1, min_panel=26123112, name=dict(vi=vi, en=en), desc=dict(vi=tvi, en=ten), author=AI.get(ma, 'Lumio'), license='CC0-1.0', files={}), ensure_ascii=False, indent=1) + '\n')
+    (D / 'pack.json').write_text(json.dumps(dict(schema=1, id=ma, type='sfx', format=1, versionCode=1, min_panel=26123113, name=dict(vi=vi, en=en), desc=dict(vi=tvi, en=ten), author=AI.get(ma, 'Lumio'), license='CC0-1.0', files={}), ensure_ascii=False, indent=1) + '\n')
     s = next(x for x in S if x[0] == ma); anh[ma] = dict(mau=s[2], chu=s[3], song=[song(D / f'{k}.ogg', 40) for k in ('scene', 'success', 'doorbell', 'notify', 'toggle_on', 'curtain')])
 (G / 'goi' / 'anh.json').write_text(json.dumps(anh)); print(len(anh), 'gói')

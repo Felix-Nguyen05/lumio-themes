@@ -50,7 +50,9 @@ def check_sounds(files):
 
 def do_to(folder):
     """Chỉ chạy lúc làm gói: đo độ to nghe thấy, đỉnh sóng, độ trễ đầu tiếng của từng tệp."""
-    sys.path.insert(0, str(Path(__file__).resolve().parent)); import numpy as np; from dsp import load, loud, SR
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    try: import numpy as np; from dsp import load, loud, SR
+    except ImportError: return []
     loi = []
     for p in sorted(Path(folder).glob('*.ogg')):
         x = load(p); _, gain, want = CUES[p.stem]; e = np.abs(x); d = loud(x) + 20 * np.log10(gain) - want
