@@ -33,6 +33,10 @@ LE = [  # bốn bộ dịp lễ, cùng dạng bảng S; màu lấy theo dong_goi
  ('sfx-trung-thu', 'Trung thu', '#17305c', '#ffcf6b', 'Sáo trúc, trống ếch và tiếng gõ vành trống.', 'Sáo thu thật; trống dựng bằng mã', a('https://github.com/sgossner/VSCO-2-CE', 'VSCO 2 CE, Versilian Studios') + ' (sáo)'),
  ('sfx-giang-sinh', 'Giáng sinh', '#123d2d', '#f3e6c4', 'Celesta, lục lạc, chuông gió và chuông ống.', 'Chuông ống thu thật; phần còn lại dựng bằng mã', VCSL + ' (chuông ống)'),
  ('sfx-nam-moi', 'Năm mới', '#1a1a3d', '#c9e4ff', 'Ly chạm nhau, nốt sáng vút lên, bọt li ti.', 'Dựng hoàn toàn bằng mã', 'Claude tự làm'),
+ ('sfx-gio-to', 'Giỗ Tổ', '#4a3218', '#e9c98a', 'Trống đồng, cồng nhỏ và đàn đá trầm, trang nghiêm.', 'Dựng hoàn toàn bằng mã, không phải nhạc cụ thu thật', 'Claude tự làm'),
+ ('sfx-quoc-khanh', 'Quốc khánh', '#a81e1e', '#ffe27a', 'Kèn cor, chuông ống và trống nhỏ, sáng và gọn.', 'Kèn cor, chuông ống thu thật; trống dựng bằng mã', a('https://github.com/sgossner/VSCO-2-CE', 'VSCO 2 CE, Versilian Studios') + ' (kèn cor); ' + VCSL + ' (chuông ống)'),
+ ('sfx-hoa', '8/3 và 20/10', '#f3c9d2', '#5e1f33', 'Dương cầm nỉ và dàn dây gảy, mềm và nhẹ.', 'Nhạc cụ thu thật', a('https://github.com/sgossner/VSCO-2-CE', 'VSCO 2 CE, Versilian Studios') + ' (dàn dây); ' + VCSL + ' (piano)'),
+ ('sfx-sinh-nhat', 'Sinh nhật', '#f2b632', '#3b2200', 'Hộp nhạc, dây cót và nút chai bật, vui và ngắn.', 'Dựng hoàn toàn bằng mã', 'Claude tự làm'),
 ]
 GT = [('Dịp lễ', [('tet', 'Tết', '#8e1b1b'), ('trung-thu', 'Trung thu', '#17305c'), ('giang-sinh', 'Giáng sinh', '#123d2d'), ('nam-moi', 'Năm mới', '#1a1a3d'), ('quoc-khanh', 'Quốc khánh', '#b3201f'), ('gio-to', 'Giỗ Tổ Hùng Vương', '#6d4a1d'), ('hoa', '8/3 và 20/10', '#d9728c'), ('sinh-nhat', 'Sinh nhật', '#e6a531')]),
       ('Theme đã đăng', [('ngay-dem', 'Ngày và Đêm', '#c98a4b'), ('gach-bong', 'Gạch bông', '#2f8f83'), ('gom-xanh', 'Gốm xanh', '#2b4f9e'), ('vuon-la', 'Vườn lá', '#3e7a3a'), ('den-long', 'Đèn lồng', '#d9772b'), ('hoa-dao', 'Hoa đào', '#d1587a'), ('doi-chieu', 'Đồi chiều', '#8a4a6b'), ('vinh-dem', 'Vịnh đêm', '#1d3d5c'), ('dong-muc', 'Đồng mức', '#7d8590'), ('ro-xa', 'Rõ từ xa', '#e8e8e8')])]

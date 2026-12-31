@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-quoc-khanh",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Quốc khánh",
+  "en": "National Day"
+ },
+ "desc": {
+  "vi": "Kèn cor, chuông ống và trống nhỏ, sáng và gọn.",
+  "en": "French horn, tubular bells and a small drum, bright and short."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}

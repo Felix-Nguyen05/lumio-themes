@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-gio-to",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Giỗ Tổ",
+  "en": "Hùng Kings’ Day"
+ },
+ "desc": {
+  "vi": "Trống đồng, cồng nhỏ và đàn đá trầm.",
+  "en": "Bronze drum, small gong and low stone chimes."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}
