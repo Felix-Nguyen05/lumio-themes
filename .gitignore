@@ -1,0 +1,4 @@
+*.zip
+*.pem
+*.key
+__pycache__/

@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-ngay-dem",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123112,
+ "name": {
+  "vi": "Ngày và Đêm",
+  "en": "Day and night"
+ },
+ "desc": {
+  "vi": "Nắng qua cửa sổ ban ngày, than ấm ban đêm. Tự đổi theo mặt trời.",
+  "en": "Window light by day, warm charcoal by night. Follows the sun."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}
