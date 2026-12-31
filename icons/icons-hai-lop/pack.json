@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "icons-hai-lop",
+ "type": "icons",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Hai lớp",
+  "en": "Two layers"
+ },
+ "desc": {
+  "vi": "Thân mờ phía sau, phần đang làm việc đậm phía trước.",
+  "en": "A faint body behind, the working part in front."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

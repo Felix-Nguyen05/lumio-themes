@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "icons-khoi",
+ "type": "icons",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Khối đặc",
+  "en": "Solid"
+ },
+ "desc": {
+  "vi": "Hình khối đặc, chi tiết khoét ra. Nhìn rõ từ xa.",
+  "en": "Solid shapes with cut-out details. Clear from across the room."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

@@ -11,9 +11,26 @@ Themes, icon sets and sound sets for Lumio Panel. None is built into the app: a 
 | `themes/<mã gói>/` | Màu, ảnh nền | `theme`, format 1 (một nền) hoặc 2 (nửa ngày và nửa đêm) |
 | `icons/<mã gói>/` | Biểu tượng | `icons`, format 1 |
 | `sfx/<mã gói>/` | Tiếng phản hồi, mỗi bộ 28 tiếng | `sfx`, format 1; cần Lumio Panel 1.1.0 (mã 26123113) trở lên |
-| `tools/` | Mã vẽ ảnh nền; `tools/sfx/` là mã dựng, tệp gốc và bài kiểm bộ tiếng | |
+| `tools/` | Mã vẽ ảnh nền và biểu tượng (`tools/ve-viet/`); `tools/sfx/` là mã dựng, tệp gốc và bài kiểm bộ tiếng | |
 
-Theme đang có: [Ngày và Đêm](themes/theme-ngay-dem), cần Lumio Panel 1.1.0 (mã 26123113) trở lên.
+Theme đang có, theme nào cũng đủ nền sáng và nền tối:
+
+| | Theme | |
+|---|---|---|
+| ![](themes/theme-ngay-dem/thumb.jpg) | [Ngày và Đêm](themes/theme-ngay-dem) | Mặc định của máy đã nối Home Assistant |
+| ![](themes/theme-gach-bong/thumb.jpg) | [Gạch bông](themes/theme-gach-bong) | Nền gạch bông nhà phố cũ |
+| ![](themes/theme-gom-xanh/thumb.jpg) | [Gốm xanh](themes/theme-gom-xanh) | Hoa sen vẽ màu lam trên men gốm |
+| ![](themes/theme-vuon-la/thumb.jpg) | [Vườn lá](themes/theme-vuon-la) | Trầu bà, lá chuối, lá cọ |
+| ![](themes/theme-den-long/thumb.jpg) | [Đèn lồng](themes/theme-den-long) | Đèn lồng phố cổ |
+| ![](themes/theme-hoa-dao/thumb.jpg) | [Hoa đào](themes/theme-hoa-dao) | Cành đào ngày Tết |
+| ![](themes/theme-doi-chieu/thumb.jpg) | [Đồi chiều](themes/theme-doi-chieu) | Mặt trời thấp trên năm lớp đồi |
+| ![](themes/theme-vinh-dem/thumb.jpg) | [Vịnh đêm](themes/theme-vinh-dem) | Trăng non trên mặt nước |
+| ![](themes/theme-dong-muc/thumb.jpg) | [Đồng mức](themes/theme-dong-muc) | Đường đồng mức như trên bản đồ |
+| ![](themes/theme-ro-xa/thumb.jpg) | [Rõ từ xa](themes/theme-ro-xa) | Nền trơn, chữ tương phản cao |
+
+Bộ biểu tượng đang có: [Nét mảnh](icons/icons-net-manh), [Nét đậm](icons/icons-net-dam), [Thanh đậm](icons/icons-thanh-dam) (mỗi bộ 154 hình), [Hai lớp](icons/icons-hai-lop), [Khối đặc](icons/icons-khoi) (mỗi bộ 56 hình). Biểu tượng khóa, báo động và cảnh báo luôn là của app, gói không thay được.
+
+Theme và biểu tượng đều do Lumio vẽ bằng mã, không dùng ảnh hay bộ biểu tượng của bên khác. Dựng lại ảnh nền: `python tools/ve-viet/goi.py themes [mã gói]` (cần numpy, shapely, pillow, resvg_py). Mọi gói cần Lumio Panel 1.1.0 (mã 26123113) trở lên.
 
 Bộ tiếng đang có: [Pha lê](sfx/sfx-pha-le), [Phím nỉ](sfx/sfx-phim-ni), [Tre Việt](sfx/sfx-tre-viet), [Đồ thật](sfx/sfx-do-that), [Tối giản](sfx/sfx-toi-gian), [Viễn tưởng](sfx/sfx-vien-tuong), [Trò chơi](sfx/sfx-tro-choi), [Điện tử](sfx/sfx-dien-tu). Bộ mặc định Gỗ ấm nằm sẵn trong app. Tiếng báo động không bao giờ nằm trong gói, máy luôn dùng tiếng trong app.
 

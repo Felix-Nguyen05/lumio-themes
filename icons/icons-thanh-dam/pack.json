@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "icons-thanh-dam",
+ "type": "icons",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Thanh đậm",
+  "en": "Pen stroke"
+ },
+ "desc": {
+  "vi": "Nét thanh nét đậm như chữ viết ngòi bút lá tre. Đổi 154 biểu tượng trong app.",
+  "en": "Thin and thick strokes, as written with a broad nib pen. Changes 154 icons in the app."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

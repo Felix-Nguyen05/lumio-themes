@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-ro-xa",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Rõ từ xa",
+  "en": "Clear from afar"
+ },
+ "desc": {
+  "vi": "Nền trơn, chữ và viền tương phản cao, dễ đọc từ cuối phòng.",
+  "en": "Plain background, high contrast text and outlines, easy to read across the room."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

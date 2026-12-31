@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-vinh-dem",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Vịnh đêm",
+  "en": "Night bay"
+ },
+ "desc": {
+  "vi": "Trăng non trên mặt nước lặng. Xanh biển sâu khi tối, xanh sương khi sáng.",
+  "en": "A new moon over still water. Deep sea when dark, misty blue when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

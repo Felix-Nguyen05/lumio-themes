@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-vuon-la",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Vườn lá",
+  "en": "Leaf garden"
+ },
+ "desc": {
+  "vi": "Trầu bà, lá chuối, lá cọ quanh màn hình. Có nền sáng và nền tối.",
+  "en": "Monstera, banana and palm leaves around the screen. Light and dark."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

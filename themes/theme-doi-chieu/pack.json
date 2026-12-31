@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-doi-chieu",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Đồi chiều",
+  "en": "Evening hills"
+ },
+ "desc": {
+  "vi": "Mặt trời thấp trên năm lớp đồi. Mận chín khi tối, hồng đào khi sáng.",
+  "en": "A low sun over five rows of hills. Plum when dark, peach when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

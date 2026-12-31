@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "icons-net-dam",
+ "type": "icons",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Nét đậm",
+  "en": "Bold line"
+ },
+ "desc": {
+  "vi": "Nét to, rõ từ xa, hợp với theme Rõ từ xa. Đổi 154 biểu tượng trong app.",
+  "en": "Thick lines, clear from afar, made for the Clear from afar theme. Changes 154 icons in the app."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

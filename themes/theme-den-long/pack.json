@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-den-long",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Đèn lồng",
+  "en": "Lanterns"
+ },
+ "desc": {
+  "vi": "Đèn lồng phố cổ: thắp sáng khi tối, treo trên tường vàng khi sáng.",
+  "en": "Old town lanterns: glowing when dark, on a yellow wall when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

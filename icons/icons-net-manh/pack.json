@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "icons-net-manh",
+ "type": "icons",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Nét mảnh",
+  "en": "Fine line"
+ },
+ "desc": {
+  "vi": "Nét thanh nhẹ, hợp với đồng hồ chữ mảnh. Đổi 154 biểu tượng trong app.",
+  "en": "Light, fine lines that match the thin clock. Changes 154 icons in the app."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

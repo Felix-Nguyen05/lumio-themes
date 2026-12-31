@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-hoa-dao",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Hoa đào",
+  "en": "Peach blossom"
+ },
+ "desc": {
+  "vi": "Cành đào ngày Tết trên nền sơn mài đỏ hoặc giấy hồng nhạt.",
+  "en": "Peach branches for Tet, on red lacquer or pale pink paper."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

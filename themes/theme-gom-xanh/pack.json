@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-gom-xanh",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Gốm xanh",
+  "en": "Blue ceramic"
+ },
+ "desc": {
+  "vi": "Hoa sen vẽ màu lam như trên gốm. Men trắng khi sáng, men lam khi tối.",
+  "en": "Lotus in cobalt blue, as painted on ceramic. White glaze when light, blue when dark."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}
