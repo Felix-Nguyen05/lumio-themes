@@ -1,0 +1,24 @@
+{
+ "parts": {
+  "theme": "theme-hoa",
+  "scene": "scene-hoa",
+  "sfx": "sfx-hoa",
+  "tiles": "tiles-hoa"
+ },
+ "days": [
+  {
+   "calendar": "solar",
+   "month": 3,
+   "day": 8,
+   "before": 2,
+   "after": 0
+  },
+  {
+   "calendar": "solar",
+   "month": 10,
+   "day": 20,
+   "before": 2,
+   "after": 0
+  }
+ ]
+}

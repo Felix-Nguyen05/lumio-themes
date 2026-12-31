@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "set-hoa",
+ "type": "set",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Bộ Ngày hoa",
+  "en": "Flowers set"
+ },
+ "desc": {
+  "vi": "Trọn bộ Ngày hoa: màu, hình nền, thẻ, tiếng, màn chờ và đoạn giới thiệu.",
+  "en": "The whole Flowers set: colours, wallpaper, cards, sounds, standby screen and intro."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

@@ -1,0 +1,9 @@
+{
+ "parts": {
+  "theme": "theme-sinh-nhat",
+  "scene": "scene-sinh-nhat",
+  "sfx": "sfx-sinh-nhat",
+  "tiles": "tiles-sinh-nhat"
+ },
+ "days": []
+}

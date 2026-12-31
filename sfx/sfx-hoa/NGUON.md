@@ -1,4 +1,4 @@
-# Nguồn tiếng: Ngày của hoa (sfx-hoa)
+# Nguồn tiếng: Ngày hoa (sfx-hoa)
 
 Mọi tệp nguồn đều CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): dùng thương mại và phát lại được, không bắt buộc ghi công. Tệp đã được cắt, cân độ to và xuất lại OGG Vorbis một kênh.
 

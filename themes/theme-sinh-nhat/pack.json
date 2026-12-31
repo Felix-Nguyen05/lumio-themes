@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-sinh-nhat",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Sinh nhật",
+  "en": "Birthday"
+ },
+ "desc": {
+  "vi": "Bánh ba tầng, bóng bay và dây cờ. Nền tối tím, nền sáng tím nhạt.",
+  "en": "A three-tier cake, balloons and bunting. Violet when dark, lilac when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}
