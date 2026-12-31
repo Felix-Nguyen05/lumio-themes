@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-sinh-nhat",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Sinh nhật",
+    "en": "Birthday"
+  },
+  "desc": {
+    "vi": "Viền đứt như đường khâu, dây cờ và bóng bay ở góc.",
+    "en": "A stitched edge, bunting and balloons in the corner."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

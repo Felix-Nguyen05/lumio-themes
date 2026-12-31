@@ -33,6 +33,14 @@ def cac_bo():
     tia, cham = ht.phao_hoa(12, 10, 44, 24)
     tia2, cham2 = ht.phao_hoa(-26, 34, 20, 16)
     gach1, gach2, gach3 = ht.gach()
+    vanh, vanh_cham, rang, chim = ht.trong_dong()
+    sen, sen_truoc = ht.hoa_sen(20, 40, 38)
+    nu_sen, nu_sen_truoc = ht.hoa_sen(-24, 45, 21)
+    don = [a + b for a, b in zip(ht.mau_don(26, 22, 25), ht.mau_don(-14, 38, 15, 12))]
+    la_don = [a + b + c + d for a, b, c, d in zip(ht.la(12, 6, 26, -128), ht.la(36, 2, 24, -62), ht.la(-24, 32, 22, 196), ht.la(-15, 26, 19, 252))]
+    bong = [a + b + c for a, b, c in zip(ht.bong_bay(28, -8, 17, 6), ht.bong_bay(-4, 14, 13, -8), ht.bong_bay(38, 30, 11, 10))]
+    day_bong = "M26 15C20 28 30 36 24 52M-2 31C-6 38 2 44 -2 52M36 44C34 47 37 49 36 52"
+    day, co_le, co_chan = ht.day_co((-52, -51), (53, -34), 9, 8, 13)
     return {
         "tiles-net-ve": bo("Nét vẽ", "Line drawing", "Đồ vật vẽ bằng nét, chỗ đang chạy mới lên màu.", "Things drawn in lines; colour only where something is on.",
                            khung(18, edge="line", width=1.5, lit="edge"), (18, "line"), (1, "light"), ("art", "side", 1, "none"), bang=kieu.NET_VE),
@@ -65,6 +73,18 @@ def cac_bo():
         "tiles-nam-moi": bo("Năm mới", "New Year", "Viền và đồ vật màu vàng champagne, pháo hoa ở góc.", "Champagne gold, and fireworks in the corner.",
                             khung(16, edge="line", width=1.2, c="#B99A62", lit="edge"), (14, "line"), (1.05, "thin"), ("art", "side", 1, "none"),
                             [ho("br", 200, "#E3BE78", .5, (tia, 1.3), (cham, 0)), ho("br", 200, "#E3BE78", .36, (tia2, 1.1), (cham2, 0))], kieu.NAM_MOI),
+        "tiles-gio-to": bo("Giỗ Tổ", "Hùng Kings Day", "Mặt trống đồng và chim lạc ở góc, đồ vật màu đồng.", "A bronze drum with its flying birds in the corner, things in bronze.",
+                           khung(14, edge="double", width=1.4, c="#B9803A", lit="wash"), (12, "line"), (1, "regular"), ("art", "side", .98, "none"),
+                           [ho("br", 176, "#D9A04E", .4, (vanh, 1), (vanh_cham, .8), (rang, 0, .6)), ho("br", 176, "#F0B85C", .5, (chim, 0))], kieu.GIO_TO),
+        "tiles-quoc-khanh": bo("Quốc khánh", "National Day", "Tia nắng và hoa sen ở góc, đồ vật đỏ viền vàng.", "Sun rays and a lotus in the corner, things in red with a gold edge.",
+                               khung(18, edge="line", width=1.6, c="#E3A94A", lit="wash"), (18, "soft"), (1.05, "medium"), ("art", "side", .98, "none"),
+                               [ho("br", 200, "#FFD166", .2, (ht.tia_nang(), 0)), ho("br", 150, "#F7AFA2", .5, (sen + nu_sen, 1.2), (sen_truoc + nu_sen_truoc, 0, .34), (sen_truoc + nu_sen_truoc, 1.2))], kieu.QUOC_KHANH),
+        "tiles-hoa": bo("Ngày hoa", "Flowers", "Mẫu đơn giấy ở góc, đồ vật hồng phấn và mận.", "Paper peonies in the corner, things in blush and plum.",
+                        khung(30, edge="line", width=1.2, c="#D98AA0", lit="wash"), (28, "soft"), (1.05, "light"), ("art", "side", .98, "none"),
+                        [ho("br", 172, "#6FA98A", .5, (la_don[0], 0, .5), (la_don[0] + la_don[1], 1.1)), ho("br", 172, "#F2A5B5", .56, *((lop, 0, .2) for lop in don), *((lop, 1.1) for lop in don))], kieu.HOA),
+        "tiles-sinh-nhat": bo("Sinh nhật", "Birthday", "Viền đứt như đường khâu, dây cờ và bóng bay ở góc.", "A stitched edge, bunting and balloons in the corner.",
+                              khung(28, edge="dash", width=2, c="#FFC98A", lit="glow"), (26, "soft"), (1.05, "medium"), ("art", "side", 1, "none"),
+                              [ho("tr", 190, "#8FD6CC", .3, (day, 1), (co_le, 0), (co_chan, 0, .5)), ho("br", 170, "#FFB98F", .5, (bong[0], 0, .42), (bong[0], 1.2), (bong[1], 1.6), (day_bong, 1))], kieu.SINH_NHAT),
     }
 
 

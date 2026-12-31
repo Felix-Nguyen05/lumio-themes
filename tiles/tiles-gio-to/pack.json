@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-gio-to",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Giỗ Tổ",
+    "en": "Hùng Kings Day"
+  },
+  "desc": {
+    "vi": "Mặt trống đồng và chim lạc ở góc, đồ vật màu đồng.",
+    "en": "A bronze drum with its flying birds in the corner, things in bronze."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

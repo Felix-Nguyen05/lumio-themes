@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-hoa",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Ngày hoa",
+    "en": "Flowers"
+  },
+  "desc": {
+    "vi": "Mẫu đơn giấy ở góc, đồ vật hồng phấn và mận.",
+    "en": "Paper peonies in the corner, things in blush and plum."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}
