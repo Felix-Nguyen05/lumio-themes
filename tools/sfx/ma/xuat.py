@@ -16,8 +16,11 @@ def can(x, muc):
     return x, ep
 def ghi(x, p, *a):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-map_metadata', '-1', '-fflags', '+bitexact', '-flags:a', '+bitexact', *a, str(p)], input=x.astype('<f4').tobytes(), check=True)
+def LE():
+    from le import BO_LE; return BO_LE
 def mot_bo(ma):
-    ham = {b[0]: b[3] for b in BO}.get(ma, hien_tai); (RA / 'ogg' / ma).mkdir(parents=True, exist_ok=True); o = ham(); kq = {}; S = {}
+    ham = {b[0]: b[3] for b in B.BO + LE()}.get(ma, hien_tai); (RA / 'ogg' / ma).mkdir(parents=True, exist_ok=True); o = ham(); kq = {}; S = {}; ng = getattr(o, 'nguon', None)
+    if ng: (RA / 'ogg' / ma / 'nguon.json').write_text(json.dumps({k: ng[k] for k in MA}, ensure_ascii=False))
     assert set(o) == set(MA), (ma, set(MA) ^ set(o))
     for k in MA:
         dai, gain, nghe = CUES[k]; muc = nghe - 20 * np.log10(gain); ep = 0

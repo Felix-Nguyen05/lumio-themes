@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-tet",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Tết",
+  "en": "Lunar New Year"
+ },
+ "desc": {
+  "vi": "Đàn tranh và khánh đá, thang âm năm cung.",
+  "en": "Đàn tranh zither and stone chimes, in a five-note scale."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}

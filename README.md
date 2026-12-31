@@ -14,6 +14,7 @@ Themes, icon sets, card sets and sound sets for Lumio Panel. None is built into 
 | `sfx/<mã gói>/` | Tiếng phản hồi, mỗi bộ 28 tiếng | `sfx`, format 1; cần Lumio Panel 1.1.0 (mã 26123113) trở lên |
 | `scenes/<mã gói>/` | Màn chờ có chuyển động | `scene`, format 1; cần Lumio Panel sau 1.1.1 |
 | `intros/<mã gói>/` | Đoạn giới thiệu 4,6 giây có tiếng, máy tải kèm theme cùng tên | `intro`, format 1; cần Lumio Panel sau 1.1.1 |
+| `intro/<theme>/` | Tiếng gốc của đoạn giới thiệu theme: `intro.ogg` dài 4,6 giây, `moc.json` là mốc để khớp hình | Không phải gói; gói nằm ở `intros/` |
 | `sets/<mã gói>/` | Bộ theo dịp: danh sách gói đi cùng nhau và ngày tự bật | `set`, format 1; cần Lumio Panel sau 1.1.1 |
 | `tools/` | Mã vẽ ảnh nền và biểu tượng (`tools/ve-viet/`) và bộ thẻ (`tools/ve-the/`); mã dựng màn chờ, đoạn giới thiệu, theme dịp lễ (`tools/canh/`); `tools/sfx/` là mã dựng, tệp gốc và bài kiểm bộ tiếng | |
 
@@ -70,7 +71,7 @@ Bộ thẻ đang có, bộ nào cũng dùng được với mọi theme, nền s�
 
 Thẻ khóa cửa, báo động, báo khói, gas và rò nước luôn là của app, gói không thay được. Hình trong bộ thẻ do Lumio vẽ bằng mã. Dựng lại: `python tools/ve-the/goi.py [mã gói]`; ảnh xem trước cắt từ ảnh chụp app bằng `tools/ve-the/anh.py`.
 
-Bộ tiếng đang có: [Pha lê](sfx/sfx-pha-le), [Phím nỉ](sfx/sfx-phim-ni), [Tre Việt](sfx/sfx-tre-viet), [Đồ thật](sfx/sfx-do-that), [Tối giản](sfx/sfx-toi-gian), [Viễn tưởng](sfx/sfx-vien-tuong), [Trò chơi](sfx/sfx-tro-choi), [Điện tử](sfx/sfx-dien-tu). Bộ mặc định Gỗ ấm nằm sẵn trong app. Tiếng báo động không bao giờ nằm trong gói, máy luôn dùng tiếng trong app.
+Bộ tiếng đang có: [Pha lê](sfx/sfx-pha-le), [Phím nỉ](sfx/sfx-phim-ni), [Tre Việt](sfx/sfx-tre-viet), [Đồ thật](sfx/sfx-do-that), [Tối giản](sfx/sfx-toi-gian), [Viễn tưởng](sfx/sfx-vien-tuong), [Trò chơi](sfx/sfx-tro-choi), [Điện tử](sfx/sfx-dien-tu). Theo dịp lễ, chưa phát: [Tết](sfx/sfx-tet), [Trung thu](sfx/sfx-trung-thu), [Giáng sinh](sfx/sfx-giang-sinh), [Năm mới](sfx/sfx-nam-moi). Bộ mặc định Gỗ ấm nằm sẵn trong app. Tiếng báo động không bao giờ nằm trong gói, máy luôn dùng tiếng trong app.
 
 Kiểm một bộ tiếng: `python -I tools/sfx/ma/sfx_pack.py sfx/<mã gói>` (12 tiếng bắt buộc, OGG Vorbis một kênh, tối đa 30 KB một tệp, độ to lệch không quá 2 dB; phần đo độ to cần numpy, scipy và ffmpeg).
 
