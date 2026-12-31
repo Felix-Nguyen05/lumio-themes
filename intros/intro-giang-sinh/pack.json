@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-giang-sinh",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Giáng sinh",
+  "en": "Christmas"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Giáng sinh.",
+  "en": "The intro of the Christmas theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

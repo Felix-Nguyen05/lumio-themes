@@ -1,0 +1,1 @@
+{"ms":4600,"veil":"#000000","open":[640,360,0,1500],"beats":[[450,0.3],[1250,0.3],[1600,1]],"name":{"at":[640,360],"wide":800,"align":"center","ink":"#FFFFFF","accent":"#FFB547"},"layers":[{"kind":"glow","at":[640,700],"size":420,"color":"#FFB547","fade":[0.02,0.12,12000,0]},{"kind":"glow","at":[640,360],"size":430,"color":"#FFB547","fade":[0,0.06,3000,0],"beat":0.42}]}

@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-gio-to",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Giỗ Tổ",
+  "en": "Hùng Kings Day"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Giỗ Tổ.",
+  "en": "The intro of the Hùng Kings Day theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

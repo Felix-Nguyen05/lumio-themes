@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-hoa",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Ngày hoa",
+  "en": "Flowers"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Ngày hoa.",
+  "en": "The intro of the Flowers theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

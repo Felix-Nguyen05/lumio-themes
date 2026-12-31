@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-ngay-dem",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Ngày và Đêm",
+  "en": "Day and Night"
+ },
+ "desc": {
+  "vi": "Mặt trời sau vòm cửa, sao bên phía đêm.",
+  "en": "The sun behind an arch, stars on the side of the night."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

@@ -1,0 +1,17 @@
+{
+ "parts": {
+  "theme": "theme-tet",
+  "scene": "scene-tet",
+  "sfx": "sfx-tet",
+  "tiles": "tiles-tet"
+ },
+ "days": [
+  {
+   "calendar": "lunar",
+   "month": 1,
+   "day": 1,
+   "before": 8,
+   "after": 9
+  }
+ ]
+}

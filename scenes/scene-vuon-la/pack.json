@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-vuon-la",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Vườn lá",
+  "en": "Leaf garden"
+ },
+ "desc": {
+  "vi": "Nắng xuyên vòm lá, lá rơi nhẹ.",
+  "en": "Sun through a round of leaves, leaves falling lightly."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

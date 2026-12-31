@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-den-long",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Đèn lồng",
+  "en": "Lanterns"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Đèn lồng.",
+  "en": "The intro of the Lanterns theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

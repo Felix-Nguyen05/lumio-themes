@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-quoc-khanh",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Quốc khánh",
+  "en": "National Day"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Quốc khánh.",
+  "en": "The intro of the National Day theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

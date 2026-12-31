@@ -12,8 +12,11 @@ Themes, icon sets, card sets and sound sets for Lumio Panel. None is built into 
 | `icons/<mã gói>/` | Biểu tượng | `icons`, format 1 |
 | `tiles/<mã gói>/` | Kiểu thẻ thiết bị: khung, hình, nút, chữ | `tiles`, format 1; cần bản Lumio Panel sau 1.1.1 |
 | `sfx/<mã gói>/` | Tiếng phản hồi, mỗi bộ 28 tiếng | `sfx`, format 1; cần Lumio Panel 1.1.0 (mã 26123113) trở lên |
-| `intro/<theme>/` | Tiếng cho đoạn giới thiệu theme: `intro.ogg` dài 4,6 giây, `moc.json` là mốc để khớp hình | Chưa phải gói, chưa app nào đọc |
-| `tools/` | Mã vẽ ảnh nền và biểu tượng (`tools/ve-viet/`) và bộ thẻ (`tools/ve-the/`); `tools/sfx/` là mã dựng, tệp gốc và bài kiểm bộ tiếng | |
+| `scenes/<mã gói>/` | Màn chờ có chuyển động | `scene`, format 1; cần Lumio Panel sau 1.1.1 |
+| `intros/<mã gói>/` | Đoạn giới thiệu 4,6 giây có tiếng, máy tải kèm theme cùng tên | `intro`, format 1; cần Lumio Panel sau 1.1.1 |
+| `intro/<theme>/` | Tiếng gốc của đoạn giới thiệu theme: `intro.ogg` dài 4,6 giây, `moc.json` là mốc để khớp hình | Không phải gói; gói nằm ở `intros/` |
+| `sets/<mã gói>/` | Bộ theo dịp: danh sách gói đi cùng nhau và ngày tự bật | `set`, format 1; cần Lumio Panel sau 1.1.1 |
+| `tools/` | Mã vẽ ảnh nền và biểu tượng (`tools/ve-viet/`) và bộ thẻ (`tools/ve-the/`); mã dựng màn chờ, đoạn giới thiệu, theme dịp lễ (`tools/canh/`); `tools/sfx/` là mã dựng, tệp gốc và bài kiểm bộ tiếng | |
 
 Theme đang có, theme nào cũng đủ nền sáng và nền tối:
 
@@ -29,6 +32,21 @@ Theme đang có, theme nào cũng đủ nền sáng và nền tối:
 | ![](themes/theme-vinh-dem/thumb.jpg) | [Vịnh đêm](themes/theme-vinh-dem) | Trăng non trên mặt nước |
 | ![](themes/theme-dong-muc/thumb.jpg) | [Đồng mức](themes/theme-dong-muc) | Đường đồng mức như trên bản đồ |
 | ![](themes/theme-ro-xa/thumb.jpg) | [Rõ từ xa](themes/theme-ro-xa) | Nền trơn, chữ tương phản cao |
+| ![](themes/theme-tet/thumb.jpg) | [Tết](themes/theme-tet) | Dê giấy đỏ trong vầng trăng vàng |
+| ![](themes/theme-trung-thu/thumb.jpg) | [Trung thu](themes/theme-trung-thu) | Trăng rằm, gốc đa, thỏ ngọc |
+| ![](themes/theme-giang-sinh/thumb.jpg) | [Giáng sinh](themes/theme-giang-sinh) | Nhà gỗ dưới tán thông tuyết |
+| ![](themes/theme-nam-moi/thumb.jpg) | [Năm mới](themes/theme-nam-moi) | Thành phố giao thừa trong vòm giấy |
+
+Bộ theo dịp, chọn một lần là đổi màu, hình nền, thẻ, tiếng và màn chờ; tới dịp máy tự bật (tắt được trong Cài đặt), hết dịp tự về giao diện cũ:
+
+| | Bộ | Tự bật |
+|---|---|---|
+| ![](sets/set-tet/thumb.jpg) | [Bộ Tết](sets/set-tet) | Từ 8 ngày trước tới 9 ngày sau mùng 1 tháng Giêng |
+| ![](sets/set-trung-thu/thumb.jpg) | [Bộ Trung thu](sets/set-trung-thu) | Từ 10 ngày trước tới 1 ngày sau rằm tháng Tám |
+| ![](sets/set-giang-sinh/thumb.jpg) | [Bộ Giáng sinh](sets/set-giang-sinh) | Từ 10/12 tới 26/12 |
+| ![](sets/set-nam-moi/thumb.jpg) | [Bộ Năm mới](sets/set-nam-moi) | Từ 27/12 tới 4/1 |
+
+Màn chờ: 18 cảnh giấy cắt lớp (mười theme đang có, bốn dịp trên, Giỗ Tổ, Quốc khánh, ngày của phụ nữ, sinh nhật) và năm cảnh vật liệu: [Vòng ngọc](scenes/scene-vong-ngoc), [Bát men rạn](scenes/scene-men-ran), [Vòm đá ong](scenes/scene-da-ong), [Lam gỗ](scenes/scene-lam-go), [Vành thép](scenes/scene-vanh-thep).
 
 Bộ biểu tượng đang có: [Nét mảnh](icons/icons-net-manh), [Nét đậm](icons/icons-net-dam), [Thanh đậm](icons/icons-thanh-dam) (mỗi bộ 154 hình), [Hai lớp](icons/icons-hai-lop), [Khối đặc](icons/icons-khoi) (mỗi bộ 56 hình). Biểu tượng khóa, báo động và cảnh báo luôn là của app, gói không thay được.
 

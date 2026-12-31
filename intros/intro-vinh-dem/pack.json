@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-vinh-dem",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Vịnh đêm",
+  "en": "Bay at night"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Vịnh đêm.",
+  "en": "The intro of the Bay at night theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

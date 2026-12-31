@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-hoa-dao",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Hoa đào",
+  "en": "Peach blossom"
+ },
+ "desc": {
+  "vi": "Cành đào trước nắng sớm, cánh đào bay theo gió.",
+  "en": "A peach branch in early sun, petals on the wind."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

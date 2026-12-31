@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-sinh-nhat",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Sinh nhật",
+  "en": "Birthday"
+ },
+ "desc": {
+  "vi": "Bánh kem ba tầng, nến cháy và bóng bay.",
+  "en": "A three-tier cake, candles and balloons."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-dong-muc",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Đồng mức",
+  "en": "Contour lines"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Đồng mức.",
+  "en": "The intro of the Contour lines theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-nam-moi",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Năm mới",
+  "en": "New Year"
+ },
+ "desc": {
+  "vi": "Thành phố giao thừa, pháo hoa nở trên những tòa nhà sáng đèn.",
+  "en": "The city at midnight, fireworks over lit towers."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

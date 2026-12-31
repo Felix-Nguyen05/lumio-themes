@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-nam-moi",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Năm mới",
+  "en": "New Year"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Năm mới.",
+  "en": "The intro of the New Year theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

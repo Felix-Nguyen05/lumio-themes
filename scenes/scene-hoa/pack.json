@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-hoa",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Ngày hoa",
+  "en": "Flowers"
+ },
+ "desc": {
+  "vi": "Hoa giấy nở trước nắng, cánh hoa bay. Dành cho 8/3 và 20/10.",
+  "en": "Paper flowers in the sun, petals drifting. For 8 March and 20 October."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

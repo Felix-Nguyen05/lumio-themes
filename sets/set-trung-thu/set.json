@@ -1,0 +1,17 @@
+{
+ "parts": {
+  "theme": "theme-trung-thu",
+  "scene": "scene-trung-thu",
+  "sfx": "sfx-trung-thu",
+  "tiles": "tiles-trung-thu"
+ },
+ "days": [
+  {
+   "calendar": "lunar",
+   "month": 8,
+   "day": 15,
+   "before": 10,
+   "after": 1
+  }
+ ]
+}

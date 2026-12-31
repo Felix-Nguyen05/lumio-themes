@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-tet",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Tết",
+  "en": "Lunar New Year"
+ },
+ "desc": {
+  "vi": "Dê giấy đỏ trong vầng trăng, cành mai và lồng đèn đung đưa, cánh mai rơi.",
+  "en": "A red paper goat in the full moon, apricot blossom and lanterns swaying, petals falling."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-gach-bong",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Gạch bông",
+  "en": "Cement tiles"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Gạch bông.",
+  "en": "The intro of the Cement tiles theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

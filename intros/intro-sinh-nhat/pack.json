@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-sinh-nhat",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Sinh nhật",
+  "en": "Birthday"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Sinh nhật.",
+  "en": "The intro of the Birthday theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

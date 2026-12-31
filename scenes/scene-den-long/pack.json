@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-den-long",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Đèn lồng",
+  "en": "Lanterns"
+ },
+ "desc": {
+  "vi": "Phố cổ lên đèn, bốn chiếc lồng đèn đung đưa.",
+  "en": "The old town lights up, four lanterns swaying."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

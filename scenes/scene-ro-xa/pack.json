@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-ro-xa",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Rõ từ xa",
+  "en": "Clear from afar"
+ },
+ "desc": {
+  "vi": "Nền đen, đồng hồ thật lớn, một vệt sáng hổ phách.",
+  "en": "Black, a very large clock, one line of amber light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

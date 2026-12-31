@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-nam-moi",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Năm mới",
+  "en": "New Year"
+ },
+ "desc": {
+  "vi": "Thành phố giao thừa trong vòm giấy viền vàng. Nền tối than, nền sáng xám ngọc trai.",
+  "en": "The city at midnight in a gold-rimmed paper arch. Charcoal when dark, pearl grey when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

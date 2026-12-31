@@ -1,0 +1,1 @@
+{"clock":{"at":[72,360],"wide":470,"align":"left","lines":1,"ink":"#FFF4E4","dim":"#E2C7A8","accent":"#F0A86E"},"layers":[{"kind":"glow","at":[1080,150],"size":520,"color":"#FFD08A","fade":[0,0.22,12000,0]},{"kind":"swarm","file":"dom.webp","count":14,"area":[-120,-80,1520,880],"size":[0.18,0.5],"ms":[18000,34000],"drift":[-60,50],"spin":0,"tumble":false,"alpha":0.75,"seed":9}]}

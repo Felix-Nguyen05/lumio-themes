@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-lam-go",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Lam gỗ",
+  "en": "Wood slats"
+ },
+ "desc": {
+  "vi": "Lam gỗ óc chó lượn sóng, quả cầu kính uốn cong những thanh lam khi sáng đi qua.",
+  "en": "Walnut slats in a wave, a glass ball bending them as the light goes by."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}
