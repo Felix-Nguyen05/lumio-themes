@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-nam-moi",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Năm mới",
+  "en": "New Year"
+ },
+ "desc": {
+  "vi": "Ly chạm nhau và những nốt sáng vút lên.",
+  "en": "Clinking glasses and bright rising notes."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}

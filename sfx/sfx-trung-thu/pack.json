@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-trung-thu",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Trung thu",
+  "en": "Mid-Autumn"
+ },
+ "desc": {
+  "vi": "Sáo trúc và trống ếch nhỏ.",
+  "en": "Bamboo flute and a small hand drum."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}
