@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-sinh-nhat",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Sinh nhật",
+  "en": "Birthday"
+ },
+ "desc": {
+  "vi": "Hộp nhạc, dây cót và nút chai bật, vui và ngắn.",
+  "en": "Music box, clockwork and a popping cork, cheerful and short."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}
