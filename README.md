@@ -1,8 +1,8 @@
 # Lumio themes
 
-Theme, bộ biểu tượng và bộ tiếng cho Lumio Panel. App không đóng sẵn theme nào: máy tải gói về qua Home Assistant, kiểm chữ ký rồi mới dùng.
+Theme, bộ biểu tượng, bộ thẻ và bộ tiếng cho Lumio Panel. App không đóng sẵn theme nào: máy tải gói về qua Home Assistant, kiểm chữ ký rồi mới dùng.
 
-Themes, icon sets and sound sets for Lumio Panel. None is built into the app: a panel downloads them through Home Assistant and uses only what is signed by Lumio.
+Themes, icon sets, card sets and sound sets for Lumio Panel. None is built into the app: a panel downloads them through Home Assistant and uses only what is signed by Lumio.
 
 ## Trong kho có gì
 
@@ -10,8 +10,9 @@ Themes, icon sets and sound sets for Lumio Panel. None is built into the app: a 
 |---|---|---|
 | `themes/<mã gói>/` | Màu, ảnh nền | `theme`, format 1 (một nền) hoặc 2 (nửa ngày và nửa đêm) |
 | `icons/<mã gói>/` | Biểu tượng | `icons`, format 1 |
+| `tiles/<mã gói>/` | Kiểu thẻ thiết bị: khung, hình, nút, chữ | `tiles`, format 1; cần bản Lumio Panel sau 1.1.1 |
 | `sfx/<mã gói>/` | Tiếng phản hồi, mỗi bộ 28 tiếng | `sfx`, format 1; cần Lumio Panel 1.1.0 (mã 26123113) trở lên |
-| `tools/` | Mã vẽ ảnh nền và biểu tượng (`tools/ve-viet/`); `tools/sfx/` là mã dựng, tệp gốc và bài kiểm bộ tiếng | |
+| `tools/` | Mã vẽ ảnh nền và biểu tượng (`tools/ve-viet/`) và bộ thẻ (`tools/ve-the/`); `tools/sfx/` là mã dựng, tệp gốc và bài kiểm bộ tiếng | |
 
 Theme đang có, theme nào cũng đủ nền sáng và nền tối:
 
@@ -30,7 +31,26 @@ Theme đang có, theme nào cũng đủ nền sáng và nền tối:
 
 Bộ biểu tượng đang có: [Nét mảnh](icons/icons-net-manh), [Nét đậm](icons/icons-net-dam), [Thanh đậm](icons/icons-thanh-dam) (mỗi bộ 154 hình), [Hai lớp](icons/icons-hai-lop), [Khối đặc](icons/icons-khoi) (mỗi bộ 56 hình). Biểu tượng khóa, báo động và cảnh báo luôn là của app, gói không thay được.
 
-Theme và biểu tượng đều do Lumio vẽ bằng mã, không dùng ảnh hay bộ biểu tượng của bên khác. Dựng lại ảnh nền: `python tools/ve-viet/goi.py themes [mã gói]` (cần numpy, shapely, pillow, resvg_py). Mọi gói cần Lumio Panel 1.1.0 (mã 26123113) trở lên.
+Theme và biểu tượng đều do Lumio vẽ bằng mã, không dùng ảnh hay bộ biểu tượng của bên khác. Dựng lại ảnh nền: `python tools/ve-viet/goi.py themes [mã gói]` (cần numpy, shapely, pillow, resvg_py). Theme và biểu tượng cần Lumio Panel 1.1.0 (mã 26123113) trở lên.
+
+Bộ thẻ đang có, bộ nào cũng dùng được với mọi theme, nền sáng và nền tối:
+
+| | Bộ thẻ | |
+|---|---|---|
+| ![](tiles/tiles-net-ve/thumb.jpg) | [Nét vẽ](tiles/tiles-net-ve) | Đồ vật vẽ bằng nét, chỗ đang chạy mới lên màu |
+| ![](tiles/tiles-khoi-mau/thumb.jpg) | [Khối màu](tiles/tiles-khoi-mau) | Mảng màu phẳng tươi, góc tròn lớn |
+| ![](tiles/tiles-bieu-tuong/thumb.jpg) | [Biểu tượng lớn](tiles/tiles-bieu-tuong) | Một biểu tượng trong vòng tròn, đang bật thì sáng lên |
+| ![](tiles/tiles-chu-lon/thumb.jpg) | [Chữ lớn](tiles/tiles-chu-lon) | Không hình, số và chữ to |
+| ![](tiles/tiles-kinh-mo/thumb.jpg) | [Kính mờ](tiles/tiles-kinh-mo) | Thẻ trong, nhìn thấy ảnh nền |
+| ![](tiles/tiles-gach-bong/thumb.jpg) | [Gạch bông](tiles/tiles-gach-bong) | Hoa văn gạch bông, viền đôi |
+| ![](tiles/tiles-ban-ve/thumb.jpg) | [Bản vẽ](tiles/tiles-ban-ve) | Góc cắt, dấu góc, lưới ô |
+| ![](tiles/tiles-tranh-nen/thumb.jpg) | [Tranh nền](tiles/tiles-tranh-nen) | Hình lớn nằm sau chữ |
+| ![](tiles/tiles-tet/thumb.jpg) | [Tết](tiles/tiles-tet) | Viền chỉ vàng, nhành mai |
+| ![](tiles/tiles-trung-thu/thumb.jpg) | [Trung thu](tiles/tiles-trung-thu) | Vân mây, đèn ông sao |
+| ![](tiles/tiles-giang-sinh/thumb.jpg) | [Giáng sinh](tiles/tiles-giang-sinh) | Cành thông, quả đỏ |
+| ![](tiles/tiles-nam-moi/thumb.jpg) | [Năm mới](tiles/tiles-nam-moi) | Vàng champagne, pháo hoa |
+
+Thẻ khóa cửa, báo động, báo khói, gas và rò nước luôn là của app, gói không thay được. Hình trong bộ thẻ do Lumio vẽ bằng mã. Dựng lại: `python tools/ve-the/goi.py [mã gói]`; ảnh xem trước cắt từ ảnh chụp app bằng `tools/ve-the/anh.py`.
 
 Bộ tiếng đang có: [Pha lê](sfx/sfx-pha-le), [Phím nỉ](sfx/sfx-phim-ni), [Tre Việt](sfx/sfx-tre-viet), [Đồ thật](sfx/sfx-do-that), [Tối giản](sfx/sfx-toi-gian), [Viễn tưởng](sfx/sfx-vien-tuong), [Trò chơi](sfx/sfx-tro-choi), [Điện tử](sfx/sfx-dien-tu). Bộ mặc định Gỗ ấm nằm sẵn trong app. Tiếng báo động không bao giờ nằm trong gói, máy luôn dùng tiếng trong app.
 
@@ -49,4 +69,4 @@ Làm trên máy tính có khóa ký gói, trong kho `lumio-panel`:
 
 Kho phải công khai thì máy mới tải được. Khóa ký không bao giờ nằm trong kho.
 
-Bản quyền © Lumio. Theme, biểu tượng và tiếng ở đây dùng cho Lumio Panel; tệp lấy từ nguồn khác ghi giấy phép riêng trong `NGUON.md`.
+Bản quyền © Lumio. Theme, biểu tượng, bộ thẻ và tiếng ở đây dùng cho Lumio Panel; tệp lấy từ nguồn khác ghi giấy phép riêng trong `NGUON.md`.

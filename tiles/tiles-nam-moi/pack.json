@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-nam-moi",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Năm mới",
+    "en": "New Year"
+  },
+  "desc": {
+    "vi": "Viền và đồ vật màu vàng champagne, pháo hoa ở góc.",
+    "en": "Champagne gold, and fireworks in the corner."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

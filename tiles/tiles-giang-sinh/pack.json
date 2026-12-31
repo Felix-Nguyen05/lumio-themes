@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-giang-sinh",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Giáng sinh",
+    "en": "Christmas"
+  },
+  "desc": {
+    "vi": "Cành thông và quả đỏ ở góc, đồ vật đỏ, trắng và xanh lá.",
+    "en": "A pine branch with red berries in the corner, things in red, white and green."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-trung-thu",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 0,
+  "name": {
+    "vi": "Trung thu",
+    "en": "Mid-Autumn"
+  },
+  "desc": {
+    "vi": "Viền vàng trăng, vân mây và đèn ông sao ở góc.",
+    "en": "A moon-gold edge, scroll clouds and a star lantern in the corner."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}
