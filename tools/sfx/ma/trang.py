@@ -7,7 +7,7 @@ G = Path(__file__).resolve().parent.parent; R = G / 'ra'; T = G / 'trang'
 a = lambda u, t: f'<a href="{u}">{t}</a>'
 VCSL = a('https://github.com/sgossner/VCSL', 'VCSL, Versilian Studios'); KEN = a('https://kenney.nl/assets/interface-sounds', 'Kenney Interface Sounds'); UI = a('https://github.com/romainsimon/uisfx', 'UISFX')
 S = [
- ('sfx-go-am', 'Gỗ ấm', '#d0935a', '#1e1005', 'Marimba thu thật và tiếng gõ gỗ. Ấm, tròn, ngắn. Bộ mặc định cho bản sau 1.1.0.', 'Nhạc cụ thu thật, tiếng gõ dựng bằng mã', VCSL + ' (marimba)'),
+ ('sfx-go-am', 'Gỗ ấm', '#d0935a', '#1e1005', 'Marimba thu thật và tiếng gõ gỗ. Ấm, tròn, ngắn. Bộ nằm sẵn trong máy từ bản 1.1.0.', 'Nhạc cụ thu thật, tiếng gõ dựng bằng mã', VCSL + ' (marimba)'),
  ('sfx-pha-le', 'Pha lê', '#a8d7e4', '#062029', 'Ly thủy tinh gõ nhẹ. Trong, thanh, ngân dài hơn các bộ khác.', 'Dựng hoàn toàn bằng mã', 'Claude tự làm'),
  ('sfx-phim-ni', 'Phím nỉ', '#6b2737', '#ffe8e3', 'Đàn piano thu thật, làm mềm như có lớp nỉ. Êm, hợp phòng ngủ.', 'Nhạc cụ thu thật', VCSL + ' (piano)'),
  ('sfx-tre-viet', 'Tre Việt', '#bcc468', '#1b2104', 'Phỏng theo đàn t’rưng, đàn tranh và cồng, thang âm năm cung.', 'Dựng hoàn toàn bằng mã, không phải nhạc cụ thu thật', 'Claude tự làm'),
@@ -16,7 +16,7 @@ S = [
  ('sfx-vien-tuong', 'Viễn tưởng', '#2a2e8c', '#e9ebff', 'Bộ có sẵn trên internet. Giống bảng điều khiển trong phim khoa học viễn tưởng.', 'Lấy từ internet, kéo cao vài tiếng cho loa nhỏ', UI + ', gói scifi'),
  ('sfx-tro-choi', 'Trò chơi', '#f6c52c', '#231a00', 'Bộ có sẵn trên internet. Vui, kiểu máy chơi game cũ.', 'Lấy từ internet, kéo cao vài tiếng cho loa nhỏ', UI + ', gói arcade'),
  ('sfx-dien-tu', 'Điện tử', '#0d7a73', '#eafffb', 'Bộ có sẵn trên internet. Tiếng giao diện máy tính, mỗi tiếng một kiểu.', 'Lấy từ internet, chọn 25 tiếng trong gói', KEN),
- ('hien-tai', 'Đang dùng', '#23272f', '#f1f3f6', 'Tiếng trong app Lumio hiện nay, để so. Theo phép đo, chuông cửa nhỏ hơn tiếng thông báo, tiếng lỗi quá trầm so với loa nhỏ.', '', ''),
+ ('hien-tai', 'Bộ cũ', '#23272f', '#f1f3f6', 'Tiếng của app trước bản 1.1.0, để so. Theo phép đo, chuông cửa nhỏ hơn tiếng thông báo, tiếng lỗi quá trầm so với loa nhỏ.', '', ''),
 ]
 NHOM = [
  ('Chạm và chỉnh', [('tap', 'Chạm', 'bấm một nút'), ('key', 'Bàn phím', 'gõ chữ, nhập mã'), ('back', 'Quay lại', 'rời một trang'), ('slider_tick', 'Kéo thanh', 'chỉnh sáng, nhiệt độ')]),
@@ -28,7 +28,17 @@ NHOM = [
 C = [(*c, n) for n, cs in NHOM for c in cs]; assert {c[0] for c in C} == set(MA)
 def song(p, k=46):
     x = np.abs(load(p)); m = np.array([b.max() for b in np.array_split(x, k)]); return [int(v) for v in np.round(100 * (m / m.max()) ** .7)]
+LE = [  # bốn bộ dịp lễ, cùng dạng bảng S; màu lấy theo dong_goi_le.BO
+ ('sfx-tet', 'Tết', '#8e1b1b', '#ffd98a', 'Đàn tranh, khánh đá và mõ gỗ, thang âm năm cung.', 'Dựng hoàn toàn bằng mã, không phải nhạc cụ thu thật', 'Claude tự làm'),
+ ('sfx-trung-thu', 'Trung thu', '#17305c', '#ffcf6b', 'Sáo trúc, trống ếch và tiếng gõ vành trống.', 'Sáo thu thật; trống dựng bằng mã', a('https://github.com/sgossner/VSCO-2-CE', 'VSCO 2 CE, Versilian Studios') + ' (sáo)'),
+ ('sfx-giang-sinh', 'Giáng sinh', '#123d2d', '#f3e6c4', 'Celesta, lục lạc, chuông gió và chuông ống.', 'Chuông ống thu thật; phần còn lại dựng bằng mã', VCSL + ' (chuông ống)'),
+ ('sfx-nam-moi', 'Năm mới', '#1a1a3d', '#c9e4ff', 'Ly chạm nhau, nốt sáng vút lên, bọt li ti.', 'Dựng hoàn toàn bằng mã', 'Claude tự làm'),
+]
+GT = [('Dịp lễ', [('tet', 'Tết', '#8e1b1b'), ('trung-thu', 'Trung thu', '#17305c'), ('giang-sinh', 'Giáng sinh', '#123d2d'), ('nam-moi', 'Năm mới', '#1a1a3d'), ('quoc-khanh', 'Quốc khánh', '#b3201f'), ('gio-to', 'Giỗ Tổ Hùng Vương', '#6d4a1d'), ('hoa', '8/3 và 20/10', '#d9728c'), ('sinh-nhat', 'Sinh nhật', '#e6a531')]),
+      ('Theme đã đăng', [('ngay-dem', 'Ngày và Đêm', '#c98a4b'), ('gach-bong', 'Gạch bông', '#2f8f83'), ('gom-xanh', 'Gốm xanh', '#2b4f9e'), ('vuon-la', 'Vườn lá', '#3e7a3a'), ('den-long', 'Đèn lồng', '#d9772b'), ('hoa-dao', 'Hoa đào', '#d1587a'), ('doi-chieu', 'Đồi chiều', '#8a4a6b'), ('vinh-dem', 'Vịnh đêm', '#1d3d5c'), ('dong-muc', 'Đồng mức', '#7d8590'), ('ro-xa', 'Rõ từ xa', '#e8e8e8')])]
+def mp3(x, p): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-map_metadata', '-1', '-c:a', 'libmp3lame', '-b:a', '128k', str(p)], input=x.astype('<f4').tobytes(), check=True)
 if __name__ == "__main__":
+    S = S[:-1] + LE + S[-1:]; IN = G / 'le' / 'intro'; gt = []
     sets = [dict(id=i, ten=t, mau=m, chu=c, ta=d, cach=h, nguon=g, song={k[0]: song(R / 'ogg' / i / f'{k[0]}.ogg') for k in C}) for i, t, m, c, d, h, g in S]
     # mỗi bộ một tệp MP3, các tiếng nối nhau cách 0,15 giây; moc = [chỗ bắt đầu, độ dài]
     (T / 'audio').mkdir(parents=True, exist_ok=True)
@@ -37,6 +47,12 @@ if __name__ == "__main__":
         for k in C:
             y = load(R / 'ogg' / b['id'] / f'{k[0]}.ogg') * GAIN[k[0]]; b['moc'][k[0]] = [round(t, 3), round(len(y) / SR, 3)]; y = np.concatenate([y, buf(.15)]); x.append(y); t += len(y) / SR
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-map_metadata', '-1', '-c:a', 'libmp3lame', '-b:a', '112k', str(T / 'audio' / f"{b['id']}.mp3")], input=np.concatenate(x).astype('<f4').tobytes(), check=True)
+    for i, (nhom, ds) in enumerate(GT):
+        x = []; t = 0
+        for m, ten, mau in ds:
+            k = json.loads((IN / m / 'moc.json').read_text()); y = load(IN / m / 'intro.ogg') * k['muc_phat']; ta = k['ta']
+            gt.append(dict(id=m, ten=ten, mau=mau, ta=ta[0].upper() + ta[1:] + '.', nhom=nhom, tep=f'intro-{i}', moc=[round(t, 3), round(len(y) / SR, 3)], song=song(IN / m / 'intro.ogg', 72))); y = np.concatenate([y, buf(.15)]); x.append(y); t += len(y) / SR
+        mp3(np.concatenate(x), T / 'audio' / f'intro-{i}.mp3')
     J = lambda o: '[\n' + ',\n'.join(json.dumps(v, ensure_ascii=False, separators=(',', ':')) for v in o) + ']'
-    h = (G / 'ma' / 'trang-mau.html').read_text().replace('/*SETS*/', J(sets)).replace('/*CUES*/', J([dict(id=i, ten=t, khi=k, nhom=g) for i, t, k, g in C]))
+    h = (G / 'ma' / 'trang-mau.html').read_text().replace('/*SETS*/', J(sets)).replace('/*GT*/', J(gt)).replace('/*CUES*/', J([dict(id=i, ten=t, khi=k, nhom=g) for i, t, k, g in C]))
     (T / 'index.html').write_text(h); print(len(h) // 1024, 'KB', len(list(T.rglob('*.mp3'))), 'tệp tiếng')

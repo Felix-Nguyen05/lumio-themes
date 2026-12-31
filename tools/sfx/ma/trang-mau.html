@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
 <title>Nghe thử bộ tiếng Lumio</title>
-<meta name="claude:search" content="Trang nghe thử các bộ tiếng giao diện (SFX) cho màn điều khiển nhà Lumio. Chọn một bộ, bấm 28 ô để nghe chạm, bật, tắt, rèm, khóa, cảnh, chuông cửa, trợ lý; so cùng một tiếng giữa các bộ; bật giả loa nhỏ. Có bảng nguồn và giấy phép CC0. Giao diện là bàn phím ô tiếng đổi màu theo từng bộ, giống sound board.">
+<meta name="claude:search" content="Trang nghe thử các bộ tiếng giao diện (SFX) và 18 đoạn tiếng giới thiệu theme cho màn điều khiển nhà Lumio. Chọn một bộ, bấm 28 ô để nghe chạm, bật, tắt, rèm, khóa, cảnh, chuông cửa, trợ lý; so cùng một tiếng giữa các bộ; bật giả loa nhỏ. Có bảng nguồn và giấy phép CC0. Giao diện là bàn phím ô tiếng đổi màu theo từng bộ, giống sound board.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
 <style>
@@ -33,6 +33,9 @@ svg.w{display:block;width:100%;height:58px;margin-bottom:8px}svg.w path{fill:cur
 label{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:500;cursor:pointer}
 input[type=checkbox]{width:24px;height:24px;accent-color:var(--on)}input[type=range]{width:130px;height:32px;accent-color:var(--on)}
 #msg{font-size:14.5px;margin:10px auto 0;min-height:1.5em}
+#gt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;margin:4px auto 18px}#gt h3{grid-column:1/-1;font-size:16px;font-weight:600;margin:20px 0 8px}#gt .row{align-items:start}#gt .row svg.w{height:52px}
+.it.on b{animation:hien .5s 1.5s both}@keyframes hien{from{opacity:.15}to{opacity:1}}.row b{font-weight:600}
+#cmp{border-top:1px solid var(--line)}
 #rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;margin:16px auto}
 .row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:16px;align-items:center;text-align:left;padding:10px 12px 10px 0;border-top:1px solid var(--line);font-weight:600}
 .row svg.w{height:44px;margin:0}.row i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:9px;box-shadow:0 0 0 1px var(--line)}
@@ -41,10 +44,10 @@ table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15.5px}th{fo
 a{color:inherit;text-underline-offset:3px}
 #two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}#two ul{margin:8px 0 0;padding-left:20px}#two li{margin-bottom:8px}
 #last{border-top:1px solid var(--line)}
-@media(max-width:760px){#pads button{padding:12px;font-size:15.5px}#rows,#two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){#pads button{padding:12px;font-size:15.5px}#rows,#two,#gt{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){#pads{grid-template-columns:repeat(2,minmax(0,1fr))}#pads button{padding:12px}svg.w{height:44px}#sets button,#cues button{padding:0 13px}}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td,.stack th{border:0;padding:2px 0}}
-@media(prefers-reduced-motion:reduce){.on::after{animation:none}#hero{transition:none}}
+@media(prefers-reduced-motion:reduce){.on::after,.it.on b{animation:none}#hero{transition:none}}
 </style></head><body>
 <section class="band" id="hero">
 <h1>Nghe thử bộ tiếng Lumio</h1>
@@ -56,7 +59,13 @@ a{color:inherit;text-underline-offset:3px}
 <div id="pads"></div>
 <p id="msg" role="status">Độ to giữa các tiếng đúng tỷ lệ như khi máy phát. iPhone không ra tiếng thì tắt chế độ im lặng.</p>
 </section>
-<section class="band">
+<section class="band" id="intro">
+<h2>Tiếng giới thiệu theme</h2>
+<p>Mỗi đoạn dài 4,6 giây, phát lúc cài theme. Tên theme hiện ở giây 1,6, đúng nốt chính. Cả 18 đoạn dùng chung hai nốt Rê, Sol của Lumio, mỗi theme một chất liệu.</p>
+<div id="gt"></div>
+<div><button class="dark" id="allgt">Nghe lần lượt</button></div>
+</section>
+<section class="band" id="cmp">
 <h2>So cùng một tiếng giữa các bộ</h2>
 <p>Chọn một việc, rồi nghe từng bộ hoặc nghe lần lượt.</p>
 <div id="cues" role="group" aria-label="Chọn tiếng để so"></div>
@@ -70,21 +79,23 @@ a{color:inherit;text-underline-offset:3px}
 <p style="margin-top:18px">Không dùng tiếng của Pixabay, Mixkit và ZapSplat. Theo điều khoản tra được ngày 31/12/2026, họ cho dùng miễn phí nhưng cấm phát lại tệp tiếng rời, mà gói tải về từ kho GitHub chính là tệp rời.</p>
 </section>
 <section class="band" id="end"><div id="two">
-<div><h2>Đổi bộ trên máy sẽ thế nào</h2><p>Đây là thiết kế cho bản sau 1.1.0, chưa có trong máy.</p><ul>
-<li>Gỗ ấm nằm sẵn trong máy. Tám bộ kia nằm chung kho với theme, tải về khi chọn.</li>
+<div><h2>Đổi bộ trên máy</h2><p>Có từ app 1.1.0: Cài đặt, dòng Bộ tiếng, hoặc Kho giao diện, thẻ Tiếng.</p><ul>
+<li>Gỗ ấm nằm sẵn trong máy. Tám bộ khác nằm chung kho với theme, tải về khi chọn.</li>
+<li>Bốn bộ dịp lễ và 18 đoạn giới thiệu dành cho bản sau 1.1.1, chưa phát.</li>
 <li>Có nút nghe thử 60 giây trước khi giữ, giống theme.</li>
 <li>Bộ tải về thiếu tiếng nào thì máy dùng tiếng Gỗ ấm cho tiếng đó.</li>
 <li>Tiếng báo động luôn là tiếng có sẵn trong máy, không bộ nào đổi được.</li></ul></div>
 <div><h2>Chưa kiểm</h2><ul>
 <li>Chưa phát trên loa V1s thật. Nút giả loa nhỏ là ước lượng, không phải số đo loa.</li>
 <li>Chưa ai nghe bằng tai: độ to và âm vực mới chỉ được đo trên máy tính.</li>
-<li>Chưa kiểm các tiếng mới trong app: mã đổi bộ tiếng chưa có.</li></ul></div></div>
+<li>Bốn bộ dịp lễ và 18 đoạn giới thiệu chưa chạy trên máy thật.</li></ul></div></div>
 </section>
 <script>{
 const SETS=/*SETS*/;
 const CUES=/*CUES*/;
+const GT=/*GT*/;
 const $=i=>document.getElementById(i);
-let cur=SETS.find(s=>s.id=='sfx-go-am'),cue='doorbell',ctx,out,sim,run=0;const buf={};
+let cur=SETS.find(s=>s.id=='sfx-tet'),cue='doorbell',ctx,out,sim,run=0,src;const buf={};
 const wave=p=>{const n=p.length;return `<svg class="w" viewBox="0 0 ${n} 100" preserveAspectRatio="none" aria-hidden="true"><path d="${p.map((v,i)=>`M${i+.12} ${50-Math.max(v,1.5)/2}h.76v${Math.max(v,1.5)}h-.76z`).join('')}"/></svg>`};
 function audio(){if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();out=ctx.createGain();sim=[];
   const f=(t,q,h,g)=>{const b=ctx.createBiquadFilter();b.type=t;b.frequency.value=h;b.Q.value=q;if(g)b.gain.value=g;return b};
@@ -93,7 +104,7 @@ function audio(){if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContex
 function route(){if(!ctx)return;out.disconnect();sim.at(-1).disconnect();if($('small').checked){out.connect(sim[0]);sim.at(-1).connect(ctx.destination)}else out.connect(ctx.destination)}
 function vol(){if(out)out.gain.value=(($('vol').value/100)**2)*5}
 const get=s=>buf[s]??=fetch(`audio/${s}.mp3`).then(r=>{if(!r.ok)throw Error(r.status);return r.arrayBuffer()}).then(a=>new Promise((ok,no)=>ctx.decodeAudioData(a,ok,no))).catch(e=>{delete buf[s];throw e});
-async function play(s,c,el){audio();try{const b=await get(s),[at,len]=SETS.find(x=>x.id==s).moc[c],n=ctx.createBufferSource();n.buffer=b;n.connect(out);n.start(0,at,len+.06);
+async function play(s,c,el){audio();try{const g=s=='gt'&&GT.find(x=>x.id==c),b=await get(g?g.tep:s),[at,len]=g?g.moc:SETS.find(x=>x.id==s).moc[c],n=ctx.createBufferSource();n.buffer=b;n.connect(out);n.start(0,at,len+.06);if(g)src=n;
   el.classList.remove('on');void el.offsetWidth;el.style.setProperty('--d',len+'s');el.classList.add('on');setTimeout(()=>el.classList.remove('on'),len*1000+60);return len}
   catch(e){$('msg').textContent='Chưa tải được tiếng này. Kiểm tra mạng rồi bấm lại.';return 0}}
 const wait=t=>new Promise(r=>setTimeout(r,t*1000));
@@ -111,6 +122,9 @@ $('cues').onclick=e=>{const b=e.target.closest('button');if(!b)return;run++;cue=
 $('rows').onclick=e=>{const b=e.target.closest('button');if(b)play(b.dataset.s,cue,b)};
 $('all').onclick=()=>chain($('all'),()=>[...$('pads').querySelectorAll('button')].map(b=>[cur.id,b.dataset.c,b]),'Nghe cả bộ');
 $('allrows').onclick=()=>chain($('allrows'),()=>[...$('rows').children].map(b=>[b.dataset.s,cue,b]),'Nghe lần lượt các bộ');
+$('gt').innerHTML=GT.map((g,i)=>`${g.nhom!=GT[i-1]?.nhom?`<h3>${g.nhom}</h3>`:''}<button class="row it" data-g="${g.id}"><span><i style="background:${g.mau}"></i><b>${g.ten}</b><small>${g.ta}</small></span>${wave(g.song)}</button>`).join('');
+$('gt').onclick=e=>{const b=e.target.closest('button');if(!b)return;run++;src?.stop();$('gt').querySelectorAll('.on').forEach(x=>x.classList.remove('on'));play('gt',b.dataset.g,b)};
+$('allgt').onclick=()=>chain($('allgt'),()=>[...$('gt').querySelectorAll('button')].map(b=>['gt',b.dataset.g,b]),'Nghe lần lượt');
 $('small').onchange=route;$('vol').oninput=vol;
 $('src').innerHTML=SETS.filter(s=>s.nguon).map(s=>`<tr><th>${s.ten}</th><td>${s.cach}</td><td>${s.nguon}</td></tr>`).join('');
 hero();rows();

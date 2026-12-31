@@ -13,3 +13,16 @@ node ma/anh.js
 ```
 
 Kết quả ở `goi/`, chép sang `sfx/` của kho. Riêng bộ `hien-tai` (tiếng của app 1.1.0, để so) đọc từ kho lumio-panel, đặt biến `LUMIO_PANEL` trỏ tới kho đó.
+
+## Dịp lễ và đoạn giới thiệu theme
+
+- `ma/nhac_cu.py`: khánh, celesta, trống ếch, trống đồng, ly chạm, pháo hoa xa dựng bằng mã; sáo, kèn cor, hạc, cello, dàn dây, guitar từ mẫu thu CC0 trong `nguon/`.
+- `ma/le.py`: bốn bộ 28 tiếng theo dịp. `ma/gioi_thieu.py`: 18 đoạn giới thiệu, mỗi đoạn 4,6 giây, nốt Sol rơi đúng 1,6 giây; tự báo HỎNG khi sai độ dài, đỉnh, độ to, dung lượng hay chưa tắt hẳn.
+
+```
+python ma/gioi_thieu.py ra/intro
+python ma/xuat.py ra sfx-tet sfx-trung-thu sfx-giang-sinh sfx-nam-moi
+python ma/dong_goi_le.py ra/intro ra le tieng-dip-le tet sfx-tet
+```
+
+Mới đo trên máy tính, chưa phát trên loa V1s.

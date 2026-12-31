@@ -1,5 +1,5 @@
 // Vẽ thumb.jpg (320x180) và preview-1.jpg (960x540) cho từng gói: dạng sóng của bộ tiếng trên màu của bộ.
-const {chromium}=require('playwright'),fs=require('fs'),path=require('path');const G=path.join(__dirname,'..','goi'),A=JSON.parse(fs.readFileSync(G+'/anh.json'));
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');const G=process.argv[2]||path.join(__dirname,'..','goi'),A=JSON.parse(fs.readFileSync(G+'/anh.json'));
 const w=(p,x,y,W,H)=>p.map((v,i)=>{const h=Math.max(v,2)/100*H;return `<rect x="${x+i*W/p.length}" y="${y-h/2}" width="${W/p.length*.62}" height="${h}" rx="${W/p.length*.31}"/>`}).join('');
 (async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:960,height:540}});
 for(const [id,a] of Object.entries(A)){
