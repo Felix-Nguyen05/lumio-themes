@@ -16,8 +16,8 @@ Kết quả ở `goi/`, chép sang `sfx/` của kho. Riêng bộ `hien-tai` (ti�
 
 ## Dịp lễ và đoạn giới thiệu theme
 
-- `ma/nhac_cu.py`: khánh, celesta, trống ếch, trống đồng, ly chạm, pháo hoa xa dựng bằng mã; sáo, kèn cor, hạc, cello, dàn dây, guitar từ mẫu thu CC0 trong `nguon/`.
-- `ma/le.py`: tám bộ 28 tiếng theo dịp. `ma/gioi_thieu.py`: 18 đoạn giới thiệu, mỗi đoạn 4,6 giây, nốt Sol rơi đúng 1,6 giây; tự báo HỎNG khi sai độ dài, đỉnh, độ to, dung lượng hay chưa tắt hẳn.
+- `ma/nhac_cu.py`: khánh, celesta, trống ếch, trống đồng, ly chạm, pháo hoa xa, chuông bát, chong chóng, huýt sáo, lật giấy, bút chì dựng bằng mã; sáo, kèn cor, hạc, cello, dàn dây, guitar, xylophone, clarinet từ mẫu thu CC0 trong `nguon/`.
+- `ma/le.py`: mười ba bộ 28 tiếng theo dịp. `ma/gioi_thieu.py`: 23 đoạn giới thiệu, mỗi đoạn 4,6 giây, nốt Sol rơi đúng 1,6 giây; tự báo HỎNG khi sai độ dài, đỉnh, độ to, dung lượng hay chưa tắt hẳn.
 
 ```
 python ma/gioi_thieu.py ra/intro

@@ -112,3 +112,45 @@ def su(k, dur=1.2, t=1.0, seed=0):
 def gom(f=1700, seed=0): return put(modal(f, [(1, 1, .07), (2.3, .5, .04), (3.9, .3, .025)], .1, .0002, 200 + seed), 0, click(.01, 1800, 7000, .0018, 201 + seed), .4)       # viên gạch đặt xuống
 def lac(dur=.12, seed=0): return click(dur, 4500, 12000, dur / 4, 210 + seed)            # lục lạc
 def dien(k, dur=.8, t=.6, sang=.25): return modal(hz(n(k)), [(1, 1, t), (2, sang, t * .6), (3, sang * .35, t * .35)], dur, .0012)        # nốt điện tử sạch
+
+# ---- năm dịp thêm
+def chong(dur, r0=7, r1=24, seed=0, vao=.15, ra=.3):
+    """chong chóng giấy quay: từng cánh giấy quạt qua, nhịp nhanh hay chậm dần từ r0 tới r1 lần mỗi giây"""
+    b = buf(dur); r = rng(230 + seed); t = .01; i = 0
+    while t < dur - .05: put(b, t, click(.034, 800 + 120 * (i % 4), 3000 + 250 * (i % 4), .006, int(r.integers(1e6))), (1, .7, .85, .62)[i % 4] * r.uniform(.85, 1)); t += 1 / (r0 * (r1 / r0) ** (t / dur)); i += 1
+    return vuot(b, vao, ra)
+def huyt(k, dur, luyen=-2.0, rung=.14, seed=0, ve=0.0, vao=.03, ra=.1):
+    """huýt sáo: gần như một nốt sin, có hơi thở; luyen: nửa cung trượt vào nốt, ve: nửa cung trượt đi trong suốt nốt"""
+    m = N(dur); t = np.arange(m) / SR; f = hz(n(k)) * 2 ** ((luyen * np.exp(-t / .035) + ve * (t / dur) ** 1.5 + rung * np.sin(2 * np.pi * 5.4 * t) * np.clip((t - .12) / .25, 0, 1)) / 12); p = 2 * np.pi * np.cumsum(f) / SR
+    h = bp(rng(240 + seed).standard_normal(m), hz(n(k)) * .8, min(hz(n(k)) * 1.9, 9000), 1); return vuot(np.sin(p) + .05 * np.sin(2 * p) + .05 * h / (np.abs(h).max() + 1e-9), vao, min(ra, dur / 2))
+BAT = [(1, 1, 1.9), (2.76, .30, 1.0), (5.24, .12, .45), (8.3, .05, .2)]
+def chuong_bat(k, dur=1.6, t=1.0, seed=0):
+    """chuông bát nhỏ gõ dùi bọc vải: mềm, ngân dài, hơi lượn"""
+    f = hz(n(k)) if isinstance(k, str) else k; return put(modal(f, [(a, b, c * t) for a, b, c in BAT], dur, .0013, 250 + seed, 1.2), 0, click(.02, 500, 1900, .005, 251 + seed), .07)
+CHUA = [(1, 1, 3.2), (1.19, .5, 2.4), (1.5, .55, 2.0), (2.0, .7, 1.6), (2.66, .3, .9), (3.4, .2, .5)]
+def chuong_chua(f=392, dur=3.0, k=1.0, seed=0): return nm(xa(modal(f, [(a, b, c * k) for a, b, c in CHUA], dur, .002, 260 + seed, 1.5), 1900, 2.2))      # chuông chùa nghe từ rất xa
+def nuoc(dur, day=9, seed=0):
+    """nước sông khẽ: giọt và gợn nhỏ, không có tiếng xối"""
+    b = .05 * bp(rng(270 + seed).standard_normal(N(dur)), 400, 1500, 1); r = rng(271 + seed); t = .02
+    while t < dur - .18: put(b, t, giot(r.uniform(480, 1150), 0), r.uniform(.12, .5)); t += r.exponential(1 / day)
+    return b
+def giay(dur=.30, seed=0, len=True):
+    """lật một trang giấy: tiếng quạt lên rồi trang chạm xuống"""
+    b = buf(dur); d = dur * .78; x = sweep_noise(d, 1500, 4600, 1.1, 280 + seed, .55) if len else sweep_noise(d, 4200, 1600, 1.1, 280 + seed, .4); put(b, 0, x, .8); r = rng(281 + seed)
+    for _ in range(int(60 * dur)): put(b, r.uniform(.02, d), click(.006, 2500, 9000, .0012, int(r.integers(1e6))), r.uniform(.05, .28))          # giấy gấp lách tách
+    return put(b, d * .93, click(.05, 500, 2600, .010, 282 + seed), .55)
+def chi(dur=.4, net=4, seed=0):
+    """bút chì viết: vài nét ngắn, mỗi nét nhanh giữa chậm hai đầu"""
+    b = buf(dur); r = rng(290 + seed); w = dur / net
+    for i in range(net):
+        d = w * r.uniform(.62, .85); m = N(d); q = np.linspace(0, 1, m); x = bp(r.standard_normal(m), 2200 + 300 * (i % 2), 6500, 1) * np.sin(np.pi * q) ** .8 * (.6 + .4 * np.abs(lp(r.standard_normal(m), 260, 1)) / .1).clip(0, 1.6); put(b, i * w, x / (np.abs(x).max() + 1e-9), r.uniform(.7, 1))
+    return b
+def cot_ket(dur=.45, r0=48, r1=95, seed=0):
+    """cánh cửa gỗ cũ cọt kẹt, kiểu hoạt hình: nấc gỗ dính rồi trượt"""
+    b = buf(dur); t = .005; i = 0; r = rng(300 + seed)
+    while t < dur - .02: put(b, t, wood(620 + 260 * np.sin(np.pi * t / dur), .03, .0003, int(r.integers(1e6))), r.uniform(.6, 1)); t += 1 / (r0 + (r1 - r0) * np.sin(np.pi * t / dur)); i += 1
+    return vuot(lp(b, 3200), .05, .12)
+go_xuong = lambda k, d=.2, seed=0: put(wood(hz(n(k)), d, .0004, seed), 0, mau('xylophone', k, d, .16, 5000), .5)          # thanh gỗ khô "xương cốt", ngắn và vui
+xylo = lambda k, d=.8, t=.6, tone=7000: mau('xylophone', k, d, t, tone)
+clar = lambda k, d, vao=.014, ra=.12: ngan('clarinet', k, d, vao, min(ra, d * .5), 4500)
+duong_cam = lambda k, d=1.4, t=1.2, tone=5200: mau('grand-piano', k, d, t, tone)
