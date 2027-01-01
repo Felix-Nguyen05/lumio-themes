@@ -10,5 +10,5 @@ for d in sorted((Path(sys.argv[1]) / 'sets').iterdir()):
     nha, cho = Image.open(f'hinh/may/set-{t}-vi-bang0.png').convert('RGB'), Image.open(f'hinh/scene-{t}.png').convert('RGB')
     vua(nha, (960, 540), 100, d / 'preview-1.jpg'); vua(cho, (960, 540), 100, d / 'preview-2.jpg')
     m = Image.new('L', (1280, 720)); ImageDraw.Draw(m).polygon([(760, 0), (1280, 0), (1280, 720), (520, 720)], fill=255)
-    a = nha if t not in ('trung-thu', 'nam-moi') else cho; b = cho if a is nha else nha
+    a = nha if t not in ('trung-thu', 'nam-moi', 'vu-lan', 'nha-giao') else cho; b = cho if a is nha else nha
     vua(Image.composite(b, a, m), (320, 180), 25, d / 'thumb.jpg')

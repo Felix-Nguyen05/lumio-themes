@@ -1,0 +1,18 @@
+{
+ "parts": {
+  "theme": "theme-vu-lan",
+  "scene": "scene-vu-lan",
+  "sfx": "sfx-vu-lan",
+  "tiles": "tiles-vu-lan",
+  "icons": "icons-net-manh"
+ },
+ "days": [
+  {
+   "calendar": "lunar",
+   "month": 7,
+   "day": 15,
+   "before": 3,
+   "after": 0
+  }
+ ]
+}

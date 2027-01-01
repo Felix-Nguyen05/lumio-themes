@@ -6,6 +6,11 @@ quoc-khanh|Quốc khánh
 gio-to|Giỗ Tổ
 hoa|Ngày hoa
 sinh-nhat|Sinh nhật
+nha-giao|Nhà giáo
+halloween|Halloween
+vu-lan|Vu Lan
+thieu-nhi|Thiếu nhi
+tinh-nhan|Tình nhân
 ngay-dem|Ngày và Đêm
 gach-bong|Gạch bông
 gom-xanh|Gốm xanh

@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "set-tinh-nhan",
+ "type": "set",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 27010105,
+ "name": {
+  "vi": "Bộ Tình nhân",
+  "en": "Valentine set"
+ },
+ "desc": {
+  "vi": "Trọn bộ Tình nhân: màu, hình nền, thẻ, biểu tượng, tiếng, màn chờ và đoạn giới thiệu.",
+  "en": "The whole Valentine set: colours, wallpaper, cards, icons, sounds, standby screen and intro."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

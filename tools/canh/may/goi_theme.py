@@ -34,15 +34,40 @@ THEME = {
  'sinh-nhat': ('Sinh nhật', 'Birthday', 'Bánh ba tầng, bóng bay và dây cờ. Nền tối tím, nền sáng tím nhạt.', 'A three-tier cake, balloons and bunting. Violet when dark, lilac when light.',
    B('#1A1030 #2A1B48 #EA2A1B48 #3A285E #52397C #F8F2FF #C6B4E0 #7E6C9C', '#FF9A4D'), B('#F0EAFA #FDFCFF #F0FDFCFF #F4EFFB #D7CBEC #1E1238 #5A4A7A #9384B0', '#FF9A4D'),
    []),
+ 'tinh-nhan': ('Tình nhân', 'Valentine', 'Hai thiên nga giấy trong trái tim nhiều lớp. Nền tối đỏ rượu, nền sáng hồng kem.', 'Two paper swans in a layered heart. Wine red when dark, creamy pink when light.',
+   B('#240A15 #381222 #EA381222 #4C1C30 #6A3046 #FFF0EE #DDB2B6 #966470', '#FF5A5F'), B('#FAE7E8 #FFFCFC #F0FFFCFC #FBEEEF #EACACE #350F1C #704550 #A8818A', '#FF5A5F'),
+   [dict(calendar='solar', month=2, day=14, before=0, after=0)]),
+ 'thieu-nhi': ('Thiếu nhi', "Children's Day", 'Cầu vồng giấy, chong chóng và diều trên đồi cỏ. Nền tối xanh hồ, nền sáng xanh trời nhạt.', 'A paper rainbow, pinwheels and a kite over the hills. Lake blue when dark, pale sky when light.',
+   B('#0A2230 #11323F #EA11323F #1B4552 #2E606C #EFFBF8 #A9CCCE #648890', '#FFB547'), B('#E1F1F2 #FCFEFE #F0FCFEFE #EAF5F5 #C2DDE0 #0D2C38 #456470 #7C9AA4', '#FFB547'),
+   [dict(calendar='solar', month=6, day=1, before=2, after=0)]),
+ 'vu-lan': ('Vu Lan', 'Vu Lan', 'Hoa đăng trôi dưới trăng rằm tháng Bảy. Nền tối chàm tím, nền sáng oải hương.', 'Lotus lanterns under the full moon of the seventh month. Indigo when dark, lavender when light.',
+   B('#131430 #1E1F45 #EA1E1F45 #2B2C5A #434478 #F7F2FC #BFB6DA #7A739E', '#FF7A66'), B('#E9E7F6 #FDFCFF #F0FDFCFF #F0EEFA #CFCBE8 #17163A #525078 #8B88AE', '#FF7A66'),
+   [dict(calendar='lunar', month=7, day=15, before=3, after=0)]),
+ 'halloween': ('Halloween', 'Halloween', 'Bí ngô thắp đèn, nhà nghiêng và dơi giấy trước trăng cam. Nền tối tím than, nền sáng tím khói.', 'Lit pumpkins, a crooked house and paper bats before an orange moon. Violet black when dark, smoky lilac when light.',
+   B('#170D22 #271636 #EA271636 #372148 #513463 #FFF3E8 #CDB2CE #866C8C', '#FF9A4D'), B('#EFE6F4 #FDFBFF #F0FDFBFF #F4EDF8 #D8C7E2 #220F32 #5E4870 #9682A6', '#FF9A4D'),
+   [dict(calendar='solar', month=10, day=31, before=3, after=0)]),
+ 'nha-giao': ('Nhà giáo', "Teachers' Day", 'Quyển sách mở, hạc giấy bay ra từ trang sách. Nền tối xanh bảng, nền sáng xanh trà.', 'An open book with paper cranes flying from its pages. Blackboard green when dark, tea green when light.',
+   B('#10211A #1A3127 #EA1A3127 #264335 #3C5E4C #FAF7E8 #BECBB0 #76876F', '#D9935F'), B('#E6F0E6 #FDFEFB #F0FDFEFB #EDF4EB #C9DAC8 #132A1F #4B6353 #839A88', '#D9935F'),
+   [dict(calendar='solar', month=11, day=20, before=2, after=0)]),
 }
 SET = {'tet': ('Bộ Tết', 'Lunar New Year set'), 'trung-thu': ('Bộ Trung thu', 'Mid-Autumn set'), 'giang-sinh': ('Bộ Giáng sinh', 'Christmas set'), 'nam-moi': ('Bộ Năm mới', 'New Year set'),
-       'gio-to': ('Bộ Giỗ Tổ', 'Hung Kings Day set'), 'quoc-khanh': ('Bộ Quốc khánh', 'National Day set'), 'hoa': ('Bộ Ngày hoa', 'Flowers set'), 'sinh-nhat': ('Bộ Sinh nhật', 'Birthday set')}
-MIN = 0
+       'gio-to': ('Bộ Giỗ Tổ', 'Hung Kings Day set'), 'quoc-khanh': ('Bộ Quốc khánh', 'National Day set'), 'hoa': ('Bộ Ngày hoa', 'Flowers set'), 'sinh-nhat': ('Bộ Sinh nhật', 'Birthday set'),
+       'tinh-nhan': ('Bộ Tình nhân', 'Valentine set'), 'thieu-nhi': ('Bộ Thiếu nhi', "Children's Day set"), 'vu-lan': ('Bộ Vu Lan', 'Vu Lan set'), 'halloween': ('Bộ Halloween', 'Halloween set'), 'nha-giao': ('Bộ Nhà giáo', "Teachers' Day set")}
+# Bộ biểu tượng đi cùng từng dịp, lấy trong các gói biểu tượng chung của kho.
+ICON = {'tet': 'thanh-dam', 'trung-thu': 'hai-lop', 'giang-sinh': 'khoi', 'nam-moi': 'net-manh', 'gio-to': 'thanh-dam', 'quoc-khanh': 'khoi', 'hoa': 'net-manh', 'sinh-nhat': 'hai-lop',
+        'tinh-nhan': 'hai-lop', 'thieu-nhi': 'khoi', 'vu-lan': 'net-manh', 'halloween': 'khoi', 'nha-giao': 'thanh-dam'}
+# Tám bộ đầu đã phát bản 1 chưa có biểu tượng (đợt packs-27010101).
+BAN_BO = dict.fromkeys(('tet', 'trung-thu', 'giang-sinh', 'nam-moi', 'gio-to', 'quoc-khanh', 'hoa', 'sinh-nhat'), 2)
+MIN = 27010105
 def ghi_nguon(d, ten, hang, cuoi): (d / 'NGUON.md').write_text(f'# {ten}\n\n| Tệp | Nguồn |\n|---|---|\n' + ''.join(f'| `{a}` | {b} |\n' for a, b in hang) + f'\n{cuoi}\n', 'utf-8')
 # Hình rời đặt lên nền: tên, chỗ đặt, điểm giữ trên hình, cỡ; cùng số với cảnh màn chờ trong goi_canh.py.
 CHONG = {'gio-to': [('gio-to-trong', (850, 318), (200, 200), .8)],
-         'sinh-nhat': [('bong-hong', (606, 640), (75, 330), .92), ('bong-xanh', (1180, 560), (75, 330), 1), ('bong-vang', (1108, 690), (75, 330), .8)]}
-LOI = {'gio-to', 'quoc-khanh', 'hoa', 'sinh-nhat'}
+         'sinh-nhat': [('bong-hong', (606, 640), (75, 330), .92), ('bong-xanh', (1180, 560), (75, 330), 1), ('bong-vang', (1108, 690), (75, 330), .8)],
+         'tinh-nhan': [('tim-do', (606, -54), (75, 0), .86), ('tim-hong', (1146, -40), (75, 0), .92), ('tim-do', (1232, -92), (75, 0), .74)],
+         'thieu-nhi': [('chong-do', (690, 520), (120, 120), .62), ('chong-xanh', (1056, 470), (120, 120), .78), ('chong-hong', (1204, 560), (120, 120), .56), ('dieu', (1180, 196), (130, 120), .62)],
+         'vu-lan': [('hoa-dang', (560, 640), (150, 180), .50), ('hoa-dang', (880, 668), (150, 180), .38)],
+         'nha-giao': [('hac-trang', (742, 170), (150, 130), .56), ('hac-do', (936, 96), (150, 130), .38)]}
+LOI = {'gio-to', 'quoc-khanh', 'hoa', 'sinh-nhat', 'tinh-nhan', 'thieu-nhi', 'vu-lan', 'halloween', 'nha-giao'}
 def dat(im, t):
     k = im.width / 1280
     for ten, (x, y), (px, py), c in CHONG.get(t, ()):
@@ -71,7 +96,14 @@ def am(im, mau, tint, g=.42, loi=False, day=9999):
     c = (a / np.maximum(y, 1e-6)[..., None] * (1 - m) + t * m) * y2[..., None]
     s = np.where(c <= .0031308, c * 12.92, 1.055 * np.clip(c, 0, 1) ** (1 / 2.4) - .055) * 255
     return Image.fromarray(np.clip(s + np.random.default_rng(2).uniform(0, 1, s.shape[:2])[..., None], 0, 255).astype('uint8'))
-TINT = {'tet': '#E07A20', 'trung-thu': '#D98A24', 'giang-sinh': '#C99A4A', 'nam-moi': '#C48A45', 'gio-to': '#C8842E', 'quoc-khanh': '#E07A20', 'hoa': '#E0809A', 'sinh-nhat': '#C986A0'}
+TINT = {'tet': '#E07A20', 'trung-thu': '#D98A24', 'giang-sinh': '#C99A4A', 'nam-moi': '#C48A45', 'gio-to': '#C8842E', 'quoc-khanh': '#E07A20', 'hoa': '#E0809A', 'sinh-nhat': '#C986A0', 'tinh-nhan': '#E08A8A', 'thieu-nhi': '#D9A84A', 'vu-lan': '#D08A78', 'halloween': '#E07A20', 'nha-giao': '#CFA050'}
+def bo_(ra, t):
+    vi, en, *_, days = THEME[t]
+    d = ra / 'sets' / f'set-{t}'; d.mkdir(parents=True, exist_ok=True); svi, sen = SET[t]
+    goi.ghi(d / 'set.json', dict(parts=dict({k: f'{k}-{t}' for k in ('theme', 'scene', 'sfx', 'tiles')}, icons=f'icons-{ICON[t]}'), days=days))
+    goi.ghi(d / 'pack.json', dict(schema=1, id=f'set-{t}', type='set', format=1, versionCode=BAN_BO.get(t, 1), min_panel=MIN, name=dict(vi=svi, en=sen),
+            desc=dict(vi=f'Trọn bộ {vi}: màu, hình nền, thẻ, biểu tượng, tiếng, màn chờ và đoạn giới thiệu.', en=f'The whole {en} set: colours, wallpaper, cards, icons, sounds, standby screen and intro.'), author='Lumio', license='Lumio', files={}))
+    ghi_nguon(d, svi, [('set.json', 'Danh sách gói và ngày, Lumio viết')], '`thumb.jpg`, `preview-1.jpg`, `preview-2.jpg`: hình app Lumio Panel vẽ trên máy tính, chưa chụp từ máy thật.')
 def lam(ra, t):
     vi, en, mvi, men, dem, ngay, days = THEME[t]
     dem, ngay = goi.ro(dem, 10.5), goi.ro(ngay)
@@ -83,11 +115,9 @@ def lam(ra, t):
     goi.ghi(d / 'pack.json', dict(schema=1, id=f'theme-{t}', type='theme', format=2, versionCode=1, min_panel=26123113, name=dict(vi=vi, en=en), desc=dict(vi=mvi, en=men), author='Lumio', license='Lumio', files={}))
     ghi_nguon(d, vi, [('colors.json', 'Màu nền tối, Lumio chọn'), ('day.json', 'Màu nền sáng, Lumio chọn'), ('background.jpg', f'{A1}, cảnh `{t}`'), ('day.jpg', f'{A1}, cảnh `{t}`, bản giấy màu nhạt')],
               '`thumb.jpg`, `preview-1.jpg`, `preview-2.jpg`: hình app Lumio Panel vẽ trên máy tính, chưa chụp từ máy thật.')
-    d = ra / 'sets' / f'set-{t}'; d.mkdir(parents=True, exist_ok=True); svi, sen = SET[t]
-    goi.ghi(d / 'set.json', dict(parts={k: f'{k}-{t}' for k in ('theme', 'scene', 'sfx', 'tiles')}, days=days))
-    goi.ghi(d / 'pack.json', dict(schema=1, id=f'set-{t}', type='set', format=1, versionCode=1, min_panel=MIN, name=dict(vi=svi, en=sen),
-            desc=dict(vi=f'Trọn bộ {vi}: màu, hình nền, thẻ, tiếng, màn chờ và đoạn giới thiệu.', en=f'The whole {en} set: colours, wallpaper, cards, sounds, standby screen and intro.'), author='Lumio', license='Lumio', files={}))
-    ghi_nguon(d, svi, [('set.json', 'Danh sách gói và ngày, Lumio viết')], '`thumb.jpg`, `preview-1.jpg`, `preview-2.jpg`: hình app Lumio Panel vẽ trên máy tính, chưa chụp từ máy thật.')
+    bo_(ra, t)
     print(t, [(p.name, p.stat().st_size // 1024) for p in sorted((ra / 'themes' / f'theme-{t}').glob('*.jpg'))])
 if __name__ == '__main__':
-    for t in sys.argv[2:] or THEME: lam(Path(sys.argv[1]), t)
+    # goi_theme.py <nguồn> --bo [tên]: chỉ viết lại bộ set-*, không đụng theme đã phát
+    chi_bo = '--bo' in sys.argv; ten = [a for a in sys.argv[2:] if a != '--bo']
+    for t in ten or THEME: (bo_ if chi_bo else lam)(Path(sys.argv[1]), t)

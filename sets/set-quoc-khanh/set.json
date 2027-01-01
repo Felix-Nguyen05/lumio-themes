@@ -3,7 +3,8 @@
   "theme": "theme-quoc-khanh",
   "scene": "scene-quoc-khanh",
   "sfx": "sfx-quoc-khanh",
-  "tiles": "tiles-quoc-khanh"
+  "tiles": "tiles-quoc-khanh",
+  "icons": "icons-khoi"
  },
  "days": [
   {

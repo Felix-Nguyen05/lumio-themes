@@ -1,0 +1,18 @@
+{
+ "parts": {
+  "theme": "theme-tinh-nhan",
+  "scene": "scene-tinh-nhan",
+  "sfx": "sfx-tinh-nhan",
+  "tiles": "tiles-tinh-nhan",
+  "icons": "icons-hai-lop"
+ },
+ "days": [
+  {
+   "calendar": "solar",
+   "month": 2,
+   "day": 14,
+   "before": 0,
+   "after": 0
+  }
+ ]
+}

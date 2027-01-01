@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-halloween",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Halloween",
+  "en": "Halloween"
+ },
+ "desc": {
+  "vi": "Bí ngô thắp đèn trước ngôi nhà nghiêng, dơi giấy bay qua trăng cam.",
+  "en": "Lit pumpkins before a crooked house, paper bats crossing an orange moon."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

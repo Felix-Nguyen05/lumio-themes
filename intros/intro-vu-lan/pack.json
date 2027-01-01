@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-vu-lan",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 27010105,
+ "name": {
+  "vi": "Vu Lan",
+  "en": "Vu Lan"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Vu Lan.",
+  "en": "The intro of the Vu Lan theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

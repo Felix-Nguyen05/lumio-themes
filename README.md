@@ -40,8 +40,13 @@ Theme đang có, theme nào cũng đủ nền sáng và nền tối:
 | ![](themes/theme-quoc-khanh/thumb.jpg) | [Quốc khánh](themes/theme-quoc-khanh) | Sao vàng, bồ câu và hoa sen |
 | ![](themes/theme-hoa/thumb.jpg) | [Ngày hoa](themes/theme-hoa) | Mẫu đơn giấy cho ngày của phụ nữ |
 | ![](themes/theme-sinh-nhat/thumb.jpg) | [Sinh nhật](themes/theme-sinh-nhat) | Bánh ba tầng, bóng bay, dây cờ |
+| ![](themes/theme-tinh-nhan/thumb.jpg) | [Tình nhân](themes/theme-tinh-nhan) | Hai thiên nga giấy trong trái tim nhiều lớp |
+| ![](themes/theme-thieu-nhi/thumb.jpg) | [Thiếu nhi](themes/theme-thieu-nhi) | Cầu vồng giấy, chong chóng, diều |
+| ![](themes/theme-vu-lan/thumb.jpg) | [Vu Lan](themes/theme-vu-lan) | Hoa đăng trôi dưới trăng rằm |
+| ![](themes/theme-halloween/thumb.jpg) | [Halloween](themes/theme-halloween) | Bí ngô thắp đèn trước trăng cam |
+| ![](themes/theme-nha-giao/thumb.jpg) | [Nhà giáo](themes/theme-nha-giao) | Sách mở và hạc giấy bay ra |
 
-Bộ theo dịp, chọn một lần là đổi màu, hình nền, thẻ, tiếng và màn chờ; tới dịp máy tự bật (tắt được trong Cài đặt), hết dịp tự về giao diện cũ:
+Bộ theo dịp, chọn một lần là đổi màu, hình nền, thẻ, biểu tượng, tiếng và màn chờ; tới dịp máy tự bật (tắt được trong Cài đặt), hết dịp tự về giao diện cũ:
 
 | | Bộ | Tự bật |
 |---|---|---|
@@ -53,10 +58,15 @@ Bộ theo dịp, chọn một lần là đổi màu, hình nền, thẻ, tiếng
 | ![](sets/set-quoc-khanh/thumb.jpg) | [Bộ Quốc khánh](sets/set-quoc-khanh) | Từ 28/4 tới 1/5 và từ 30/8 tới 3/9 |
 | ![](sets/set-hoa/thumb.jpg) | [Bộ Ngày hoa](sets/set-hoa) | Từ 6/3 tới 8/3 và từ 18/10 tới 20/10 |
 | ![](sets/set-sinh-nhat/thumb.jpg) | [Bộ Sinh nhật](sets/set-sinh-nhat) | Không tự bật, chọn khi nhà có sinh nhật |
+| ![](sets/set-tinh-nhan/thumb.jpg) | [Bộ Tình nhân](sets/set-tinh-nhan) | Ngày 14/2 |
+| ![](sets/set-thieu-nhi/thumb.jpg) | [Bộ Thiếu nhi](sets/set-thieu-nhi) | Từ 30/5 tới 1/6 |
+| ![](sets/set-vu-lan/thumb.jpg) | [Bộ Vu Lan](sets/set-vu-lan) | Từ 3 ngày trước tới rằm tháng Bảy |
+| ![](sets/set-halloween/thumb.jpg) | [Bộ Halloween](sets/set-halloween) | Từ 28/10 tới 31/10 |
+| ![](sets/set-nha-giao/thumb.jpg) | [Bộ Nhà giáo](sets/set-nha-giao) | Từ 18/11 tới 20/11 |
 
 Hai dịp trùng ngày thì máy dùng bộ của dịp gần hơn.
 
-Màn chờ: 18 cảnh giấy cắt lớp (mười theme thường ngày và tám dịp trên) và năm cảnh vật liệu: [Vòng ngọc](scenes/scene-vong-ngoc), [Bát men rạn](scenes/scene-men-ran), [Vòm đá ong](scenes/scene-da-ong), [Lam gỗ](scenes/scene-lam-go), [Vành thép](scenes/scene-vanh-thep).
+Màn chờ: 23 cảnh giấy cắt lớp (mười theme thường ngày và mười ba dịp trên) và năm cảnh vật liệu: [Vòng ngọc](scenes/scene-vong-ngoc), [Bát men rạn](scenes/scene-men-ran), [Vòm đá ong](scenes/scene-da-ong), [Lam gỗ](scenes/scene-lam-go), [Vành thép](scenes/scene-vanh-thep).
 
 Bộ biểu tượng đang có: [Nét mảnh](icons/icons-net-manh), [Nét đậm](icons/icons-net-dam), [Thanh đậm](icons/icons-thanh-dam) (mỗi bộ 154 hình), [Hai lớp](icons/icons-hai-lop), [Khối đặc](icons/icons-khoi) (mỗi bộ 56 hình). Biểu tượng khóa, báo động và cảnh báo luôn là của app, gói không thay được.
 
@@ -82,6 +92,11 @@ Bộ thẻ đang có, bộ nào cũng dùng được với mọi theme, nền s�
 | ![](tiles/tiles-quoc-khanh/thumb.jpg) | [Quốc khánh](tiles/tiles-quoc-khanh) | Tia nắng, hoa sen |
 | ![](tiles/tiles-hoa/thumb.jpg) | [Ngày hoa](tiles/tiles-hoa) | Mẫu đơn giấy, hồng phấn |
 | ![](tiles/tiles-sinh-nhat/thumb.jpg) | [Sinh nhật](tiles/tiles-sinh-nhat) | Viền như đường khâu, dây cờ, bóng bay |
+| ![](tiles/tiles-tinh-nhan/thumb.jpg) | [Tình nhân](tiles/tiles-tinh-nhan) | Tim giấy, đỏ rượu và kem hồng |
+| ![](tiles/tiles-thieu-nhi/thumb.jpg) | [Thiếu nhi](tiles/tiles-thieu-nhi) | Viền đứt, diều và chong chóng |
+| ![](tiles/tiles-vu-lan/thumb.jpg) | [Vu Lan](tiles/tiles-vu-lan) | Đèn hoa sen trên gợn nước |
+| ![](tiles/tiles-halloween/thumb.jpg) | [Halloween](tiles/tiles-halloween) | Bí ngô cười, mạng nhện, dơi giấy |
+| ![](tiles/tiles-nha-giao/thumb.jpg) | [Nhà giáo](tiles/tiles-nha-giao) | Sách mở, hạc giấy |
 
 Thẻ khóa cửa, báo động, báo khói, gas và rò nước luôn là của app, gói không thay được. Hình trong bộ thẻ do Lumio vẽ bằng mã. Dựng lại: `python tools/ve-the/goi.py [mã gói]`; ảnh xem trước cắt từ ảnh chụp app bằng `tools/ve-the/anh.py`.
 

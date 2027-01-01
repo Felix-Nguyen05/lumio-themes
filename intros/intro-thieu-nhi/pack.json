@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-thieu-nhi",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 27010105,
+ "name": {
+  "vi": "Thiếu nhi",
+  "en": "Children's Day"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Thiếu nhi.",
+  "en": "The intro of the Children's Day theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

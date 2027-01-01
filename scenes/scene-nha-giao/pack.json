@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-nha-giao",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 27010105,
+ "name": {
+  "vi": "Nhà giáo",
+  "en": "Teachers' Day"
+ },
+ "desc": {
+  "vi": "Quyển sách mở bên bó hoa, hạc giấy bay ra từ trang sách.",
+  "en": "An open book beside flowers, paper cranes flying out of its pages."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

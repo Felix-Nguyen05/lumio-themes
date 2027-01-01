@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-tinh-nhan",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Tình nhân",
+  "en": "Valentine"
+ },
+ "desc": {
+  "vi": "Hai thiên nga giấy trong trái tim nhiều lớp. Nền tối đỏ rượu, nền sáng hồng kem.",
+  "en": "Two paper swans in a layered heart. Wine red when dark, creamy pink when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

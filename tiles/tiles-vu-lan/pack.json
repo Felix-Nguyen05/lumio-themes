@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-vu-lan",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 27010105,
+  "name": {
+    "vi": "Vu Lan",
+    "en": "Vu Lan"
+  },
+  "desc": {
+    "vi": "Đèn hoa sen trôi trên gợn nước ở góc, đồ vật màu sen và chàm.",
+    "en": "Lotus lanterns drifting on ripples in the corner, things in lotus pink and indigo."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

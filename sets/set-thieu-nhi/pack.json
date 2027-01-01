@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "set-thieu-nhi",
+ "type": "set",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 27010105,
+ "name": {
+  "vi": "Bộ Thiếu nhi",
+  "en": "Children's Day set"
+ },
+ "desc": {
+  "vi": "Trọn bộ Thiếu nhi: màu, hình nền, thẻ, biểu tượng, tiếng, màn chờ và đoạn giới thiệu.",
+  "en": "The whole Children's Day set: colours, wallpaper, cards, icons, sounds, standby screen and intro."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

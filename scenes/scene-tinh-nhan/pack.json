@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-tinh-nhan",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Tình nhân",
+  "en": "Valentine"
+ },
+ "desc": {
+  "vi": "Hai thiên nga giấy trong trái tim nhiều lớp, tim treo đung đưa, hoa giấy ở góc.",
+  "en": "Two paper swans inside a layered heart, hanging hearts swaying, paper flowers in the corner."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

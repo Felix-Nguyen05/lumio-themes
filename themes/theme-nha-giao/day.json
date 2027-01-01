@@ -1,0 +1,15 @@
+{
+ "bg": "#E6F0E6",
+ "card": "#FDFEFB",
+ "cardTranslucent": "#F0FDFEFB",
+ "cardOn": "#EDF4EB",
+ "line": "#C9DAC8",
+ "text": "#132A1F",
+ "textDim": "#2D4437",
+ "textFaint": "#839A88",
+ "accent": "#D9935F",
+ "glows": [
+  "#00000000",
+  "#00000000"
+ ]
+}

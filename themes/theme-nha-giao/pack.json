@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-nha-giao",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Nhà giáo",
+  "en": "Teachers' Day"
+ },
+ "desc": {
+  "vi": "Quyển sách mở, hạc giấy bay ra từ trang sách. Nền tối xanh bảng, nền sáng xanh trà.",
+  "en": "An open book with paper cranes flying from its pages. Blackboard green when dark, tea green when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

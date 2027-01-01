@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-vu-lan",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 27010105,
+ "name": {
+  "vi": "Vu Lan",
+  "en": "Vu Lan"
+ },
+ "desc": {
+  "vi": "Hoa đăng trôi trên sông dưới trăng rằm, bóng chùa xa.",
+  "en": "Lotus lanterns on the river under a full moon, a pagoda far away."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

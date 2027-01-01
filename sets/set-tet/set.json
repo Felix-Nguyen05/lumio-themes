@@ -3,7 +3,8 @@
   "theme": "theme-tet",
   "scene": "scene-tet",
   "sfx": "sfx-tet",
-  "tiles": "tiles-tet"
+  "tiles": "tiles-tet",
+  "icons": "icons-thanh-dam"
  },
  "days": [
   {

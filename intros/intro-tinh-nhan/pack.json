@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-tinh-nhan",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Tình nhân",
+  "en": "Valentine"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Tình nhân.",
+  "en": "The intro of the Valentine theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

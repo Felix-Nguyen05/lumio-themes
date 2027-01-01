@@ -5,10 +5,10 @@ Mọi cảnh dựng bằng mã Blender Cycles, không dùng ảnh, mô hình hay
 | Tệp | Việc |
 |---|---|
 | `giay.py`, `do_vat.py` | Đồ nghề giấy cắt lớp: tờ giấy, đèn, viền kim loại, mây, hoa. `NGAY=.55,.72` dựng bản màu nhạt cho nền sáng, `RA_` đổi thư mục ra, `NHAN` là số nhân CPU |
-| `tet.py`, `dip_le.py`, `them.py`, `de.py` | Các cảnh giấy và hình rời |
+| `tet.py`, `dip_le.py`, `them.py`, `dip_them.py`, `de.py` | Các cảnh giấy và hình rời |
 | `vat_lieu.py` | Năm cảnh vật liệu: mỗi cảnh hai thế sáng `a`, `b`, và viên bi `bi` |
 | `may/goi_canh.py` | Từ hình đã dựng ra thư mục nguồn `scene-*`, `intro-*` |
-| `may/goi_theme.py` | Ra `theme-*` (hai nền) và `set-*` của bốn dịp |
+| `may/goi_theme.py` | Ra `theme-*` (hai nền) và `set-*` của mười ba dịp; `--bo` chỉ viết lại `set-*`. Theme đã phát thì đừng dựng lại |
 | `may/Ve.java`, `may/ve.sh` | Vẽ một gói ra PNG hoặc luồng khung, dùng lớp `Scene` của app |
 | `may/phim.sh`, `may/phim_cho.sh`, `may/bang.py` | Phim và bảng hình xem thử |
 | `may/xem_truoc.py`, `may/xem_bo.py` | `thumb.jpg`, `preview-*.jpg` |
@@ -16,7 +16,7 @@ Mọi cảnh dựng bằng mã Blender Cycles, không dùng ảnh, mô hình hay
 Dựng lại một cảnh (phần thứ hai là tỉ lệ, thứ ba là số mẫu):
 
 ```
-python tet.py nen 1 72; python dip_le.py tt_nen,tt_sao,gs_nen,nm_nen 1 72; python them.py h_nen,mai,dao 1 56
+python tet.py nen 1 72; python dip_le.py tt_nen,tt_sao,gs_nen,nm_nen 1 72; python them.py h_nen,mai,dao 1 56; python dip_them.py tn_nen,tim1 1 56
 python vat_lieu.py ngoc_dong a 1 110; python vat_lieu.py ngoc_dong b 1 110; python vat_lieu.py ngoc_dong bi 1 160
 python may/goi_canh.py nguon tet vong-ngoc
 ```

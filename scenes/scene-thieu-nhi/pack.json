@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "scene-thieu-nhi",
+ "type": "scene",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 27010105,
+ "name": {
+  "vi": "Thiếu nhi",
+  "en": "Children's Day"
+ },
+ "desc": {
+  "vi": "Cầu vồng giấy trên đồi cỏ, chong chóng quay và diều bay.",
+  "en": "A paper rainbow over grassy hills, pinwheels turning and a kite in the wind."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

@@ -107,3 +107,23 @@ SINH_NHAT = dict(
     w=2.4, quang=(TONE, .45), than=[to("#FFF3E2/#F3CFA6", "#EDB987"), net("#8A5BB8", 1.3)], phu=[to("#9B78EA/#6546BE"), net("#E3D6FF", 1.1, sang="#4C3399")], toi=[to("#24143F")],
     sang=[to("#6A5A86", show="off"), to(TONE, show="on"), net("#FFC98A", 1.5, sang="#8A5BB8")], day=[to("#5CC2B5")], ngoai=[net("#C9A8F0", sang="#8A5BB8")], net=[net("#8A5BB8")], tru=[net("#FFC98A", sang="#D98A4C")], song=[net(TONE, 3.2)],
     canh=[to("#FF9A8B/#EE6F7C"), net("#FFF3E2", 1.2)], tam=[to("#5CC2B5")], vong=[net("#FFC98A", 3.2, sang="#D98A4C")], troi=[to("#BFE9E3/#8FD0DC")], xe=[to("#FF9A8B")], nui=[to("#6546BE", a=.55)])
+TINH_NHAN = dict(
+    w=2.2, quang=(TONE, .42), than=[to("#FFEDE6/#F4B9B0", "#EC9C9E"), net("#9A2F4C", 1.2)], phu=[to("#D84A66/#93243F"), net("#FFCFC4", 1.2, sang="#7A1C34")], toi=[to("#470F22")],
+    sang=[to("#744854", show="off"), to(TONE, show="on"), net("#FFCFC4", 1.4, sang="#9A2F4C")], day=[to("#F4C88A")], ngoai=[net("#F0919C", sang="#B43A56")], net=[net("#9A2F4C")], tru=[net("#F4C88A", sang="#B98442")], song=[net(TONE, 3)],
+    canh=[to("#F58C9E/#D64A6C"), net("#FFE4DC", 1.1, sang="#93243F")], tam=[to("#F4C88A")], vong=[net("#F0919C", 3, sang="#B43A56")], troi=[to("#FFE0CF/#F5A99F")], xe=[to("#D84A66")], nui=[to("#7A1C34", a=.5)])
+THIEU_NHI = dict(
+    w=2.6, quang=(TONE, .45), than=[to("#FFF6DC/#FFD98A", "#F6BE5C"), net("#1F7A86", 1.3)], phu=[to("#FF8A6B/#E2553A"), net("#FFE7B8", 1.1, sang="#A83A24")], toi=[to("#0F3F4E")],
+    sang=[to("#4E7480", show="off"), to(TONE, show="on"), net("#FFE08A", 1.5, sang="#1F7A86")], day=[to("#5CC4B4")], ngoai=[net("#7FD6C8", sang="#1F7A86")], net=[net("#1F7A86")], tru=[net("#FFC45E", sang="#D98A2C")], song=[net(TONE, 3.2)],
+    canh=[to("#8CC86E/#4FA06A"), net("#F2FBDD", 1.2, sang="#2F6B44")], tam=[to("#FF8A6B")], vong=[net("#FFC45E", 3.2, sang="#D98A2C")], troi=[to("#D6F3EC/#84CDC6")], xe=[to("#FF8A6B")], nui=[to("#4FA06A", a=.6)])
+VU_LAN = dict(
+    w=2, quang=(TONE, .42), than=[to("#FFE3D2/#F0A592", "#E59A8A"), net("#6A4C80", 1.2)], phu=[to("#7C6AB0/#46397A"), net("#DCD2F6", 1.1, sang="#3A2F66")], toi=[to("#1C1A3C")],
+    sang=[to("#625C86", show="off"), to(TONE, show="on"), net("#FFD0B0", 1.4, sang="#6A4C80")], day=[to("#FFCF8C")], ngoai=[net("#B4A6E2", sang="#6A5AA0")], net=[net("#6A4C80")], tru=[net("#FFD0B0", sang="#B5765E")], song=[net(TONE, 2.8)],
+    canh=[to("#5E9A86/#35685E"), net("#CFE9DC", 1.1, sang="#28524A")], tam=[to("#FFCF8C")], vong=[net("#F0A592", 2.8, sang="#A85E5E")], troi=[to("#3E3A78/#A9758E")], xe=[to("#F0A592")], nui=[to("#1C1A3C", a=.5)])
+HALLOWEEN = dict(
+    w=2.4, quang=(TONE, .5), than=[to("#FFB05A/#DE6A22", "#E67A2C"), net("#5A2A10", 1.3)], phu=[to("#7A4A9C/#472661"), net("#D9B8F2", 1.1, sang="#37194F")], toi=[to("#1E0E2C")],
+    sang=[to("#64506F", show="off"), to(TONE, show="on"), net("#FFC46A", 1.5, sang="#8A4A18")], day=[to("#9CC25A")], ngoai=[net("#B98ADA", sang="#6A3E8C")], net=[net("#5A2A10")], tru=[net("#FFB05A", sang="#C2641E")], song=[net(TONE, 3)],
+    canh=[to("#8A5AAE/#54306F"), net("#E6CDF6", 1.1, sang="#37194F")], tam=[to("#9CC25A")], vong=[net("#FFB05A", 3, sang="#C2641E")], troi=[to("#5A2F6E/#E0813A")], xe=[to("#FFB05A")], nui=[to("#1E0E2C", a=.6)])
+NHA_GIAO = dict(
+    w=2, quang=(TONE, .38), than=[to("#FFF6DF/#E6CF9C", "#DCC184"), net("#3F5F4A", 1.2)], phu=[to("#C9633F/#8F3B22"), net("#FFE0B4", 1.1, sang="#6E2A17")], toi=[to("#17302A")],
+    sang=[to("#5C7264", show="off"), to(TONE, show="on"), net("#F0DDAA", 1.4, sang="#3F5F4A")], day=[to("#E5B85C")], ngoai=[net("#B9CF9E", sang="#4F7A58")], net=[net("#3F5F4A")], tru=[net("#E6C67E", sang="#9A7434")], song=[net(TONE, 2.8)],
+    canh=[to("#6F9A6C/#3E6450"), net("#E4EED2", 1.1, sang="#2C4A3A")], tam=[to("#E5B85C")], vong=[net("#E6C67E", 2.8, sang="#9A7434")], troi=[to("#F6E7BC/#BDBE86")], xe=[to("#C9633F")], nui=[to("#254638", a=.55)])

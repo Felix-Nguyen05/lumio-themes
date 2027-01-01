@@ -3,7 +3,8 @@
   "theme": "theme-trung-thu",
   "scene": "scene-trung-thu",
   "sfx": "sfx-trung-thu",
-  "tiles": "tiles-trung-thu"
+  "tiles": "tiles-trung-thu",
+  "icons": "icons-hai-lop"
  },
  "days": [
   {

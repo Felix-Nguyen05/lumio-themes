@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-nha-giao",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 27010105,
+  "name": {
+    "vi": "Nhà giáo",
+    "en": "Teachers' Day"
+  },
+  "desc": {
+    "vi": "Sách mở và hạc giấy ở góc, đồ vật màu bảng xanh, kem và đất nung.",
+    "en": "An open book and paper cranes in the corner, things in blackboard green, cream and terracotta."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}
