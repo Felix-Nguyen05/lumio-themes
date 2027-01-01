@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-thieu-nhi",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Thiếu nhi",
+  "en": "Children’s Day"
+ },
+ "desc": {
+  "vi": "Xylophone, huýt sáo và chong chóng quay, vui và trong.",
+  "en": "Xylophone, whistling and a spinning pinwheel, cheerful and clear."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}

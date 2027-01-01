@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-vu-lan",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Vu Lan",
+  "en": "Vu Lan"
+ },
+ "desc": {
+  "vi": "Chuông bát ngân chậm và giọt nước, lặng và nhẹ.",
+  "en": "Slow singing bowls and water drops, calm and light."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}

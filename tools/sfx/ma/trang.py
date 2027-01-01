@@ -28,7 +28,7 @@ NHOM = [
 C = [(*c, n) for n, cs in NHOM for c in cs]; assert {c[0] for c in C} == set(MA)
 def song(p, k=46):
     x = np.abs(load(p)); m = np.array([b.max() for b in np.array_split(x, k)]); return [int(v) for v in np.round(100 * (m / m.max()) ** .7)]
-LE = [  # bốn bộ dịp lễ, cùng dạng bảng S; màu lấy theo dong_goi_le.BO
+LE = [  # các bộ dịp lễ, cùng dạng bảng S; màu lấy theo dong_goi_le.BO
  ('sfx-tet', 'Tết', '#8e1b1b', '#ffd98a', 'Đàn tranh, khánh đá và mõ gỗ, thang âm năm cung.', 'Dựng hoàn toàn bằng mã, không phải nhạc cụ thu thật', 'Claude tự làm'),
  ('sfx-trung-thu', 'Trung thu', '#17305c', '#ffcf6b', 'Sáo trúc, trống ếch và tiếng gõ vành trống.', 'Sáo thu thật; trống dựng bằng mã', a('https://github.com/sgossner/VSCO-2-CE', 'VSCO 2 CE, Versilian Studios') + ' (sáo)'),
  ('sfx-giang-sinh', 'Giáng sinh', '#123d2d', '#f3e6c4', 'Celesta, lục lạc, chuông gió và chuông ống.', 'Chuông ống thu thật; phần còn lại dựng bằng mã', VCSL + ' (chuông ống)'),
@@ -37,8 +37,13 @@ LE = [  # bốn bộ dịp lễ, cùng dạng bảng S; màu lấy theo dong_goi
  ('sfx-quoc-khanh', 'Quốc khánh', '#a81e1e', '#ffe27a', 'Kèn cor, chuông ống và trống nhỏ, sáng và gọn.', 'Kèn cor, chuông ống thu thật; trống dựng bằng mã', a('https://github.com/sgossner/VSCO-2-CE', 'VSCO 2 CE, Versilian Studios') + ' (kèn cor); ' + VCSL + ' (chuông ống)'),
  ('sfx-hoa', '8/3 và 20/10', '#f3c9d2', '#5e1f33', 'Dương cầm nỉ và dàn dây gảy, mềm và nhẹ.', 'Nhạc cụ thu thật', a('https://github.com/sgossner/VSCO-2-CE', 'VSCO 2 CE, Versilian Studios') + ' (dàn dây); ' + VCSL + ' (piano)'),
  ('sfx-sinh-nhat', 'Sinh nhật', '#f2b632', '#3b2200', 'Hộp nhạc, dây cót và nút chai bật, vui và ngắn.', 'Dựng hoàn toàn bằng mã', 'Claude tự làm'),
+ ('sfx-tinh-nhan', 'Tình nhân', '#7a1f3a', '#ffd3cf', 'Guitar dây nylon và đàn hạc đi đôi, ấm và mềm.', 'Nhạc cụ thu thật', a('https://github.com/sgossner/VSCO-2-CE', 'VSCO 2 CE, Versilian Studios') + ' (đàn hạc); ' + a('https://github.com/freepats/spanish-classical-guitar', 'FreePats Spanish Classical Guitar') + ' (guitar)'),
+ ('sfx-thieu-nhi', 'Thiếu nhi', '#8fd3ee', '#12365c', 'Xylophone, huýt sáo và chong chóng quay, vui và trong.', 'Xylophone thu thật; huýt sáo, chong chóng dựng bằng mã', VCSL + ' (xylophone, marimba)'),
+ ('sfx-vu-lan', 'Vu Lan', '#1c2f4a', '#f6cf9a', 'Chuông bát ngân chậm và giọt nước, lặng và nhẹ.', 'Dựng hoàn toàn bằng mã, không phải nhạc cụ thu thật', 'Claude tự làm'),
+ ('sfx-halloween', 'Halloween', '#2b1b3d', '#ff9a3c', 'Thanh gỗ khô, clarinet và cửa cọt kẹt, tinh nghịch mà không đáng sợ.', 'Clarinet, marimba, xylophone thu thật; cửa cọt kẹt dựng bằng mã', a('https://github.com/sgossner/VSCO-2-CE', 'VSCO 2 CE, Versilian Studios') + ' (clarinet); ' + VCSL + ' (marimba, xylophone)'),
+ ('sfx-nha-giao', 'Nhà giáo', '#f4ecd8', '#2f4a3a', 'Dương cầm, tiếng lật giấy và bút chì.', 'Dương cầm thu thật; giấy, bút chì dựng bằng mã', VCSL + ' (piano)'),
 ]
-GT = [('Dịp lễ', [('tet', 'Tết', '#8e1b1b'), ('trung-thu', 'Trung thu', '#17305c'), ('giang-sinh', 'Giáng sinh', '#123d2d'), ('nam-moi', 'Năm mới', '#1a1a3d'), ('quoc-khanh', 'Quốc khánh', '#b3201f'), ('gio-to', 'Giỗ Tổ Hùng Vương', '#6d4a1d'), ('hoa', '8/3 và 20/10', '#d9728c'), ('sinh-nhat', 'Sinh nhật', '#e6a531')]),
+GT = [('Dịp lễ', [('tet', 'Tết', '#8e1b1b'), ('trung-thu', 'Trung thu', '#17305c'), ('giang-sinh', 'Giáng sinh', '#123d2d'), ('nam-moi', 'Năm mới', '#1a1a3d'), ('quoc-khanh', 'Quốc khánh', '#b3201f'), ('gio-to', 'Giỗ Tổ Hùng Vương', '#6d4a1d'), ('hoa', '8/3 và 20/10', '#d9728c'), ('sinh-nhat', 'Sinh nhật', '#e6a531'), ('tinh-nhan', 'Tình nhân', '#7a1f3a'), ('thieu-nhi', 'Thiếu nhi', '#3a9cc4'), ('vu-lan', 'Vu Lan', '#1c2f4a'), ('halloween', 'Halloween', '#2b1b3d'), ('nha-giao', 'Nhà giáo', '#2f6b4f')]),
       ('Theme đã đăng', [('ngay-dem', 'Ngày và Đêm', '#c98a4b'), ('gach-bong', 'Gạch bông', '#2f8f83'), ('gom-xanh', 'Gốm xanh', '#2b4f9e'), ('vuon-la', 'Vườn lá', '#3e7a3a'), ('den-long', 'Đèn lồng', '#d9772b'), ('hoa-dao', 'Hoa đào', '#d1587a'), ('doi-chieu', 'Đồi chiều', '#8a4a6b'), ('vinh-dem', 'Vịnh đêm', '#1d3d5c'), ('dong-muc', 'Đồng mức', '#7d8590'), ('ro-xa', 'Rõ từ xa', '#e8e8e8')])]
 def mp3(x, p): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-map_metadata', '-1', '-c:a', 'libmp3lame', '-b:a', '128k', str(p)], input=x.astype('<f4').tobytes(), check=True)
 if __name__ == "__main__":

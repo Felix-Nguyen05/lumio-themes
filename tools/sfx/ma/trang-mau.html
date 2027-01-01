@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
 <title>Nghe thử bộ tiếng Lumio</title>
-<meta name="claude:search" content="Trang nghe thử các bộ tiếng giao diện (SFX) và 18 đoạn tiếng giới thiệu theme cho màn điều khiển nhà Lumio. Chọn một bộ, bấm 28 ô để nghe chạm, bật, tắt, rèm, khóa, cảnh, chuông cửa, trợ lý; so cùng một tiếng giữa các bộ; bật giả loa nhỏ. Có bảng nguồn và giấy phép CC0. Giao diện là bàn phím ô tiếng đổi màu theo từng bộ, giống sound board.">
+<meta name="claude:search" content="Trang nghe thử các bộ tiếng giao diện (SFX) và 23 đoạn tiếng giới thiệu theme cho màn điều khiển nhà Lumio. Chọn một bộ, bấm 28 ô để nghe chạm, bật, tắt, rèm, khóa, cảnh, chuông cửa, trợ lý; so cùng một tiếng giữa các bộ; bật giả loa nhỏ. Có bảng nguồn và giấy phép CC0. Giao diện là bàn phím ô tiếng đổi màu theo từng bộ, giống sound board.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
 <style>
@@ -61,7 +61,7 @@ a{color:inherit;text-underline-offset:3px}
 </section>
 <section class="band" id="intro">
 <h2>Tiếng giới thiệu theme</h2>
-<p>Mỗi đoạn dài 4,6 giây, phát lúc cài theme. Tên theme hiện ở giây 1,6, đúng nốt chính. Cả 18 đoạn dùng chung hai nốt Rê, Sol của Lumio, mỗi theme một chất liệu.</p>
+<p>Mỗi đoạn dài 4,6 giây, phát lúc cài theme. Tên theme hiện ở giây 1,6, đúng nốt chính. Cả 23 đoạn dùng chung hai nốt Rê, Sol của Lumio, mỗi theme một chất liệu.</p>
 <div id="gt"></div>
 <div><button class="dark" id="allgt">Nghe lần lượt</button></div>
 </section>
@@ -81,21 +81,22 @@ a{color:inherit;text-underline-offset:3px}
 <section class="band" id="end"><div id="two">
 <div><h2>Đổi bộ trên máy</h2><p>Có từ app 1.1.0: Cài đặt, dòng Bộ tiếng, hoặc Kho giao diện, thẻ Tiếng.</p><ul>
 <li>Gỗ ấm nằm sẵn trong máy. Tám bộ khác nằm chung kho với theme, tải về khi chọn.</li>
-<li>Tám bộ dịp lễ và 18 đoạn giới thiệu chưa phát, sẽ đi cùng đợt theme dịp lễ.</li>
+<li>Tám bộ theo dịp, từ Tết tới Sinh nhật, đã có trên kho gói từ 01/01/2027. Năm bộ Tình nhân, Thiếu nhi, Vu Lan, Halloween, Nhà giáo sẽ đi cùng đợt sau.</li>
+<li>Đoạn giới thiệu theme cần app 1.2.0.</li>
 <li>Có nút nghe thử 60 giây trước khi giữ, giống theme.</li>
 <li>Bộ tải về thiếu tiếng nào thì máy dùng tiếng Gỗ ấm cho tiếng đó.</li>
 <li>Tiếng báo động luôn là tiếng có sẵn trong máy, không bộ nào đổi được.</li></ul></div>
 <div><h2>Chưa kiểm</h2><ul>
 <li>Chưa phát trên loa V1s thật. Nút giả loa nhỏ là ước lượng, không phải số đo loa.</li>
 <li>Chưa ai nghe bằng tai: độ to và âm vực mới chỉ được đo trên máy tính.</li>
-<li>Tám bộ dịp lễ và 18 đoạn giới thiệu chưa chạy trên máy thật.</li></ul></div></div>
+<li>Mười ba bộ dịp lễ và 23 đoạn giới thiệu chưa chạy trên máy thật.</li></ul></div></div>
 </section>
 <script>{
 const SETS=/*SETS*/;
 const CUES=/*CUES*/;
 const GT=/*GT*/;
 const $=i=>document.getElementById(i);
-let cur=SETS.find(s=>s.id=='sfx-gio-to'),cue='doorbell',ctx,out,sim,run=0,src;const buf={};
+let cur=SETS.find(s=>s.id=='sfx-tinh-nhan'),cue='doorbell',ctx,out,sim,run=0,src;const buf={};
 const wave=p=>{const n=p.length;return `<svg class="w" viewBox="0 0 ${n} 100" preserveAspectRatio="none" aria-hidden="true"><path d="${p.map((v,i)=>`M${i+.12} ${50-Math.max(v,1.5)/2}h.76v${Math.max(v,1.5)}h-.76z`).join('')}"/></svg>`};
 function audio(){if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();out=ctx.createGain();sim=[];
   const f=(t,q,h,g)=>{const b=ctx.createBiquadFilter();b.type=t;b.frequency.value=h;b.Q.value=q;if(g)b.gain.value=g;return b};
