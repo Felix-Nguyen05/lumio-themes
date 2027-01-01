@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-halloween",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Halloween",
+  "en": "Halloween"
+ },
+ "desc": {
+  "vi": "Thanh gỗ khô, clarinet và cửa cọt kẹt, tinh nghịch mà không đáng sợ.",
+  "en": "Dry wooden bars, clarinet and a creaky door, playful and never scary."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}

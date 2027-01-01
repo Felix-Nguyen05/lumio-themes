@@ -170,7 +170,53 @@ def ro_xa():
     B(1.6, mar('G5', 1.8, 1.6, 8000), .95, 'ĐỈNH: tên theme hiện'); B(1.6, dien('G5', 2.4, 1.7, .3), -.55); B(1.6, dien('G4', 2.4, 1.7, .3), .30); B(1.6, mar('G4', 1.6, 1.4, 6000), .45)
     return B, dict(t60=1.0, wet=-20)
 
-LE = {'tet': tet, 'trung-thu': trung_thu, 'giang-sinh': giang_sinh, 'nam-moi': nam_moi, 'quoc-khanh': quoc_khanh, 'gio-to': gio_to, 'hoa': hoa, 'sinh-nhat': sinh_nhat}
+def tinh_nhan():
+    """hai nhịp tim khẽ, đàn hạc và guitar quấn vào nhau, cello đỡ dưới"""
+    B = Ban(); T = lambda t, g, v=None, i=0: B(t, lp(trong(420, .16, .4, .8, .05, i), 1300), g, v)
+    T(.06, .34, 'nhịp tim thứ nhất'); T(.22, .24, None, 1); T(.82, .34, 'nhịp tim thứ hai', 2); T(.98, .24, None, 3)
+    for i, (t, k) in enumerate(((.46, 'G4'), (.62, 'B4'), (.78, 'E5'), (.94, 'B4'), (1.08, 'A4'))): B(t, harp(k, 1.6, 1.4), .34, 'đàn hạc rải nhẹ' if i == 0 else None)
+    B(.5, ngan('cello', 'G4', 1.15, .7, .3), .10); B(1.27, dan_ghi('D5', 1.3, 1.2), .58, 'nốt Rê dẫn vào')
+    B(1.6, harp('G5', 2.7, 2.4), .85, 'ĐỈNH: hai tiếng đàn gặp nhau, tên theme hiện'); B(1.608, dan_ghi('G5', 2.4, 2.0), .55); B(1.6, dan_ghi('G4', 2.5, 2.1), .5); B(1.61, harp('B4', 2.5, 2.2), .36); B(1.62, harp('D5', 2.5, 2.2), .36)
+    for k, g in (('G4', .20), ('B4', .12)): B(1.58, ngan('cello', k, 2.6, .12, 1.9), g)
+    for i, (t, a, b) in enumerate(((2.28, 'B5', 'G5'), (2.54, 'A5', 'E5'), (2.86, 'B5', 'D5'))): B(t, harp(a, 1.5, 1.3), .15, 'hai bè đi đôi' if i == 0 else None); B(t + .012, dan_ghi(b, 1.5, 1.3), .15)
+    return B, dict(t60=1.8, wet=-14)
+def thieu_nhi():
+    """gió lên, chong chóng quay nhanh dần, xylophone nhảy, huýt sáo đáp"""
+    B = Ban(); B(0, vuot(gio(1.55, 600, 2400, .8, 31, .85), .3, .15), .12, 'gió lên'); B(.10, chong(1.45, 6, 26, 1, .3, .06), .24, 'chong chóng quay nhanh dần')
+    for i, (t, k) in enumerate(((.50, 'G4'), (.64, 'D5'), (.78, 'B4'), (.92, 'E5'), (1.06, 'D5'))): B(t, xylo(k, .7, .5), .36, 'xylophone nhảy bậc' if i == 0 else None)
+    B(1.29, xylo('D5', .9, .7), .62, 'nốt Rê dẫn vào')
+    B(1.6, xylo('G5', 1.5, 1.2), .95, 'ĐỈNH: diều bay, tên theme hiện'); B(1.6, mar('G4', 1.6, 1.4, 5000), .55); B(1.6, xylo('G6', 1.0, .8), .28); B(1.61, mar('B4', 1.5, 1.3, 5000), .36); B(1.62, mar('D5', 1.5, 1.3, 5000), .36)
+    B(1.62, chong(2.1, 26, 5, 2, .02, 1.1), .17, 'chong chóng quay chậm lại'); B(1.7, vuot(gio(1.9, 2000, 700, .8, 32, .25), .2, 1.2), .08)
+    for i, (t, k, d) in enumerate(((2.12, 'B5', .16), (2.31, 'A5', .14), (2.48, 'B5', .14), (2.66, 'D6', .55))): B(t, huyt(k, d, -1.5, .14, i, 0, .02, .2 if d > .3 else .06), .085, 'huýt sáo đáp' if i == 0 else None)
+    return B, dict(t60=1.1, wet=-17)
+def vu_lan():
+    """chuông chùa rất xa, nước khẽ, chuông bát ngân như đèn thả trôi"""
+    B = Ban(); B(.05, chuong_chua(392, 2.6, .8, 1), .20, 'chuông chùa rất xa'); B(.0, vuot(nuoc(1.7, 7, 1), .3, .4), .13, 'nước khẽ')
+    B(.62, chuong_bat('G4', 1.6, .8, 1), .24, 'chuông bát nhỏ'); B(.94, chuong_bat('A4', 1.5, .8, 2), .24); B(1.24, chuong_bat('D5', 1.6, .9, 3), .46, 'nốt Rê dẫn vào')
+    B(1.6, chuong_bat('G5', 2.8, 1.5, 4), .95, 'ĐỈNH: đèn sáng trên nước, tên theme hiện'); B(1.6, chuong_bat('G4', 2.8, 1.5, 5), .55); B(1.6, chuong_bat('D5', 2.6, 1.3, 6), .30)
+    B(1.9, vuot(nuoc(2.2, 5, 2), .2, 1.2), .11, 'nước trôi đi'); B(2.55, chuong_bat('C5', 1.8, .9, 7), .13, 'đèn trôi xa'); B(2.95, chuong_bat('D5', 1.6, .8, 8), .11)
+    return B, dict(t60=2.4, wet=-11)
+def halloween():
+    """cửa gỗ cọt kẹt vui, xylophone gỗ khô rón rén, clarinet tinh nghịch"""
+    B = Ban(); B(.04, cot_ket(.44, 40, 85, 1), .14, 'cửa gỗ cọt kẹt')
+    for i, (t, k) in enumerate(((.54, 'G4'), (.68, 'A#4'), (.82, 'D5'), (.96, 'C#5'), (1.10, 'C5'))): B(t, go_xuong(k, .2, i), .42, 'rón rén từng bước' if i == 0 else None)
+    B(1.30, clar('D5', .20), .42, 'nốt Rê dẫn vào'); B(1.30, go_xuong('D5', .2, 6), .36)
+    B(1.6, go_xuong('G5', .25, 7), .80, 'ĐỈNH: bí ngô sáng, tên theme hiện'); B(1.6, mar('G5', 1.4, 1.1, 6000), .55); B(1.6, mar('G4', 1.5, 1.2, 5000), .6); x = clar('G4', 1.5, .015, 1.0); B(1.6, x * np.exp(-np.arange(len(x)) / SR / .45), .45); B(1.61, mar('A#4', 1.4, 1.1, 5000), .42); B(1.62, mar('D5', 1.4, 1.1, 5000), .38)
+    B(2.16, huyt('D6', .85, -4, .42, 5, -5, .10, .35), .055, 'gió huýt trêu')
+    for i, (t, k) in enumerate(((3.02, 'D5'), (3.14, 'G4'))): B(t, go_xuong(k, .2, 10 + i), .24, 'hai bước chạy trốn' if i == 0 else None)
+    return B, dict(t60=1.2, wet=-16)
+def nha_giao():
+    """lật trang sách, bút chì viết vài nét, dương cầm sáng lên, giấy xòe ra"""
+    B = Ban(); B(.05, giay(.36, 1), .34, 'lật trang sách'); B(.50, chi(.50, 4, 1), .23, 'bút chì viết')
+    for i, (t, k) in enumerate(((.56, 'G4'), (.74, 'B4'), (.92, 'D5'), (1.08, 'A4'))): B(t, duong_cam(k, 1.4, 1.2, 4200), .32, 'dương cầm vào' if i == 0 else None)
+    B(1.27, duong_cam('D5', 1.3, 1.2), .56, 'nốt Rê dẫn vào')
+    for i, (k, g) in enumerate((('G5', .95), ('G4', .55), ('B4', .42), ('D5', .42), ('G6', .12))): B(1.6 + .007 * i, duong_cam(k, 2.8, 2.4, 6000), g, 'ĐỈNH: hạc giấy bay ra, tên theme hiện' if i == 0 else None)
+    for i, t in enumerate((1.78, 1.98, 2.17, 2.35, 2.52)): B(t, giay(.17, 3 + i, i % 2 == 0), .17 - .02 * i, 'cánh giấy vỗ xa dần' if i == 0 else None)
+    for i, (t, k) in enumerate(((2.34, 'B5'), (2.56, 'A5'), (2.88, 'D5'))): B(t, duong_cam(k, 1.5, 1.3, 5000), .17, 'câu đáp nhỏ' if i == 0 else None)
+    return B, dict(t60=1.5, wet=-16)
+
+LE = {'tet': tet, 'trung-thu': trung_thu, 'giang-sinh': giang_sinh, 'nam-moi': nam_moi, 'quoc-khanh': quoc_khanh, 'gio-to': gio_to, 'hoa': hoa, 'sinh-nhat': sinh_nhat,
+      'tinh-nhan': tinh_nhan, 'thieu-nhi': thieu_nhi, 'vu-lan': vu_lan, 'halloween': halloween, 'nha-giao': nha_giao}
 THEME = {'ngay-dem': ngay_dem, 'gach-bong': gach_bong, 'gom-xanh': gom_xanh, 'vuon-la': vuon_la, 'den-long': den_long, 'hoa-dao': hoa_dao, 'doi-chieu': doi_chieu, 'vinh-dem': vinh_dem, 'dong-muc': dong_muc, 'ro-xa': ro_xa}
 DS = {**LE, **THEME}
 

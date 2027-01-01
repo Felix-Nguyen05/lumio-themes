@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-tinh-nhan",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Tình nhân",
+  "en": "Valentine"
+ },
+ "desc": {
+  "vi": "Guitar dây nylon và đàn hạc đi đôi, ấm và mềm.",
+  "en": "Nylon guitar and harp played as a pair, warm and soft."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}

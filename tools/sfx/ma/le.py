@@ -154,5 +154,93 @@ def bo_sinh_nhat():
     b = put(put(put(buf(1.08), 0, hn('D6', .4, .35, 41), .7), .08, hn('B5', .4, .35, 42), .7), .16, hn('E6', .9, .85, 43), 1); o['notify'] = room(b, -16, .28)
     b = put(put(buf(2.45), 0, hn('D6', 1.0, .9, 44), .9), .14, hn('G6', .9, .8, 45), .45); put(b, .46, hn('B5', 1.2, 1.1, 46), .95); put(b, .46, hn('G5', 1.4, 1.3, 47), .5); put(b, .92, hn('G5', 1.45, 1.4, 48), 1.0); o['doorbell'] = room(put(b, 0, bat(760, 49), .25), -15, .38)
     return them(o, lambda k, d, t: hn(k, d, t, 50), lambda k: put(decay(hn(k, .2, .25, 51), .11), 0, bat(420, 52), .4), (1200, 3400, .6), -18)
+# ---- năm dịp thêm
+def bo_tinh_nhan():
+    """guitar dây nylon và đàn hạc, luôn đi đôi"""
+    o = O(); gt = dan_ghi; hp_ = harp; doi = lambda k, d, t: put(hp_(k, d, t), 0, gt(k, d, t * .8), .6)                              # hai đàn cùng một nốt
+    dt = lambda g=1.0, i=0: g * lp(trong(430, .14, .35, .8, .08, 40 + i), 1500)                                                 # nhịp tim
+    o['tap'] = put(put(buf(.12), 0, gt('D5', .115, .12), 1), 0, dt(.3), 1); o['slider_tick'] = put(buf(.05), 0, hp_('A5', .045, .06), 1)
+    for ten, a, c in (('toggle_on', 'D5', 'A5'), ('toggle_off', 'A5', 'D5')): b = put(buf(.68), 0, gt(a, .3, .3), .75); put(b, .095, hp_(c, .55, .5), 1); o[ten] = room(b, -18, .22)
+    b = put(buf(.88), 0, sweep_noise(.66, 600, 1500, .8, 81, .45), .12)
+    for i, (k, c) in enumerate((('G4', 'B4'), ('A4', 'D5'), ('B4', 'E5'), ('D5', 'G5'))): put(b, .02 + .13 * i, hp_(k, .45, .4), .5 + .06 * i); put(b, .075 + .13 * i, gt(c, .4, .35), .4 + .05 * i)
+    o['curtain'] = room(b, -17, .22)
+    b = put(put(buf(.55), 0, wood(600, .14, .0007, 34), .7), .12, wood(430, .2, .0008, 35), 1); o['lock'] = room(put(put(b, .12, hp_('G4', .4, .32), .7), .12, dt(.5, 2), 1), -20)                       # gõ nhẹ thùng đàn rồi khép
+    b = put(put(buf(.78), 0, dt(.7, 3), 1), .10, gt('B4', .35, .3), .6); o['unlock'] = room(put(b, .19, doi('G5', .55, .5), 1), -18, .2)
+    b = buf(1.18)
+    for i, k in enumerate(('G4', 'B4', 'D5', 'A5')): put(b, i * .08, doi(k, .85, .8), .66 + .08 * i)
+    o['scene'] = room(put(b, .30, hp_('D6', .8, .7), .28), -15, .3)
+    b = put(put(buf(1.08), 0, gt('D5', .5, .45), .75), .13, doi('G5', .92, .9), 1); o['success'] = room(put(b, .14, hp_('B5', .8, .7), .32), -16, .28)
+    b = put(put(buf(.48), 0, decay(gt('C5', .2, .3), .12), 1), .13, decay(gt('B4', .28, .35), .16), 1.05); put(b, 0, dt(.3, 4), 1); o['error'] = put(b, .13, dt(.3, 5), 1)
+    b = put(put(buf(1.08), 0, hp_('A5', .9, .7), .8), .12, hp_('D6', .9, .8), 1); o['notify'] = room(put(b, .125, gt('F#5', .8, .7), .5), -15, .3)
+    b = put(buf(2.45), 0, doi('A5', 1.3, 1.2), 1); put(b, .012, gt('D5', 1.2, 1.1), .5); put(b, .54, doi('D5', 1.8, 1.6), 1.05); o['doorbell'] = room(put(b, .552, hp_('F#5', 1.6, 1.4), .45), -14, .42)
+    return them(o, lambda k, d, t: doi(k, d, t) if t > .32 else gt(k, d, t * 1.1), lambda k: put(decay(gt(k, .2, .3), .12), 0, dt(.5, 6), 1), (650, 1600, .8), -17)
+def bo_thieu_nhi():
+    """xylophone, huýt sáo, chong chóng"""
+    o = O(); hs = lambda k, d, i=0, l=-1.5: .55 * huyt(k, d, l, .10, i, 0, .012, min(.12, d * .4)); xl = xylo
+    o['tap'] = put(buf(.12), 0, xl('E6', .115, .11), 1); o['slider_tick'] = put(buf(.05), 0, xl('C7', .045, .05), 1)
+    o['toggle_on'] = room(put(put(buf(.62), 0, xl('G5', .3, .25), .7), .085, xl('D6', .5, .42), 1), -19, .2); o['toggle_off'] = room(put(put(buf(.62), 0, xl('D6', .3, .25), .7), .085, xl('G5', .5, .42), 1), -19, .2)
+    b = put(buf(.88), 0, chong(.80, 9, 30, 11, .02, .2), .55); o['curtain'] = room(put(put(b, 0, sweep_noise(.66, 700, 2200, .7, 82, .5), .25), .02, xl('G5', .3, .2), .25), -19, .2)          # chong chóng quay
+    b = put(put(buf(.5), 0, xl('D5', .18, .12), .8), .09, xl('G4', .36, .25), 1); o['lock'] = room(put(b, .09, wood(460, .16, .0007, 29), .6), -20)
+    b = put(put(buf(.75), 0, wood(700, .12, .0005, 30), .5), .07, xl('G4', .3, .2), .6); o['unlock'] = room(put(put(b, .16, xl('D5', .3, .25), .7), .25, xl('B5', .45, .4), 1), -18, .2)
+    b = buf(1.18)
+    for i, (t, k) in enumerate(((0, 'G5'), (.08, 'B5'), (.16, 'A5'), (.24, 'D6'))): put(b, t, xl(k, .7, .55), .66 + .08 * i)
+    put(b, .24, chong(.75, 30, 9, 12, .01, .4), .18); o['scene'] = room(put(b, .40, hs('G6', .45, 1, -3), .22), -16, .28)
+    b = put(put(buf(1.08), 0, xl('D5', .5, .4), .75), .115, xl('G5', .9, .8), 1); o['success'] = room(put(put(b, .115, xl('G6', .6, .4), .28), .24, hs('D6', .30, 2), .25), -17, .26)
+    b = put(put(buf(.45), 0, decay(xl('C5', .2, .2), .11), 1), .13, decay(xl('B4', .26, .25), .15), 1.05); put(b, 0, wood(560, .1, .0008, 31), .5); o['error'] = put(b, .13, wood(520, .12, .0008, 32), .5)
+    b = put(put(buf(1.08), 0, hs('G5', .11, 3, -2), .8), .12, hs('D6', .42, 4, -2), 1); o['notify'] = room(put(put(b, 0, xl('G5', .3, .25), .35), .12, xl('D6', .7, .6), .5), -16, .28)                 # huýt gọi "ê ơi"
+    b = buf(2.45)
+    for i, (t, k, d) in enumerate(((0, 'B5', 1.0), (.17, 'D6', .9), (.34, 'B5', 1.0), (.62, 'G5', 1.5))): put(b, t, xl(k, d, d * .8), (1, .8, .85, 1.05)[i])
+    put(b, .62, mar('G4', 1.5, 1.2, 5000), .5); o['doorbell'] = room(put(b, .62, mar('D5', 1.4, 1.1, 5000), .4), -15, .38)
+    return them(o, lambda k, d, t: xl(k, d, t) if t <= .32 else put(xl(k, d, t), 0, mar(k, d, t, 6000), .5), lambda k: put(decay(xl(k, .2, .2), .11), 0, wood(540, .1, .0008, 33), .5), (800, 2400, .7), -18)
+def bo_vu_lan():
+    """chuông bát, giọt nước, mõ rất nhẹ"""
+    o = O(); cb = chuong_bat; gn = lambda f=800, g=1.0: g * giot(f)
+    o['tap'] = put(put(buf(.12), 0, gn(820)[:N(.115)], 1), 0, click(.02, 500, 1900, .004, 83), .12); o['slider_tick'] = put(buf(.05), 0, gn(1500)[:N(.045)], 1)
+    for ten, a, c in (('toggle_on', 'G4', 'D5'), ('toggle_off', 'D5', 'G4')): b = put(buf(.69), 0, cb(a, .5, .35, 11), .6); o[ten] = room(put(put(b, .11, cb(c, .57, .55, 12), 1), .11, gn(900 if ten == 'toggle_on' else 640), .25), -16, .25)
+    b = put(buf(.88), 0, vuot(nuoc(.80, 26, 13), .01, .25), .85); o['curtain'] = room(put(put(b, 0, sweep_noise(.66, 450, 1100, .9, 84, .5), .30), 0, gn(700), .4), -16, .25)                                  # khua nước
+    b = put(put(buf(.55), 0, mo(520, .14, 7), .55), .12, cb('G4', .42, .35, 14), 1); o['lock'] = room(put(b, .12, mo(440, .18, 8), .6), -19)
+    b = put(put(buf(.78), 0, mo(520, .14, 9), .45), .10, gn(760), .6); o['unlock'] = room(put(b, .20, cb('A5', .57, .55, 15), 1), -17, .22)
+    b = buf(1.18)
+    for i, (t, k) in enumerate(((0, 'G4'), (.13, 'C5'), (.26, 'G5'))): put(b, t, cb(k, .9, .85, 16 + i), .62 + .13 * i)
+    o['scene'] = room(put(b, .40, vuot(nuoc(.6, 9, 14), .05, .3), .25), -13, .32)
+    b = put(put(buf(1.0), 0, cb('D5', .6, .5, 19), .7), .15, cb('G5', .85, .9, 20), 1); o['success'] = room(put(b, .15, gn(1050), .18), -15, .08)
+    b = put(put(buf(.5), 0, decay(cb('C5', .2, .5, 21), .13), 1), .15, decay(cb('B4', .30, .5, 22), .18), 1.05); put(b, 0, mo(480, .12, 10), .5); o['error'] = put(b, .15, mo(450, .14, 11), .5)
+    b = put(buf(1.08), 0, cb('D6', 1.0, 1.0, 23), 1); o['notify'] = room(put(put(b, .0, cb('D5', 1.0, .9, 24), .5), .22, gn(980), .22), -13, .32)
+    b = put(buf(2.45), 0, cb('G5', 1.7, 1.5, 25), 1); put(b, 0, cb('G4', 1.5, 1.4, 26), .5); put(b, .70, cb('D5', 1.7, 1.6, 27), 1.1); o['doorbell'] = room(put(b, .70, cb('A4', 1.6, 1.4, 28), .35), -12, .48)
+    return them(o, lambda k, d, t: cb(k, d, t, 29), lambda k: put(decay(cb(k, .2, .5, 30), .13), 0, mo(470, .12, 12), .5), (450, 1200, .9), -15, {'E5': 'F5', 'B5': 'A5', 'E6': 'F6'})
+def bo_halloween():
+    """thanh gỗ khô, clarinet, cửa cọt kẹt kiểu hoạt hình"""
+    o = O(); xg = go_xuong; cl = clar
+    o['tap'] = put(buf(.12), 0, xg('F6', .115, 1), 1); o['slider_tick'] = put(buf(.05), 0, xg('A#6', .045, 2), 1)
+    for ten, a, c in (('toggle_on', 'D5', 'A#5'), ('toggle_off', 'A#5', 'D5')): b = put(put(buf(.60), 0, xg(a, .2, 3), .75), .02, cl(a, .10), .25); o[ten] = room(put(put(b, .10, xg(c, .25, 4), .8), .10, cl(c, .26), .75), -19, .2)
+    b = put(buf(.88), 0, cot_ket(.72, 34, 90, 12), .85); o['curtain'] = room(put(b, 0, sweep_noise(.66, 600, 1500, .8, 85, .5), .15), -20, .2)
+    b = put(put(buf(.52), 0, xg('A#4', .18, 5), .8), .10, xg('G4', .3, 6), 1); o['lock'] = room(put(b, .10, mar('G4', .36, .28), .6), -20)
+    b = put(buf(.78), 0, cot_ket(.17, 60, 120, 13), .5); put(b, .16, xg('D5', .2, 7), .7); o['unlock'] = room(put(put(b, .25, xg('G5', .3, 8), .9), .25, mar('G5', .48, .4), .7), -18, .2)
+    b = buf(1.18)
+    for i, (t, k) in enumerate(((0, 'G4'), (.09, 'A#4'), (.18, 'D5'), (.27, 'G5'))): put(b, t, xg(k, .25, 9 + i), .6 + .08 * i); put(b, t, mar(k, .7, .55), .35)
+    o['scene'] = room(put(put(b, .27, cl('D5', .55), .35), .34, huyt('D6', .6, -3, .35, 6, -4, .06, .3), .10), -16, .28)
+    b = put(put(put(buf(1.08), 0, xg('D5', .22, 14), .75), 0, cl('D5', .10), .4), .13, mar('G5', .85, .75), .9); o['success'] = room(put(put(b, .13, xg('G5', .25, 15), .6), .13, cl('A#4', .5), .35), -17, .26)
+    b = put(put(buf(.5), 0, cl('C5', .10), .9), .14, cl('B4', .24) * np.linspace(1, .5, N(.24)), 1); put(b, 0, xg('C5', .15, 16), .6); o['error'] = put(b, .14, xg('B4', .2, 17), .6)
+    b = put(put(put(buf(1.08), 0, xg('D6', .2, 18), .7), .09, xg('C#6', .2, 19), .7), .18, xg('D6', .25, 20), .9); o['notify'] = room(put(put(b, .18, mar('D6', .75, .6, 7000), .7), .18, cl('A#4', .45), .25), -16, .28)
+    b = buf(2.45); put(b, 0, mar('G5', 1.2, 1.1, 6000), .9); put(b, 0, xg('G5', .25, 21), .5); put(b, 0, cl('G4', .40), .4); put(b, .50, mar('C#5', 1.2, 1.0, 6000), .85); put(b, .50, xg('C#5', .25, 22), .5); put(b, .95, mar('D5', 1.4, 1.2, 6000), 1); put(b, .95, cl('A#4', .8), .4)
+    o['doorbell'] = room(put(b, .95, mar('G4', 1.4, 1.2, 5000), .5), -15, .38)
+    return them(o, lambda k, d, t: put(mar(k, d, t, 6000), 0, xg(k, .2, 23), .5) if t > .32 else xg(k, d, 24), lambda k: put(cl(k, .12), 0, xg(k, .16, 25), .6), (600, 1700, .8), -18, {'E5': 'D#5', 'B5': 'A#5', 'E6': 'D#6'})
+def bo_nha_giao():
+    """dương cầm, lật giấy, bút chì"""
+    o = O(); dc = duong_cam; but = lambda f=950, i=0: put(wood(f, .09, .0003, 60 + i), 0, click(.01, 2500, 8000, .0015, 300 + i), .35)           # đầu bút chì gõ bàn
+    o['tap'] = put(buf(.12), 0, but(950, 1), 1); o['slider_tick'] = put(buf(.05), 0, chi(.045, 1, 2), 1)
+    for ten, a, c in (('toggle_on', 'G5', 'D6'), ('toggle_off', 'D6', 'G5')): b = put(put(buf(.65), 0, but(1050, 3), .35), 0, dc(a, .3, .25), .7); o[ten] = room(put(b, .09, dc(c, .55, .48), 1), -19, .2)
+    b = put(put(buf(.88), 0, giay(.42, 14), 1), .36, giay(.44, 15, False), .9); o['curtain'] = room(put(b, 0, click(.03, 900, 3500, .006, 303), .3), -21, .2)                                                # lật hai trang
+    b = put(put(buf(.55), 0, giay(.16, 16), .45), .13, wood(480, .2, .0008, 64), .9); o['lock'] = room(put(put(b, .13, click(.04, 400, 1800, .009, 304), .5), .13, dc('G4', .36, .3, 3500), .5), -20)                       # gấp sách
+    b = put(buf(.78), 0, giay(.20, 17), .55); put(b, 0, but(900, 5), .35); put(b, .14, dc('D5', .4, .3), .6); o['unlock'] = room(put(b, .23, dc('G5', .52, .48), 1), -18, .2)
+    b = put(buf(1.18), 0, giay(.24, 18), .22)
+    for i, k in enumerate(('G4', 'D5', 'A5', 'B5')): put(b, i * .085, dc(k, .85, .8), .66 + .08 * i)
+    o['scene'] = room(b, -16, .28)
+    b = put(put(buf(1.08), 0, dc('D5', .5, .45), .75), .125, dc('G5', .92, .9, 6000), 1); o['success'] = room(put(put(b, .13, dc('B4', .8, .7), .35), .30, chi(.20, 1, 6), .10), -17, .26)                                 # một dấu đúng bằng bút chì
+    b = put(put(buf(.48), 0, decay(dc('C5', .2, .3, 3000), .12), 1), .13, decay(dc('B4', .28, .35, 3000), .16), 1.05); put(b, 0, but(620, 7), .6); o['error'] = put(b, .13, but(580, 8), .6)
+    b = put(put(buf(1.08), 0, dc('D6', .95, .8, 6500), 1), .0, dc('D5', .9, .7), .5); o['notify'] = room(put(b, .13, dc('A5', .8, .7, 6000), .55), -16, .28)
+    b = put(buf(2.45), 0, dc('D6', 1.3, 1.1, 6500), .9); put(b, 0, dc('B5', 1.3, 1.1), .6); put(b, .30, dc('A5', 1.2, 1.0), .7); put(b, .60, dc('G5', 1.7, 1.5), 1.05); o['doorbell'] = room(put(b, .60, dc('D5', 1.6, 1.4), .55), -15, .4)
+    return them(o, lambda k, d, t: dc(k, d, t), lambda k: put(decay(dc(k, .2, .3, 3000), .12), 0, but(600, 9), .6), (1300, 3600, .9), -18)
 BO_LE = [('sfx-tet', 'Tết', 'Lunar New Year', bo_tet, 'le'), ('sfx-trung-thu', 'Trung thu', 'Mid-Autumn', bo_trung_thu, 'le'), ('sfx-giang-sinh', 'Giáng sinh', 'Christmas', bo_giang_sinh, 'le'), ('sfx-nam-moi', 'Năm mới', 'New Year', bo_nam_moi, 'le'),
-         ('sfx-gio-to', 'Giỗ Tổ', 'Hùng Kings’ Day', bo_gio_to, 'le'), ('sfx-quoc-khanh', 'Quốc khánh', 'National Day', bo_quoc_khanh, 'le'), ('sfx-hoa', 'Ngày hoa', 'Flowers', bo_hoa, 'le'), ('sfx-sinh-nhat', 'Sinh nhật', 'Birthday', bo_sinh_nhat, 'le')]
+         ('sfx-gio-to', 'Giỗ Tổ', 'Hùng Kings’ Day', bo_gio_to, 'le'), ('sfx-quoc-khanh', 'Quốc khánh', 'National Day', bo_quoc_khanh, 'le'), ('sfx-hoa', 'Ngày hoa', 'Flowers', bo_hoa, 'le'), ('sfx-sinh-nhat', 'Sinh nhật', 'Birthday', bo_sinh_nhat, 'le'),
+         ('sfx-tinh-nhan', 'Tình nhân', 'Valentine', bo_tinh_nhan, 'le'), ('sfx-thieu-nhi', 'Thiếu nhi', 'Children’s Day', bo_thieu_nhi, 'le'), ('sfx-vu-lan', 'Vu Lan', 'Vu Lan', bo_vu_lan, 'le'), ('sfx-halloween', 'Halloween', 'Halloween', bo_halloween, 'le'), ('sfx-nha-giao', 'Nhà giáo', 'Teachers’ Day', bo_nha_giao, 'le')]

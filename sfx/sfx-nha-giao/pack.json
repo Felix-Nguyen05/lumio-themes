@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "sfx-nha-giao",
+ "type": "sfx",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Nhà giáo",
+  "en": "Teachers’ Day"
+ },
+ "desc": {
+  "vi": "Dương cầm, tiếng lật giấy và bút chì.",
+  "en": "Piano, turning pages and pencil."
+ },
+ "author": "Lumio",
+ "license": "CC0-1.0",
+ "files": {}
+}
