@@ -3,7 +3,8 @@
   "theme": "theme-giang-sinh",
   "scene": "scene-giang-sinh",
   "sfx": "sfx-giang-sinh",
-  "tiles": "tiles-giang-sinh"
+  "tiles": "tiles-giang-sinh",
+  "icons": "icons-khoi"
  },
  "days": [
   {

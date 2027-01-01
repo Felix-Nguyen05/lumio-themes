@@ -178,3 +178,84 @@ def day_co(dau, cuoi, vong, so, k):
         dinh = (a[0] + b[0]) / 2 - dy * .25, (a[1] + b[1]) / 2 + k + dx * .1
         co[i % 2] += f"M{n(a[0])} {n(a[1])}L{n(b[0])} {n(b[1])}L{n(dinh[0])} {n(dinh[1])}Z"
     return (day, *co)
+
+
+def trai_tim(x, y, r, goc=0):
+    """Trái tim, tâm x, y."""
+    return cho([("M", 0, r * .92), ("C", -r * .22, r * .62, -r, r * .2, -r, -r * .32), ("C", -r, -r * .74, -r * .7, -r * .92, -r * .48, -r * .92), ("C", -r * .24, -r * .92, -r * .06, -r * .76, 0, -r * .54),
+                ("C", r * .06, -r * .76, r * .24, -r * .92, r * .48, -r * .92), ("C", r * .7, -r * .92, r, -r * .74, r, -r * .32), ("C", r, r * .2, r * .22, r * .62, 0, r * .92), ("Z",)], x, y, goc)
+
+
+def chong_chong(x, y, r, goc=0):
+    """Chong chóng bốn cánh gập: cánh lẻ, cánh chẵn, nếp gập."""
+    canh, nep = ["", ""], ""
+    for i in range(4):
+        g = goc + 90 * i
+        canh[i % 2] += cho([("M", 0, 0), ("L", r, -r * .08), ("C", r * .98, r * .3, r * .8, r * .62, r * .5, r * .74), ("Z",)], x, y, g)
+        nep += cho([("M", r * .5, r * .74), ("C", r * .46, r * .44, r * .3, r * .14, 0, 0)], x, y, g)
+    return (*canh, nep)
+
+
+def dieu_giay(x, y, r, goc=0):
+    """Diều thoi: thân, khung và đuôi, nơ trên đuôi."""
+    than = cho([("M", 0, -r), ("L", r * .72, -r * .2), ("L", 0, r * 1.1), ("L", -r * .72, -r * .2), ("Z",)], x, y, goc)
+    day = cho([("M", 0, -r), ("L", 0, r * 1.1), ("M", -r * .72, -r * .2), ("L", r * .72, -r * .2), ("M", 0, r * 1.1), ("C", r * .5, r * 1.6, -r * .5, r * 2, 0, r * 2.5), ("C", r * .3, r * 2.8, r * .1, r * 3, -r * .1, r * 3.2)], x, y, goc)
+    no = "".join(cho([("M", cx * r, cy * r), ("L", (cx - .24) * r, (cy - .15) * r), ("L", (cx - .24) * r, (cy + .15) * r), ("L", (cx + .24) * r, (cy - .15) * r), ("L", (cx + .24) * r, (cy + .15) * r), ("Z",)], x, y, goc)
+                 for cx, cy in ((.12, 1.5), (-.1, 1.95), (.02, 2.5), (.16, 2.9)))
+    return than, day, no
+
+
+def gon_nuoc(hang):
+    """Gợn nước: mỗi hàng (x, y, dài) là một nét lượn."""
+    return "".join(f"M{n(x)} {n(y)}C{n(x + d * .25)} {n(y - 3.4)} {n(x + d * .3)} {n(y - 3.4)} {n(x + d * .5)} {n(y)}C{n(x + d * .7)} {n(y + 3.4)} {n(x + d * .75)} {n(y + 3.4)} {n(x + d)} {n(y)}" for x, y, d in hang)
+
+
+def bi_ngo(x, y, r):
+    """Bí ngô khoét mặt cười: thân, múi, cuống, mắt mũi miệng."""
+    than = cho([("M", 0, -r * .7), ("C", r * .5, -r * .98, r * 1.16, -r * .66, r * 1.12, r * .04), ("C", r * 1.1, r * .68, r * .6, r * .86, 0, r * .76), ("C", -r * .6, r * .86, -r * 1.1, r * .68, -r * 1.12, r * .04),
+                ("C", -r * 1.16, -r * .66, -r * .5, -r * .98, 0, -r * .7), ("Z",)], x, y)
+    mui = cho([("M", -r * .34, -r * .78), ("C", -r * .7, -r * .4, -r * .7, r * .5, -r * .34, r * .8), ("M", r * .34, -r * .78), ("C", r * .7, -r * .4, r * .7, r * .5, r * .34, r * .8)], x, y)
+    cuong = cho([("M", -r * .1, -r * .7), ("C", -r * .08, -r * .94, 0, -r * 1.06, r * .18, -r * 1.16), ("L", r * .3, -r * 1.02), ("C", r * .16, -r * .94, r * .12, -r * .84, r * .12, -r * .7), ("Z",)], x, y)
+    mat = "".join(cho([("M", s * r * .18, -r * .14), ("L", s * r * .58, -r * .14), ("L", s * r * .38, -r * .46), ("Z",)], x, y) for s in (-1, 1)) \
+        + cho([("M", -r * .64, r * .14), ("L", -r * .4, r * .22), ("L", -r * .3, r * .36), ("L", -r * .18, r * .25), ("L", r * .18, r * .25), ("L", r * .3, r * .36), ("L", r * .4, r * .22), ("L", r * .64, r * .14),
+               ("C", r * .46, r * .58, r * .2, r * .64, 0, r * .64), ("C", -r * .2, r * .64, -r * .46, r * .58, -r * .64, r * .14), ("Z",)], x, y)
+    return than, mui, cuong, mat
+
+
+def con_doi(x, y, r, goc=0):
+    nua = [(0, -.3), (.12, -.52), (.2, -.28)], [(.44, -.5), (.8, -.46), (1.1, -.06)], [(.86, -.12), (.74, .0), (.7, .16)], [(.56, .02), (.42, .04), (.34, .2)], [(.24, .1), (.1, .16), (0, .38)]
+    p = [("M", 0, -.3)] + [("C", *(v for o in ba for v in o)) for ba in nua]
+    trai = []
+    for i, ba in enumerate(reversed(nua)):
+        dau = nua[3 - i][2] if i < 4 else (0, -.3)
+        trai.append(("C", -ba[1][0], ba[1][1], -ba[0][0], ba[0][1], -dau[0], dau[1]))
+    return cho(p + trai + [("Z",)], x, y, goc, r)
+
+
+def mang_nhen(so=4, vong=4, r=92):
+    """Mạng nhện ở góc trên bên phải."""
+    o = lambda k, g: (50 + k * cos(g * pi / 180), -50 + k * sin(g * pi / 180))
+    goc = [90 + 90 * i / so for i in range(so + 1)]
+    out = "".join(f"M50 -50L{n(o(r, g)[0])} {n(o(r, g)[1])}" for g in goc[1:-1])
+    for v in range(1, vong + 1):
+        k = r * (.16 + .2 * v)
+        for a, b in zip(goc, goc[1:]):
+            (x0, y0), (x1, y1), (xm, ym) = o(k, a), o(k, b), o(k * .8, (a + b) / 2)
+            out += f"M{n(x0)} {n(y0)}C{n((x0 + 2 * xm) / 3)} {n((y0 + 2 * ym) / 3)} {n((x1 + 2 * xm) / 3)} {n((y1 + 2 * ym) / 3)} {n(x1)} {n(y1)}"
+    return out
+
+
+def sach_mo(x, y, k):
+    """Sách mở: bìa, trang giấy, dòng chữ."""
+    bia = cho([("M", 0, .34), ("C", -.3, .14, -.8, .14, -1.1, .3), ("L", -1.1, -.34), ("L", -1, -.34), ("M", 0, .34), ("C", .3, .14, .8, .14, 1.1, .3), ("L", 1.1, -.34), ("L", 1, -.34)], x, y, 0, k)
+    trang = "".join(cho([("M", 0, .24), ("C", s * .28, .02, s * .7, .0, s, .14), ("L", s, -.5), ("C", s * .7, -.64, s * .28, -.62, 0, -.4), ("Z",)], x, y, 0, k) for s in (-1, 1))
+    dong = "".join(cho([("M", s * .16, -.3 + .15 * i), ("C", s * .36, -.44 + .15 * i, s * (.6 if i < 2 else .46), -.45 + .15 * i, s * (.84 if i < 2 else .62), -(.36 if i < 2 else .44) + .15 * i)], x, y, 0, k) for s in (-1, 1) for i in range(3))
+    return bia, trang, dong
+
+
+def hac_giay(x, y, k, goc=0, lat=1):
+    """Hạc giấy gấp: mặt sáng, mặt tối, nếp gấp."""
+    d = lambda *ds: [("M", ds[0][0] * lat, ds[0][1])] + [("L", a * lat, b) for a, b in ds[1:]] + [("Z",)]
+    dau, mo, gay, a, b, bung, duoi, ct, cp, lung = (1.18, -.64), (1.46, -.48), (.98, -.48), (.42, .02), (-.42, .02), (0, .4), (-1.16, -.7), (.5, -1.12), (-.46, -1.18), (0, -.14)
+    f = lambda *ds: cho(d(*ds), x, y, goc, k)
+    return f(ct, a, lung) + f(dau, a, (.24, .2)) + f(dau, mo, gay) + f(duoi, b, (-.24, .2)), f(cp, lung, b) + f(a, b, bung), f(ct, a, lung) + f(cp, lung, b) + f(a, b, bung) + f(dau, a, (.24, .2)) + f(duoi, b, (-.24, .2))

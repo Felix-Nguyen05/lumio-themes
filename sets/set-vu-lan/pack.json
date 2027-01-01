@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "set-vu-lan",
+ "type": "set",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 27010105,
+ "name": {
+  "vi": "Bộ Vu Lan",
+  "en": "Vu Lan set"
+ },
+ "desc": {
+  "vi": "Trọn bộ Vu Lan: màu, hình nền, thẻ, biểu tượng, tiếng, màn chờ và đoạn giới thiệu.",
+  "en": "The whole Vu Lan set: colours, wallpaper, cards, icons, sounds, standby screen and intro."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

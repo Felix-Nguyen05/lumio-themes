@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-halloween",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 0,
+ "name": {
+  "vi": "Halloween",
+  "en": "Halloween"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Halloween.",
+  "en": "The intro of the Halloween theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-tinh-nhan",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 27010105,
+  "name": {
+    "vi": "Tình nhân",
+    "en": "Valentine"
+  },
+  "desc": {
+    "vi": "Tim giấy ở góc, đồ vật đỏ rượu và kem hồng.",
+    "en": "Paper hearts in the corner, things in wine red and blush."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

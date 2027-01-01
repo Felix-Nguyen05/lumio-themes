@@ -1,0 +1,18 @@
+{
+ "parts": {
+  "theme": "theme-halloween",
+  "scene": "scene-halloween",
+  "sfx": "sfx-halloween",
+  "tiles": "tiles-halloween",
+  "icons": "icons-khoi"
+ },
+ "days": [
+  {
+   "calendar": "solar",
+   "month": 10,
+   "day": 31,
+   "before": 3,
+   "after": 0
+  }
+ ]
+}

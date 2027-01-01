@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-thieu-nhi",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 27010105,
+  "name": {
+    "vi": "Thiếu nhi",
+    "en": "Children's Day"
+  },
+  "desc": {
+    "vi": "Viền đứt, diều và chong chóng ở góc, đồ vật màu tươi như đồ chơi.",
+    "en": "A dashed edge, a kite and a pinwheel in the corner, things bright as toys."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

@@ -81,6 +81,47 @@ canh('sinh-nhat', 'Sinh nhật', 'Birthday', (870, 340), T, ('#FFF4EC', '#DCC3E6
     bay('giay-vang', 9, (.4, .8), (14000, 24000), (-40, 50), 3, spin=1.6), bay('giay-xanh', 7, (.4, .8), (14000, 24000), (-40, 50), 5, spin=1.6)], mo='#1E1030', wide=440,
     vao={6: [300, 1500, 0, 420, 1, 6], 7: [550, 1500, 0, 420, 1, -6], 8: [800, 1500, 0, 420, 1, 6]},
     md=('Bánh kem ba tầng, nến cháy và bóng bay.', 'A three-tier cake, candles and balloons.'))
+canh('tinh-nhan', 'Tình nhân', 'Valentine', (870, 330), T, ('#FFF0EC', '#EFC0BE', '#FFB49C'), [
+    den((870, 300), 330, '#FFD9C0', (0, .20, 7000, 0)),
+    S('tim-do', (606, -54), (75, 0), scale=.86, sway=[2.4, 5600, 0]),
+    S('tim-hong', (1146, -40), (75, 0), scale=.92, sway=[2.2, 6100, .35]),
+    S('tim-do', (1232, -92), (75, 0), scale=.74, sway=[2.8, 5000, .7]),
+    bay('tim-giay', 9, (.3, .62), (16000, 27000), (-120, 40), 41), bay('canh-hong', 7, (.18, .4), (15000, 26000), (-150, 44), 42)], mo='#260A15', wide=430,
+    vao={1: [250, 1200, 0, -320, 1, 8], 2: [550, 1200, 0, -320, 1, -8], 3: [800, 1200, 0, -320, 1, 8]},
+    md=('Hai thiên nga giấy trong trái tim nhiều lớp, tim treo đung đưa, hoa giấy ở góc.', 'Two paper swans inside a layered heart, hanging hearts swaying, paper flowers in the corner.'))
+canh('thieu-nhi', 'Thiếu nhi', "Children's Day", (860, 330), T, ('#F4FCF8', '#BFDEDD', '#FFD27A'), [
+    den((944, 246), 210, '#FFE9A8', (0, .26, 8000, 0)),
+    S('chong-do', (690, 520), (120, 120), scale=.62, turn=10000), S('chong-xanh', (1056, 470), (120, 120), scale=.78, turn=13000), S('chong-hong', (1204, 560), (120, 120), scale=.56, turn=11500),
+    S('dieu', (1180, 196), (130, 120), scale=.62, bob=[20, 24, 9500, 0], sway=[5, 6200, .2]),
+    bay('dom', 8, (.2, .5), (17000, 30000), (80, 50), 43, spin=0, tumble=False, alpha=.75)], mo='#0B2433', wide=440,
+    vao={1: [60, 1300, 0, 60, .4, -45], 2: [200, 1400, 0, 60, .4, 45], 3: [340, 1300, 0, 60, .4, -45], 4: [900, 1500, -260, 260, .7, 18]},
+    md=('Cầu vồng giấy trên đồi cỏ, chong chóng quay và diều bay.', 'A paper rainbow over grassy hills, pinwheels turning and a kite in the wind.'))
+canh('vu-lan', 'Vu Lan', 'Vu Lan', (440, 290), P, ('#F7F1FB', '#C9BEDF', '#FFC7A0'), [
+    den((420, 250), 330, '#FFE6D0', (0, .18, 10000, 0)),
+    sao(22, (760, 20, 500, 300), 44, '#F0E8FF', (.8, 1.9)),
+    nuoc(22, (150, 470, 620, 200), '#FFD6B8', 45),
+    den((420, 512), 110, '#FFB070', (.10, .32, 4600, 0)), den((172, 556), 100, '#FFB070', (.08, .28, 5200, .4)), den((690, 548), 90, '#FFB070', (.08, .28, 4900, .7)),
+    S('hoa-dang', (560, 640), (150, 180), scale=.50, bob=[26, 5, 15000, 0], sway=[1.4, 6200, 0]),
+    S('hoa-dang', (880, 668), (150, 180), scale=.38, bob=[34, 4, 18000, .4], sway=[1.6, 5600, .3]),
+    bay('dom', 10, (.2, .5), (18000, 32000), (40, 60), 46, area=(0, 300, 1280, 400), spin=0, tumble=False, alpha=.75)], mo='#131430', y=340, wide=440,
+    vao={6: [500, 1800, -180, 30, .8, 0], 7: [900, 1800, 200, 20, .8, 0]},
+    md=('Hoa đăng trôi trên sông dưới trăng rằm, bóng chùa xa.', 'Lotus lanterns on the river under a full moon, a pagoda far away.'))
+canh('halloween', 'Halloween', 'Halloween', (870, 300), T, ('#FFF2E2', '#D6BBD0', '#FFAE5C'), [
+    den((890, 290), 360, '#FFC46E', (0, .24, 9000, 0)),
+    den((1002, 662), 130, '#FF9A3A', (.10, .42, 2600, 0)), den((840, 688), 96, '#FF9A3A', (.08, .36, 3100, .35)), den((1140, 684), 100, '#FF9A3A', (.08, .36, 2800, .7)),
+    S('doi', (640, 150), (100, 35), scale=.36, bob=[150, 30, 15000, 0], sway=[7, 2400, 0]),
+    S('doi', (1096, 108), (100, 35), scale=.28, bob=[-170, 26, 18000, .3], sway=[8, 2100, .4]),
+    S('doi', (742, 262), (100, 35), scale=.20, bob=[130, 34, 13000, .6], sway=[9, 1900, .7]),
+    bay('dom', 8, (.16, .4), (18000, 32000), (-50, 50), 48, area=(560, 300, 720, 400), spin=0, tumble=False, alpha=.6)], mo='#170D22',
+    vao={4: [500, 1500, 560, -120, 2.2, 24], 5: [750, 1500, -620, 60, 2, -22], 6: [1000, 1500, 420, 160, 2.4, 20]},
+    md=('Bí ngô thắp đèn trước ngôi nhà nghiêng, dơi giấy bay qua trăng cam.', 'Lit pumpkins before a crooked house, paper bats crossing an orange moon.'))
+canh('nha-giao', 'Nhà giáo', "Teachers' Day", (440, 300), P, ('#FBF8EA', '#CBD3B8', '#F0CE84'), [
+    den((440, 280), 340, '#FFEFC0', (0, .20, 10000, 0)),
+    S('hac-trang', (742, 170), (150, 130), scale=.56, bob=[18, 20, 9800, 0], sway=[3, 7400, 0]),
+    S('hac-do', (936, 96), (150, 130), scale=.38, bob=[20, 16, 8600, .4], sway=[3.4, 6600, .3]),
+    bay('dom', 11, (.2, .5), (18000, 32000), (70, 44), 50, spin=0, tumble=False, alpha=.75)], mo='#12241C', wide=380, y=390,
+    vao={1: [1000, 1900, -330, 330, .25, -14], 2: [1250, 1900, -480, 400, .2, -18]},
+    md=('Quyển sách mở bên bó hoa, hạc giấy bay ra từ trang sách.', 'An open book beside flowers, paper cranes flying out of its pages.'))
 canh('ngay-dem', 'Ngày và Đêm', 'Day and Night', (870, 380), T, ('#FFF3E0', '#D8BFA2', '#FFB547'), [
     den((870, 360), 340, '#FFC36B', (0, .24, 11000, 0)),
     sao(20, (20, 30, 330, 520), 2),
@@ -137,7 +178,7 @@ canh('ro-xa', 'Rõ từ xa', 'Clear from afar', (640, 360), 'center', ('#FFFFFF'
     md=('Nền đen, đồng hồ thật lớn, một vệt sáng hổ phách.', 'Black, a very large clock, one line of amber light.'))
 
 # tâm và cỡ mặt trời, mặt trăng trong từng cảnh: chỗ ánh sáng mở ra và vòng sáng quét quanh; 0: không có vòng
-VONG = {'tet': (847, 310, 196), 'trung-thu': (410, 304, 204), 'giang-sinh': (880, 259, 126), 'nam-moi': (470, 330, 0), 'quoc-khanh': (880, 317, 112), 'gio-to': (850, 318, 0), 'hoa': (883, 315, 180), 'sinh-nhat': (870, 340, 0), 'ngay-dem': (867, 336, 132), 'gach-bong': (1080, 150, 0), 'gom-xanh': (469, 299, 176), 'vuon-la': (861, 315, 160), 'den-long': (920, 251, 100), 'hoa-dao': (459, 272, 150), 'doi-chieu': (867, 339, 150), 'vinh-dem': (829, 248, 122), 'dong-muc': (907, 344, 100), 'ro-xa': (640, 360, 0)}
+VONG = {'tet': (847, 310, 196), 'trung-thu': (410, 304, 204), 'giang-sinh': (880, 259, 126), 'nam-moi': (470, 330, 0), 'quoc-khanh': (880, 317, 112), 'gio-to': (850, 318, 0), 'hoa': (883, 315, 180), 'sinh-nhat': (870, 340, 0), 'tinh-nhan': (870, 330, 0), 'thieu-nhi': (944, 246, 66), 'vu-lan': (420, 246, 132), 'halloween': (890, 290, 172), 'nha-giao': (440, 280, 140), 'ngay-dem': (867, 336, 132), 'gach-bong': (1080, 150, 0), 'gom-xanh': (469, 299, 176), 'vuon-la': (861, 315, 160), 'den-long': (920, 251, 100), 'hoa-dao': (459, 272, 150), 'doi-chieu': (867, 339, 150), 'vinh-dem': (829, 248, 122), 'dong-muc': (907, 344, 100), 'ro-xa': (640, 360, 0)}
 
 # màn chờ vật liệu thật: hai thế sáng của cùng một cảnh, app cho sáng trượt chậm từ thế này sang thế kia; không kèm theme
 VAT = {}
@@ -244,6 +285,6 @@ def ghi_goi(ra, ten, c, cat_, cac):
     print(ten, *(f'{x[0]} {kb(ra / (x[0] + "s") / (x[0] + "-" + ten))} KB' for x in cac), 'hình rời', sum(h.width * h.height for _, h, _ in cat_.values()))
 
 def l_mau(c): return next(l['color'] for l in c['lop'] if l['kind'] == 'glow')
-MIN = 0
+MIN = 27010105
 if __name__ == '__main__':
     for t in sys.argv[2:] or L: dong(Path(sys.argv[1]), t)

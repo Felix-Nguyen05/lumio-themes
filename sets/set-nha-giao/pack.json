@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "set-nha-giao",
+ "type": "set",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 27010105,
+ "name": {
+  "vi": "Bộ Nhà giáo",
+  "en": "Teachers' Day set"
+ },
+ "desc": {
+  "vi": "Trọn bộ Nhà giáo: màu, hình nền, thẻ, biểu tượng, tiếng, màn chờ và đoạn giới thiệu.",
+  "en": "The whole Teachers' Day set: colours, wallpaper, cards, icons, sounds, standby screen and intro."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

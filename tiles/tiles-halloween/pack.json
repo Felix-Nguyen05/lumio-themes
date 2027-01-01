@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "tiles-halloween",
+  "type": "tiles",
+  "format": 1,
+  "versionCode": 1,
+  "min_panel": 27010105,
+  "name": {
+    "vi": "Halloween",
+    "en": "Halloween"
+  },
+  "desc": {
+    "vi": "Bí ngô cười ở góc, mạng nhện mảnh và dơi giấy, đồ vật cam và tím.",
+    "en": "A grinning pumpkin, a fine cobweb and paper bats, things in orange and violet."
+  },
+  "author": "Lumio",
+  "license": "Lumio",
+  "files": {}
+}

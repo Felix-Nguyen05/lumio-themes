@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-vu-lan",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Vu Lan",
+  "en": "Vu Lan"
+ },
+ "desc": {
+  "vi": "Hoa đăng trôi dưới trăng rằm tháng Bảy. Nền tối chàm tím, nền sáng oải hương.",
+  "en": "Lotus lanterns under the full moon of the seventh month. Indigo when dark, lavender when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

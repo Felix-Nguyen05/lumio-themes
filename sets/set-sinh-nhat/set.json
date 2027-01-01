@@ -3,7 +3,8 @@
   "theme": "theme-sinh-nhat",
   "scene": "scene-sinh-nhat",
   "sfx": "sfx-sinh-nhat",
-  "tiles": "tiles-sinh-nhat"
+  "tiles": "tiles-sinh-nhat",
+  "icons": "icons-hai-lop"
  },
  "days": []
 }

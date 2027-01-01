@@ -40,6 +40,18 @@ def cac_bo():
     la_don = [a + b + c + d for a, b, c, d in zip(ht.la(12, 6, 26, -128), ht.la(36, 2, 24, -62), ht.la(-24, 32, 22, 196), ht.la(-15, 26, 19, 252))]
     bong = [a + b + c for a, b, c in zip(ht.bong_bay(28, -8, 17, 6), ht.bong_bay(-4, 14, 13, -8), ht.bong_bay(38, 30, 11, 10))]
     day_bong = "M26 15C20 28 30 36 24 52M-2 31C-6 38 2 44 -2 52M36 44C34 47 37 49 36 52"
+    tim = ht.trai_tim(24, 10, 21, 10) + ht.trai_tim(-8, 32, 13, -14)
+    tim_nho = ht.trai_tim(-30, 40, 5.5, 12) + ht.trai_tim(4, -12, 6, -10) + ht.trai_tim(41, -18, 4.5, 14)
+    day_tim = "M20.6 29C19 38 25 43 23 52M-5 44C-6 47 -3 49 -4 52"
+    dieu, khung_dieu, no = ht.dieu_giay(8, -18, 19, 24)
+    c1, c2, nep = ht.chong_chong(32, 20, 17, 12)
+    dang, dang_truoc = ht.hoa_sen(20, 26, 27)
+    dang2, dang2_truoc = ht.hoa_sen(-22, 36, 13)
+    gon = ht.gon_nuoc([(-14, 31, 62), (-44, 40, 46), (4, 41, 48), (-28, 48, 70)])
+    bi, mui_bi, cuong_bi, mat_bi = ht.bi_ngo(20, 24, 21)
+    bi2, mui_bi2, cuong_bi2, _ = ht.bi_ngo(-17, 38, 11)
+    bia, trang, chu_sach = ht.sach_mo(14, 33, 32)
+    hac1, hac2, nep_hac = [a + b for a, b in zip(ht.hac_giay(26, -6, 15, -10, 1), ht.hac_giay(-18, 6, 9, -18, 1))]
     day, co_le, co_chan = ht.day_co((-52, -51), (53, -34), 9, 8, 13)
     return {
         "tiles-net-ve": bo("Nét vẽ", "Line drawing", "Đồ vật vẽ bằng nét, chỗ đang chạy mới lên màu.", "Things drawn in lines; colour only where something is on.",
@@ -85,6 +97,21 @@ def cac_bo():
         "tiles-sinh-nhat": bo("Sinh nhật", "Birthday", "Viền đứt như đường khâu, dây cờ và bóng bay ở góc.", "A stitched edge, bunting and balloons in the corner.",
                               khung(28, edge="dash", width=2, c="#FFC98A", lit="glow"), (26, "soft"), (1.05, "medium"), ("art", "side", 1, "none"),
                               [ho("tr", 190, "#8FD6CC", .3, (day, 1), (co_le, 0), (co_chan, 0, .5)), ho("br", 170, "#FFB98F", .5, (bong[0], 0, .42), (bong[0], 1.2), (bong[1], 1.6), (day_bong, 1))], kieu.SINH_NHAT),
+        "tiles-tinh-nhan": bo("Tình nhân", "Valentine", "Tim giấy ở góc, đồ vật đỏ rượu và kem hồng.", "Paper hearts in the corner, things in wine red and blush.",
+                              khung(34, edge="line", width=1.3, c="#E0808F", lit="glow"), (34, "soft"), (1.05, "light"), ("art", "side", .98, "none"),
+                              [ho("br", 168, "#F0788C", .5, (tim, 0, .46), (tim, 1.3), (day_tim, 1)), ho("br", 168, "#FFC2B4", .5, (tim_nho, 0, .7))], kieu.TINH_NHAN),
+        "tiles-thieu-nhi": bo("Thiếu nhi", "Children's Day", "Viền đứt, diều và chong chóng ở góc, đồ vật màu tươi như đồ chơi.", "A dashed edge, a kite and a pinwheel in the corner, things bright as toys.",
+                              khung(32, edge="dash", width=2.2, c="#6CC7BC", lit="wash"), (32, "soft"), (1.1, "medium"), ("art", "side", 1, "none"),
+                              [ho("br", 176, "#FFC45E", .46, (dieu, 0, .44), (khung_dieu + dieu, 1.3), (no, 0)), ho("br", 176, "#FF8A6B", .5, (c1, 0, .62), (c2, 0, .3), (nep, 1.1), ("M32 20L26 52", 1.8))], kieu.THIEU_NHI),
+        "tiles-vu-lan": bo("Vu Lan", "Vu Lan", "Đèn hoa sen trôi trên gợn nước ở góc, đồ vật màu sen và chàm.", "Lotus lanterns drifting on ripples in the corner, things in lotus pink and indigo.",
+                           khung(22, edge="line", width=1.2, c="#A98BB8", lit="glow"), (22, "line"), (1, "thin"), ("art", "side", .98, "none"),
+                           [ho("br", 176, "#A9A2DE", .4, (gon, 1.3)), ho("br", 176, "#FFAE96", .56, (dang + dang2, 1.1), (dang_truoc + dang2_truoc, 0, .4), (dang_truoc + dang2_truoc, 1.1))], kieu.VU_LAN),
+        "tiles-halloween": bo("Halloween", "Halloween", "Bí ngô cười ở góc, mạng nhện mảnh và dơi giấy, đồ vật cam và tím.", "A grinning pumpkin, a fine cobweb and paper bats, things in orange and violet.",
+                              khung(20, edge="line", width=1.8, c="#D9772F", lit="glow"), (16, "soft"), (1.1, "medium"), ("art", "side", 1, "none"),
+                              [ho("tr", 150, "#A98BDA", .46, (ht.mang_nhen(r=74), .9, .62), (ht.con_doi(-36, 2, 11, -12) + ht.con_doi(-18, 30, 7, 14), 0)), ho("br", 170, "#FF9A3C", .5, (bi + bi2, 0, .3), (bi + bi2 + mui_bi + mui_bi2, 1.3), (mat_bi, 0), (cuong_bi + cuong_bi2, 0, .7))], kieu.HALLOWEEN),
+        "tiles-nha-giao": bo("Nhà giáo", "Teachers' Day", "Sách mở và hạc giấy ở góc, đồ vật màu bảng xanh, kem và đất nung.", "An open book and paper cranes in the corner, things in blackboard green, cream and terracotta.",
+                             khung(14, edge="double", width=1.3, c="#B99B5E", lit="edge"), (12, "line"), (1, "regular"), ("art", "side", .98, "none"),
+                             [ho("br", 176, "#E6CD94", .42, (trang, 0, .34), (trang + bia, 1.3), (chu_sach, .9, .8)), ho("br", 176, "#EE9A72", .5, (hac1, 0, .7), (hac2, 0, .34), (nep_hac, .9))], kieu.NHA_GIAO),
     }
 
 
@@ -105,7 +132,7 @@ def main(ma):
         thu_muc.mkdir(parents=True, exist_ok=True)
         cu = thu_muc / "pack.json"
         ban = json.loads(cu.read_text(encoding="utf-8")) if cu.exists() else {}
-        pack = dict(schema=1, id=ten, type="tiles", format=1, versionCode=ban.get("versionCode", 1), min_panel=ban.get("min_panel", 0), name=mot["ten"], desc=mot["mo_ta"],
+        pack = dict(schema=1, id=ten, type="tiles", format=1, versionCode=ban.get("versionCode", 1), min_panel=ban.get("min_panel", 27010105), name=mot["ten"], desc=mot["mo_ta"],
                     author="Lumio", license="Lumio", files={})
         cu.write_text(json.dumps(pack, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
         t = mot["tiles"]

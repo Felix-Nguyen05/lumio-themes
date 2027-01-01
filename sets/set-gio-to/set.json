@@ -3,7 +3,8 @@
   "theme": "theme-gio-to",
   "scene": "scene-gio-to",
   "sfx": "sfx-gio-to",
-  "tiles": "tiles-gio-to"
+  "tiles": "tiles-gio-to",
+  "icons": "icons-thanh-dam"
  },
  "days": [
   {

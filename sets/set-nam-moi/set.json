@@ -3,7 +3,8 @@
   "theme": "theme-nam-moi",
   "scene": "scene-nam-moi",
   "sfx": "sfx-nam-moi",
-  "tiles": "tiles-nam-moi"
+  "tiles": "tiles-nam-moi",
+  "icons": "icons-net-manh"
  },
  "days": [
   {

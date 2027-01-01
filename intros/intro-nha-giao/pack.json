@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "intro-nha-giao",
+ "type": "intro",
+ "format": 1,
+ "versionCode": 1,
+ "min_panel": 27010105,
+ "name": {
+  "vi": "Nhà giáo",
+  "en": "Teachers' Day"
+ },
+ "desc": {
+  "vi": "Đoạn giới thiệu của theme Nhà giáo.",
+  "en": "The intro of the Teachers' Day theme."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}

@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "id": "theme-thieu-nhi",
+ "type": "theme",
+ "format": 2,
+ "versionCode": 1,
+ "min_panel": 26123113,
+ "name": {
+  "vi": "Thiếu nhi",
+  "en": "Children's Day"
+ },
+ "desc": {
+  "vi": "Cầu vồng giấy, chong chóng và diều trên đồi cỏ. Nền tối xanh hồ, nền sáng xanh trời nhạt.",
+  "en": "A paper rainbow, pinwheels and a kite over the hills. Lake blue when dark, pale sky when light."
+ },
+ "author": "Lumio",
+ "license": "Lumio",
+ "files": {}
+}
